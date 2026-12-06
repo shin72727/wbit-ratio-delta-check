@@ -1,0 +1,12 @@
+panel,analyte_id,analyte,n_paired_index_specimens_samsung,n_paired_index_specimens_ilsan,median_current_samsung,median_current_ilsan,ratio_samsung_over_ilsan,allowed_lower,allowed_upper,expected_units,passed
+LFT,a01,AST (GOT),41824,15448,24,23,1.04347826086957,0.67,1.5,same unit expected,TRUE
+LFT,a02,ALT (GPT),41824,15448,21,21,1,0.67,1.5,same unit expected,TRUE
+LFT,a03,ALP,41824,15448,71,72,0.986111111111111,0.67,1.5,same unit expected,TRUE
+LFT,a04,γ-GT,41824,15448,24,25,0.96,0.67,1.5,same unit expected,TRUE
+LFT,a05,Protein,41824,15448,7.2,7.09,1.01551480959097,0.67,1.5,same unit expected,TRUE
+LFT,a06,Albumin,41824,15448,4.5,4.49,1.0022271714922,0.67,1.5,same unit expected,TRUE
+LFT,a07,Cholesterol,41824,15448,174,162,1.07407407407407,0.67,1.5,same unit expected,TRUE
+LFT,a08,"Bilirubin, Total",41824,15448,0.7,0.67,1.04477611940299,0.67,1.5,same unit expected,TRUE
+TFT,a01,T3,9868,9468,102,1.05,97.1428571428572,50,200,"Samsung ng/dL, Ilsan ng/mL",TRUE
+TFT,a02,"T4, Free",9868,9468,1.24,1.26,0.984126984126984,0.67,1.5,same unit expected,TRUE
+TFT,a03,TSH,9868,9468,2.35,1.79,1.31284916201117,0.67,1.5,same unit expected,TRUE

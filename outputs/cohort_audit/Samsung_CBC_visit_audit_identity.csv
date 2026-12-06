@@ -1,0 +1,2 @@
+site,panel,raw_patient_ids,linked_raw_patient_ids,reconciled_patient_ids,excluded_conflicting_events,complete_visits,patients,identity_reconciled_visits,first_collection,last_collection
+Samsung,CBC,445108,39380,425418,0,2498828,425418,162832,2021-01-01,2023-12-31

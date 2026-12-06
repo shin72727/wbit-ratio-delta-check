@@ -1,0 +1,4 @@
+"panel","n_ratios","spearman_rho","spearman_p","kendall_tau","kendall_p","top10_overlap"
+"CBC",91,0.916,3.82e-37,0.771,2.49e-27,9
+"LFT",28,0.958,1.33e-15,0.831,5.52e-10,9
+"TFT",3,1,0,1,0.117,3

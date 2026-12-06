@@ -1,0 +1,25 @@
+gate,site,panel,value,tolerance,pass,detail
+A2-1,Samsung,CBC,0,0,TRUE,"conventional: 20 values per metric, model_seed 20260822, fixed_epochs 20, batch_size 512 (checkpoint_selection: none; final epoch 20 is saved)"
+A2-2,Samsung,CBC,0,0,TRUE,conventional: history.json sha256 equals artifact_manifest.json
+A2-1,Samsung,CBC,0,0,TRUE,"ratio_augmented: 20 values per metric, model_seed 20260822, fixed_epochs 20, batch_size 512 (checkpoint_selection: none; final epoch 20 is saved)"
+A2-2,Samsung,CBC,0,0,TRUE,ratio_augmented: history.json sha256 equals artifact_manifest.json
+A2-1,Samsung,LFT,0,0,TRUE,"conventional: 20 values per metric, model_seed 20260822, fixed_epochs 20, batch_size 512 (checkpoint_selection: none; final epoch 20 is saved)"
+A2-2,Samsung,LFT,0,0,TRUE,conventional: history.json sha256 equals artifact_manifest.json
+A2-1,Samsung,LFT,0,0,TRUE,"ratio_augmented: 20 values per metric, model_seed 20260822, fixed_epochs 20, batch_size 512 (checkpoint_selection: none; final epoch 20 is saved)"
+A2-2,Samsung,LFT,0,0,TRUE,ratio_augmented: history.json sha256 equals artifact_manifest.json
+A2-1,Samsung,TFT,0,0,TRUE,"conventional: 20 values per metric, model_seed 20260822, fixed_epochs 20, batch_size 512 (checkpoint_selection: none; final epoch 20 is saved)"
+A2-2,Samsung,TFT,0,0,TRUE,conventional: history.json sha256 equals artifact_manifest.json
+A2-1,Samsung,TFT,0,0,TRUE,"ratio_augmented: 20 values per metric, model_seed 20260822, fixed_epochs 20, batch_size 512 (checkpoint_selection: none; final epoch 20 is saved)"
+A2-2,Samsung,TFT,0,0,TRUE,ratio_augmented: history.json sha256 equals artifact_manifest.json
+A2-1,Ilsan,CBC,0,0,TRUE,"conventional: 20 values per metric, model_seed 20260822, fixed_epochs 20, batch_size 512 (checkpoint_selection: none; final epoch 20 is saved)"
+A2-2,Ilsan,CBC,0,0,TRUE,conventional: history.json sha256 equals artifact_manifest.json
+A2-1,Ilsan,CBC,0,0,TRUE,"ratio_augmented: 20 values per metric, model_seed 20260822, fixed_epochs 20, batch_size 512 (checkpoint_selection: none; final epoch 20 is saved)"
+A2-2,Ilsan,CBC,0,0,TRUE,ratio_augmented: history.json sha256 equals artifact_manifest.json
+A2-1,Ilsan,LFT,0,0,TRUE,"conventional: 20 values per metric, model_seed 20260822, fixed_epochs 20, batch_size 512 (checkpoint_selection: none; final epoch 20 is saved)"
+A2-2,Ilsan,LFT,0,0,TRUE,conventional: history.json sha256 equals artifact_manifest.json
+A2-1,Ilsan,LFT,0,0,TRUE,"ratio_augmented: 20 values per metric, model_seed 20260822, fixed_epochs 20, batch_size 512 (checkpoint_selection: none; final epoch 20 is saved)"
+A2-2,Ilsan,LFT,0,0,TRUE,ratio_augmented: history.json sha256 equals artifact_manifest.json
+A2-1,Ilsan,TFT,0,0,TRUE,"conventional: 20 values per metric, model_seed 20260822, fixed_epochs 20, batch_size 512 (checkpoint_selection: none; final epoch 20 is saved)"
+A2-2,Ilsan,TFT,0,0,TRUE,conventional: history.json sha256 equals artifact_manifest.json
+A2-1,Ilsan,TFT,0,0,TRUE,"ratio_augmented: 20 values per metric, model_seed 20260822, fixed_epochs 20, batch_size 512 (checkpoint_selection: none; final epoch 20 is saved)"
+A2-2,Ilsan,TFT,0,0,TRUE,ratio_augmented: history.json sha256 equals artifact_manifest.json

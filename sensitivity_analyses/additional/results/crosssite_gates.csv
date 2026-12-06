@@ -1,0 +1,236 @@
+stage,gate,site,panel,value,tolerance,passed,detail
+build,A7-0_paired_index_specimens,Samsung,LFT,0,0,TRUE,41824 paired index specimens found in the index table
+build,A7-0_paired_index_specimens,Ilsan,LFT,0,0,TRUE,15448 paired index specimens found in the index table
+build,A7-0_paired_index_specimens,Samsung,TFT,0,0,TRUE,9868 paired index specimens found in the index table
+build,A7-0_paired_index_specimens,Ilsan,TFT,0,0,TRUE,9468 paired index specimens found in the index table
+build,A7-0_unit_harmonization,both,LFT,0,0,TRUE,all Samsung/Ilsan median ratios within the planned ranges
+build,A7-0_unit_harmonization,both,TFT,0,0,TRUE,all Samsung/Ilsan median ratios within the planned ranges
+build,locked_preprocessor_order,Samsung,LFT,0,0,TRUE,ratio model numeric order: age + 8 conv__ + 10 ratio_conv__ (A's list)
+build,A_list_equals_locked_selection,Samsung,LFT,0,0,TRUE,"lr__a03__a04,lr__a03__a06,lr__a04__a07,lr__a04__a06,lr__a04__a05,lr__a03__a05,lr__a03__a07,lr__a01__a04,lr__a04__a08,lr__a02__a04"
+build,B_stored_ratio_columns,Ilsan,LFT,0,0,TRUE,B parquet ratio_conv__ columns = B's locked selection
+build,A7-2_B_join_rows,Ilsan,LFT,0,0,TRUE,10368 B validation+test records joined to donor and recipient index rows
+build,A7-2_B_conv_reconstruction,Ilsan,LFT,0,1e-09,TRUE,max|donor current - recipient previous - stored conv__| (B validation+test)
+build,A7-2_B_ratio_reconstruction,Ilsan,LFT,0,1e-12,TRUE,max|recomputed - stored ratio_conv__| over 9 ratios in both lists
+build,A7-2_B_recomputed_ratio_defined,Ilsan,LFT,0,0,TRUE,records with a non-positive level or non-finite value for lr__a02__a04
+build,column_names_order,Samsung,LFT,0,0,TRUE,core + conv__ + ratio_conv__ in the locked preprocessor order
+build,origin_map_complete,Samsung,LFT,0,0,TRUE,94016 shadow rows mapped to an origin
+build,rows_per_origin_and_split,Samsung,LFT,0,0,TRUE,A_train=54472 A_val=13056 A_test=16120 B_val=4456 B_test=5912
+build,A_rows_identical_to_locked,Samsung,LFT,0,0,TRUE,"83648 A rows, 40 columns identical"
+build,B_rows_core_identical,Ilsan,LFT,0,0,TRUE,"10368 B rows; site relabelled Samsung, split test"
+build,B_rows_conv_values,Ilsan,LFT,0,0,TRUE,conv__ = stored B values
+build,B_rows_ratio_values,Ilsan,LFT,0,0,TRUE,ratio_conv__ = stored (in B's list) or recomputed (absent)
+build,predictors_finite,Samsung,LFT,0,0,TRUE,non-finite age / conv__ / ratio_conv__ cells
+build,record_id_unique_per_split,Samsung,LFT,0,0,TRUE,""
+build,pair_blocks_4_2_2,Samsung,LFT,0,0,TRUE,"4 records / 2 simulated / 2 patients per (split, pair_id)"
+build,A_B_disjoint_ids,Samsung,LFT,0,0,TRUE,patient_key and pair_id sets of A and B disjoint
+build,patient_single_split,Samsung,LFT,0,0,TRUE,no patient_key spans two shadow splits
+build,config_identical_to_locked,A7_XS_Samsung_LFT_DEPT,LFT,0,0,TRUE,byte-identical copy; parsed JSON identical (no change for A7)
+build,config_identical_to_locked,A7_XS_Samsung_LFT_NODEPT,LFT,0,0,TRUE,byte-identical copy; parsed JSON identical (no change for A7)
+build,locked_preprocessor_order,Ilsan,LFT,0,0,TRUE,ratio model numeric order: age + 8 conv__ + 10 ratio_conv__ (A's list)
+build,A_list_equals_locked_selection,Ilsan,LFT,0,0,TRUE,"lr__a03__a04,lr__a03__a06,lr__a04__a07,lr__a04__a06,lr__a05__a06,lr__a04__a05,lr__a03__a05,lr__a03__a07,lr__a01__a04,lr__a04__a08"
+build,B_stored_ratio_columns,Samsung,LFT,0,0,TRUE,B parquet ratio_conv__ columns = B's locked selection
+build,A7-2_B_join_rows,Samsung,LFT,0,0,TRUE,29176 B validation+test records joined to donor and recipient index rows
+build,A7-2_B_conv_reconstruction,Samsung,LFT,0,1e-09,TRUE,max|donor current - recipient previous - stored conv__| (B validation+test)
+build,A7-2_B_ratio_reconstruction,Samsung,LFT,0,1e-12,TRUE,max|recomputed - stored ratio_conv__| over 9 ratios in both lists
+build,A7-2_B_recomputed_ratio_defined,Samsung,LFT,0,0,TRUE,records with a non-positive level or non-finite value for lr__a05__a06
+build,column_names_order,Ilsan,LFT,0,0,TRUE,core + conv__ + ratio_conv__ in the locked preprocessor order
+build,origin_map_complete,Ilsan,LFT,0,0,TRUE,60072 shadow rows mapped to an origin
+build,rows_per_origin_and_split,Ilsan,LFT,0,0,TRUE,A_train=20528 A_val=4456 A_test=5912 B_val=13056 B_test=16120
+build,A_rows_identical_to_locked,Ilsan,LFT,0,0,TRUE,"30896 A rows, 40 columns identical"
+build,B_rows_core_identical,Samsung,LFT,0,0,TRUE,"29176 B rows; site relabelled Ilsan, split test"
+build,B_rows_conv_values,Samsung,LFT,0,0,TRUE,conv__ = stored B values
+build,B_rows_ratio_values,Samsung,LFT,0,0,TRUE,ratio_conv__ = stored (in B's list) or recomputed (absent)
+build,predictors_finite,Ilsan,LFT,0,0,TRUE,non-finite age / conv__ / ratio_conv__ cells
+build,record_id_unique_per_split,Ilsan,LFT,0,0,TRUE,""
+build,pair_blocks_4_2_2,Ilsan,LFT,0,0,TRUE,"4 records / 2 simulated / 2 patients per (split, pair_id)"
+build,A_B_disjoint_ids,Ilsan,LFT,0,0,TRUE,patient_key and pair_id sets of A and B disjoint
+build,patient_single_split,Ilsan,LFT,0,0,TRUE,no patient_key spans two shadow splits
+build,config_identical_to_locked,A7_XS_Ilsan_LFT_DEPT,LFT,0,0,TRUE,byte-identical copy; parsed JSON identical (no change for A7)
+build,config_identical_to_locked,A7_XS_Ilsan_LFT_NODEPT,LFT,0,0,TRUE,byte-identical copy; parsed JSON identical (no change for A7)
+build,locked_preprocessor_order,Samsung,TFT,0,0,TRUE,ratio model numeric order: age + 3 conv__ + 3 ratio_conv__ (A's list)
+build,A_list_equals_locked_selection,Samsung,TFT,0,0,TRUE,"lr__a01__a02,lr__a01__a03,lr__a02__a03"
+build,B_stored_ratio_columns,Ilsan,TFT,0,0,TRUE,B parquet ratio_conv__ columns = B's locked selection
+build,A7-2_B_join_rows,Ilsan,TFT,0,0,TRUE,6276 B validation+test records joined to donor and recipient index rows
+build,A7-2_B_conv_reconstruction,Ilsan,TFT,0,1e-09,TRUE,max|donor current - recipient previous - stored conv__| (B validation+test)
+build,A7-2_B_ratio_reconstruction,Ilsan,TFT,0,1e-12,TRUE,max|recomputed - stored ratio_conv__| over 3 ratios in both lists
+build,column_names_order,Samsung,TFT,0,0,TRUE,core + conv__ + ratio_conv__ in the locked preprocessor order
+build,origin_map_complete,Samsung,TFT,0,0,TRUE,26012 shadow rows mapped to an origin
+build,rows_per_origin_and_split,Samsung,TFT,0,0,TRUE,A_train=13628 A_val=2620 A_test=3488 B_val=2764 B_test=3512
+build,A_rows_identical_to_locked,Samsung,TFT,0,0,TRUE,"19736 A rows, 23 columns identical"
+build,B_rows_core_identical,Ilsan,TFT,0,0,TRUE,"6276 B rows; site relabelled Samsung, split test"
+build,B_rows_conv_values,Ilsan,TFT,0,0,TRUE,conv__ = stored B values; total T3 x 100
+build,B_rows_ratio_values,Ilsan,TFT,0,0,TRUE,ratio_conv__ = stored (in B's list) or recomputed (absent)
+build,predictors_finite,Samsung,TFT,0,0,TRUE,non-finite age / conv__ / ratio_conv__ cells
+build,record_id_unique_per_split,Samsung,TFT,0,0,TRUE,""
+build,pair_blocks_4_2_2,Samsung,TFT,0,0,TRUE,"4 records / 2 simulated / 2 patients per (split, pair_id)"
+build,A_B_disjoint_ids,Samsung,TFT,0,0,TRUE,patient_key and pair_id sets of A and B disjoint
+build,patient_single_split,Samsung,TFT,0,0,TRUE,no patient_key spans two shadow splits
+build,config_identical_to_locked,A7_XS_Samsung_TFT_DEPT,TFT,0,0,TRUE,byte-identical copy; parsed JSON identical (no change for A7)
+build,config_identical_to_locked,A7_XS_Samsung_TFT_NODEPT,TFT,0,0,TRUE,byte-identical copy; parsed JSON identical (no change for A7)
+build,locked_preprocessor_order,Ilsan,TFT,0,0,TRUE,ratio model numeric order: age + 3 conv__ + 3 ratio_conv__ (A's list)
+build,A_list_equals_locked_selection,Ilsan,TFT,0,0,TRUE,"lr__a01__a02,lr__a01__a03,lr__a02__a03"
+build,B_stored_ratio_columns,Samsung,TFT,0,0,TRUE,B parquet ratio_conv__ columns = B's locked selection
+build,A7-2_B_join_rows,Samsung,TFT,0,0,TRUE,6108 B validation+test records joined to donor and recipient index rows
+build,A7-2_B_conv_reconstruction,Samsung,TFT,0,1e-09,TRUE,max|donor current - recipient previous - stored conv__| (B validation+test)
+build,A7-2_B_ratio_reconstruction,Samsung,TFT,0,1e-12,TRUE,max|recomputed - stored ratio_conv__| over 3 ratios in both lists
+build,column_names_order,Ilsan,TFT,0,0,TRUE,core + conv__ + ratio_conv__ in the locked preprocessor order
+build,origin_map_complete,Ilsan,TFT,0,0,TRUE,25044 shadow rows mapped to an origin
+build,rows_per_origin_and_split,Ilsan,TFT,0,0,TRUE,A_train=12660 A_val=2764 A_test=3512 B_val=2620 B_test=3488
+build,A_rows_identical_to_locked,Ilsan,TFT,0,0,TRUE,"18936 A rows, 23 columns identical"
+build,B_rows_core_identical,Samsung,TFT,0,0,TRUE,"6108 B rows; site relabelled Ilsan, split test"
+build,B_rows_conv_values,Samsung,TFT,0,0,TRUE,conv__ = stored B values; total T3 x 1/100
+build,B_rows_ratio_values,Samsung,TFT,0,0,TRUE,ratio_conv__ = stored (in B's list) or recomputed (absent)
+build,predictors_finite,Ilsan,TFT,0,0,TRUE,non-finite age / conv__ / ratio_conv__ cells
+build,record_id_unique_per_split,Ilsan,TFT,0,0,TRUE,""
+build,pair_blocks_4_2_2,Ilsan,TFT,0,0,TRUE,"4 records / 2 simulated / 2 patients per (split, pair_id)"
+build,A_B_disjoint_ids,Ilsan,TFT,0,0,TRUE,patient_key and pair_id sets of A and B disjoint
+build,patient_single_split,Ilsan,TFT,0,0,TRUE,no patient_key spans two shadow splits
+build,config_identical_to_locked,A7_XS_Ilsan_TFT_DEPT,TFT,0,0,TRUE,byte-identical copy; parsed JSON identical (no change for A7)
+build,config_identical_to_locked,A7_XS_Ilsan_TFT_NODEPT,TFT,0,0,TRUE,byte-identical copy; parsed JSON identical (no change for A7)
+contract_dry_run,A7_contract_dry_run,A7_XS_Ilsan_LFT_DEPT Ilsan,LFT,0,0,TRUE,"conventional: train=20528 val=4456 test=35088 [A_test=5912;B_test=16120;B_val=13056]; numeric=9; numeric transforms (9) and vocabularies of coarse_location,sex,department equal locked: True NA"
+contract_dry_run,A7_contract_dry_run,A7_XS_Ilsan_LFT_DEPT Ilsan,LFT,0,0,TRUE,"ratio_augmented: train=20528 val=4456 test=35088 [A_test=5912;B_test=16120;B_val=13056]; numeric=19; numeric transforms (19) and vocabularies of coarse_location,sex,department equal locked: True NA"
+contract_dry_run,A7_contract_dry_run,A7_XS_Samsung_LFT_DEPT Samsung,LFT,0,0,TRUE,"conventional: train=54472 val=13056 test=26488 [A_test=16120;B_test=5912;B_val=4456]; numeric=9; numeric transforms (9) and vocabularies of coarse_location,sex,department equal locked: True NA"
+contract_dry_run,A7_contract_dry_run,A7_XS_Samsung_LFT_DEPT Samsung,LFT,0,0,TRUE,"ratio_augmented: train=54472 val=13056 test=26488 [A_test=16120;B_test=5912;B_val=4456]; numeric=19; numeric transforms (19) and vocabularies of coarse_location,sex,department equal locked: True NA"
+contract_dry_run,A7_contract_dry_run,A7_XS_Ilsan_TFT_DEPT Ilsan,TFT,0,0,TRUE,"conventional: train=12660 val=2764 test=9620 [A_test=3512;B_test=3488;B_val=2620]; numeric=4; numeric transforms (4) and vocabularies of coarse_location,sex,department equal locked: True NA"
+contract_dry_run,A7_contract_dry_run,A7_XS_Ilsan_TFT_DEPT Ilsan,TFT,0,0,TRUE,"ratio_augmented: train=12660 val=2764 test=9620 [A_test=3512;B_test=3488;B_val=2620]; numeric=7; numeric transforms (7) and vocabularies of coarse_location,sex,department equal locked: True NA"
+contract_dry_run,A7_contract_dry_run,A7_XS_Samsung_TFT_DEPT Samsung,TFT,0,0,TRUE,"conventional: train=13628 val=2620 test=9764 [A_test=3488;B_test=3512;B_val=2764]; numeric=4; numeric transforms (4) and vocabularies of coarse_location,sex,department equal locked: True NA"
+contract_dry_run,A7_contract_dry_run,A7_XS_Samsung_TFT_DEPT Samsung,TFT,0,0,TRUE,"ratio_augmented: train=13628 val=2620 test=9764 [A_test=3488;B_test=3512;B_val=2764]; numeric=7; numeric transforms (7) and vocabularies of coarse_location,sex,department equal locked: True NA"
+contract_dry_run,A7_contract_dry_run,A7_XS_Ilsan_LFT_NODEPT Ilsan,LFT,0,0,TRUE,"conventional: train=20528 val=4456 test=35088 [A_test=5912;B_test=16120;B_val=13056]; numeric=9; numeric transforms (9) and vocabularies of coarse_location,sex equal locked: True NA"
+contract_dry_run,A7_contract_dry_run,A7_XS_Ilsan_LFT_NODEPT Ilsan,LFT,0,0,TRUE,"ratio_augmented: train=20528 val=4456 test=35088 [A_test=5912;B_test=16120;B_val=13056]; numeric=19; numeric transforms (19) and vocabularies of coarse_location,sex equal locked: True NA"
+contract_dry_run,A7_contract_dry_run,A7_XS_Samsung_LFT_NODEPT Samsung,LFT,0,0,TRUE,"conventional: train=54472 val=13056 test=26488 [A_test=16120;B_test=5912;B_val=4456]; numeric=9; numeric transforms (9) and vocabularies of coarse_location,sex equal locked: True NA"
+contract_dry_run,A7_contract_dry_run,A7_XS_Samsung_LFT_NODEPT Samsung,LFT,0,0,TRUE,"ratio_augmented: train=54472 val=13056 test=26488 [A_test=16120;B_test=5912;B_val=4456]; numeric=19; numeric transforms (19) and vocabularies of coarse_location,sex equal locked: True NA"
+contract_dry_run,A7_contract_dry_run,A7_XS_Ilsan_TFT_NODEPT Ilsan,TFT,0,0,TRUE,"conventional: train=12660 val=2764 test=9620 [A_test=3512;B_test=3488;B_val=2620]; numeric=4; numeric transforms (4) and vocabularies of coarse_location,sex equal locked: True NA"
+contract_dry_run,A7_contract_dry_run,A7_XS_Ilsan_TFT_NODEPT Ilsan,TFT,0,0,TRUE,"ratio_augmented: train=12660 val=2764 test=9620 [A_test=3512;B_test=3488;B_val=2620]; numeric=7; numeric transforms (7) and vocabularies of coarse_location,sex equal locked: True NA"
+contract_dry_run,A7_contract_dry_run,A7_XS_Samsung_TFT_NODEPT Samsung,TFT,0,0,TRUE,"conventional: train=13628 val=2620 test=9764 [A_test=3488;B_test=3512;B_val=2764]; numeric=4; numeric transforms (4) and vocabularies of coarse_location,sex equal locked: True NA"
+contract_dry_run,A7_contract_dry_run,A7_XS_Samsung_TFT_NODEPT Samsung,TFT,0,0,TRUE,"ratio_augmented: train=13628 val=2620 test=9764 [A_test=3488;B_test=3512;B_val=2764]; numeric=7; numeric transforms (7) and vocabularies of coarse_location,sex equal locked: True NA"
+contract_dry_run,A7_contract_dry_run,A7_XS_Ilsan_LFT_NODEPT_R2 Ilsan,LFT,0,0,TRUE,"conventional: train=20528 val=4456 test=35088 [A_test=5912;B_test=16120;B_val=13056]; numeric=9; numeric transforms (9) and vocabularies of coarse_location,sex equal locked: True NA"
+contract_dry_run,A7_contract_dry_run,A7_XS_Ilsan_LFT_NODEPT_R2 Ilsan,LFT,0,0,TRUE,"ratio_augmented: train=20528 val=4456 test=35088 [A_test=5912;B_test=16120;B_val=13056]; numeric=19; numeric transforms (19) and vocabularies of coarse_location,sex equal locked: True NA"
+contract_dry_run,A7_contract_dry_run,A7_XS_Samsung_LFT_NODEPT_R2 Samsung,LFT,0,0,TRUE,"conventional: train=54472 val=13056 test=26488 [A_test=16120;B_test=5912;B_val=4456]; numeric=9; numeric transforms (9) and vocabularies of coarse_location,sex equal locked: True NA"
+contract_dry_run,A7_contract_dry_run,A7_XS_Samsung_LFT_NODEPT_R2 Samsung,LFT,0,0,TRUE,"ratio_augmented: train=54472 val=13056 test=26488 [A_test=16120;B_test=5912;B_val=4456]; numeric=19; numeric transforms (19) and vocabularies of coarse_location,sex equal locked: True NA"
+contract_dry_run,A7_contract_dry_run,A7_XS_Ilsan_TFT_NODEPT_R2 Ilsan,TFT,0,0,TRUE,"conventional: train=12660 val=2764 test=9620 [A_test=3512;B_test=3488;B_val=2620]; numeric=4; numeric transforms (4) and vocabularies of coarse_location,sex equal locked: True NA"
+contract_dry_run,A7_contract_dry_run,A7_XS_Ilsan_TFT_NODEPT_R2 Ilsan,TFT,0,0,TRUE,"ratio_augmented: train=12660 val=2764 test=9620 [A_test=3512;B_test=3488;B_val=2620]; numeric=7; numeric transforms (7) and vocabularies of coarse_location,sex equal locked: True NA"
+contract_dry_run,A7_contract_dry_run,A7_XS_Samsung_TFT_NODEPT_R2 Samsung,TFT,0,0,TRUE,"conventional: train=13628 val=2620 test=9764 [A_test=3488;B_test=3512;B_val=2764]; numeric=4; numeric transforms (4) and vocabularies of coarse_location,sex equal locked: True NA"
+contract_dry_run,A7_contract_dry_run,A7_XS_Samsung_TFT_NODEPT_R2 Samsung,TFT,0,0,TRUE,"ratio_augmented: train=13628 val=2620 test=9764 [A_test=3488;B_test=3512;B_val=2764]; numeric=7; numeric transforms (7) and vocabularies of coarse_location,sex equal locked: True NA"
+training,training_completed_DEPT,all,LFT+TFT,0,0,TRUE,A7_XS_Ilsan_LFT_DEPT attempts=1; A7_XS_Samsung_LFT_DEPT attempts=1; A7_XS_Ilsan_TFT_DEPT attempts=1; A7_XS_Samsung_TFT_DEPT attempts=1
+training,training_completed_NODEPT,all,LFT+TFT,0,0,TRUE,A7_XS_Ilsan_LFT_NODEPT attempts=1; A7_XS_Samsung_LFT_NODEPT attempts=1; A7_XS_Ilsan_TFT_NODEPT attempts=2; A7_XS_Samsung_TFT_NODEPT attempts=1
+training,training_completed_NODEPT_R2,all,LFT+TFT,0,0,TRUE,A7_XS_Ilsan_LFT_NODEPT_R2 attempts=1; A7_XS_Samsung_LFT_NODEPT_R2 attempts=1; A7_XS_Ilsan_TFT_NODEPT_R2 attempts=1; A7_XS_Samsung_TFT_NODEPT_R2 attempts=1
+evaluation,evaluator_blocks,Samsung,LFT,0,0,TRUE,16120 test records in 4030 four-record pair blocks
+evaluation,evaluator_blocks,Samsung,TFT,0,0,TRUE,3488 test records in 872 four-record pair blocks
+evaluation,evaluator_blocks,Ilsan,LFT,0,0,TRUE,5912 test records in 1478 four-record pair blocks
+evaluation,evaluator_blocks,Ilsan,TFT,0,0,TRUE,3512 test records in 878 four-record pair blocks
+evaluation,G0,Samsung,LFT,5.55111512312578e-16,1e-12,TRUE,fnn conventional: per-draw AUROC vs stored bootstrap
+evaluation,G0_unit_weight_metrics,Samsung,LFT,3.33066907387547e-16,1e-12,TRUE,"fnn conventional: AUROC, partial AUROC raw/normalised, sens, spec, threshold vs test_metrics.csv"
+evaluation,G0,Samsung,LFT,5.55111512312578e-16,1e-12,TRUE,fnn ratio_augmented: per-draw AUROC vs stored bootstrap
+evaluation,G0_unit_weight_metrics,Samsung,LFT,4.44089209850063e-16,1e-12,TRUE,"fnn ratio_augmented: AUROC, partial AUROC raw/normalised, sens, spec, threshold vs test_metrics.csv"
+evaluation,G0,Samsung,LFT,6.66133814775094e-16,1e-12,TRUE,rule conventional: per-draw AUROC vs stored bootstrap
+evaluation,G0_unit_weight_metrics,Samsung,LFT,2.1316282072803e-14,1e-12,TRUE,"rule conventional: AUROC, partial AUROC raw/normalised, sens, spec, threshold vs test_metrics.csv"
+evaluation,G0,Samsung,LFT,6.66133814775094e-16,1e-12,TRUE,rule ratio_augmented: per-draw AUROC vs stored bootstrap
+evaluation,G0_unit_weight_metrics,Samsung,LFT,2.1316282072803e-14,1e-12,TRUE,"rule ratio_augmented: AUROC, partial AUROC raw/normalised, sens, spec, threshold vs test_metrics.csv"
+evaluation,G0,Samsung,TFT,6.66133814775094e-16,1e-12,TRUE,fnn conventional: per-draw AUROC vs stored bootstrap
+evaluation,G0_unit_weight_metrics,Samsung,TFT,4.44089209850063e-16,1e-12,TRUE,"fnn conventional: AUROC, partial AUROC raw/normalised, sens, spec, threshold vs test_metrics.csv"
+evaluation,G0,Samsung,TFT,6.66133814775094e-16,1e-12,TRUE,fnn ratio_augmented: per-draw AUROC vs stored bootstrap
+evaluation,G0_unit_weight_metrics,Samsung,TFT,5.55111512312578e-16,1e-12,TRUE,"fnn ratio_augmented: AUROC, partial AUROC raw/normalised, sens, spec, threshold vs test_metrics.csv"
+evaluation,G0,Samsung,TFT,5.55111512312578e-16,1e-12,TRUE,rule conventional: per-draw AUROC vs stored bootstrap
+evaluation,G0_unit_weight_metrics,Samsung,TFT,7.105427357601e-15,1e-12,TRUE,"rule conventional: AUROC, partial AUROC raw/normalised, sens, spec, threshold vs test_metrics.csv"
+evaluation,G0,Samsung,TFT,5.55111512312578e-16,1e-12,TRUE,rule ratio_augmented: per-draw AUROC vs stored bootstrap
+evaluation,G0_unit_weight_metrics,Samsung,TFT,7.105427357601e-15,1e-12,TRUE,"rule ratio_augmented: AUROC, partial AUROC raw/normalised, sens, spec, threshold vs test_metrics.csv"
+evaluation,G0,Ilsan,LFT,5.55111512312578e-16,1e-12,TRUE,fnn conventional: per-draw AUROC vs stored bootstrap
+evaluation,G0_unit_weight_metrics,Ilsan,LFT,5.55111512312578e-16,1e-12,TRUE,"fnn conventional: AUROC, partial AUROC raw/normalised, sens, spec, threshold vs test_metrics.csv"
+evaluation,G0,Ilsan,LFT,5.55111512312578e-16,1e-12,TRUE,fnn ratio_augmented: per-draw AUROC vs stored bootstrap
+evaluation,G0_unit_weight_metrics,Ilsan,LFT,4.44089209850063e-16,1e-12,TRUE,"fnn ratio_augmented: AUROC, partial AUROC raw/normalised, sens, spec, threshold vs test_metrics.csv"
+evaluation,G0,Ilsan,LFT,6.66133814775094e-16,1e-12,TRUE,rule conventional: per-draw AUROC vs stored bootstrap
+evaluation,G0_unit_weight_metrics,Ilsan,LFT,1.4210854715202e-14,1e-12,TRUE,"rule conventional: AUROC, partial AUROC raw/normalised, sens, spec, threshold vs test_metrics.csv"
+evaluation,G0,Ilsan,LFT,6.66133814775094e-16,1e-12,TRUE,rule ratio_augmented: per-draw AUROC vs stored bootstrap
+evaluation,G0_unit_weight_metrics,Ilsan,LFT,1.4210854715202e-14,1e-12,TRUE,"rule ratio_augmented: AUROC, partial AUROC raw/normalised, sens, spec, threshold vs test_metrics.csv"
+evaluation,G0,Ilsan,TFT,6.66133814775094e-16,1e-12,TRUE,fnn conventional: per-draw AUROC vs stored bootstrap
+evaluation,G0_unit_weight_metrics,Ilsan,TFT,4.44089209850063e-16,1e-12,TRUE,"fnn conventional: AUROC, partial AUROC raw/normalised, sens, spec, threshold vs test_metrics.csv"
+evaluation,G0,Ilsan,TFT,6.66133814775094e-16,1e-12,TRUE,fnn ratio_augmented: per-draw AUROC vs stored bootstrap
+evaluation,G0_unit_weight_metrics,Ilsan,TFT,3.33066907387547e-16,1e-12,TRUE,"fnn ratio_augmented: AUROC, partial AUROC raw/normalised, sens, spec, threshold vs test_metrics.csv"
+evaluation,G0,Ilsan,TFT,5.55111512312578e-16,1e-12,TRUE,rule conventional: per-draw AUROC vs stored bootstrap
+evaluation,G0_unit_weight_metrics,Ilsan,TFT,3.5527136788005e-15,1e-12,TRUE,"rule conventional: AUROC, partial AUROC raw/normalised, sens, spec, threshold vs test_metrics.csv"
+evaluation,G0,Ilsan,TFT,5.55111512312578e-16,1e-12,TRUE,rule ratio_augmented: per-draw AUROC vs stored bootstrap
+evaluation,G0_unit_weight_metrics,Ilsan,TFT,3.5527136788005e-15,1e-12,TRUE,"rule ratio_augmented: AUROC, partial AUROC raw/normalised, sens, spec, threshold vs test_metrics.csv"
+evaluation,A7-1_DEPT_A_test_equals_locked,Ilsan,LFT,2.98023223876953e-08,1e-06,TRUE,A7_XS_Ilsan_LFT_DEPT conventional: max|A_test - locked| (validation max diff 0; model_seed 20260822)
+evaluation,A7-1_DEPT_A_test_equals_locked,Ilsan,LFT,5.96046447753906e-08,1e-06,TRUE,A7_XS_Ilsan_LFT_DEPT ratio_augmented: max|A_test - locked| (validation max diff 0; model_seed 20260822)
+evaluation,A7-1_DEPT_A_test_equals_locked,Samsung,LFT,0,1e-06,TRUE,A7_XS_Samsung_LFT_DEPT conventional: max|A_test - locked| (validation max diff 0; model_seed 20260822)
+evaluation,A7-1_DEPT_A_test_equals_locked,Samsung,LFT,0,1e-06,TRUE,A7_XS_Samsung_LFT_DEPT ratio_augmented: max|A_test - locked| (validation max diff 0; model_seed 20260822)
+evaluation,A7-1_DEPT_A_test_equals_locked,Ilsan,TFT,1.49011611938477e-08,1e-06,TRUE,A7_XS_Ilsan_TFT_DEPT conventional: max|A_test - locked| (validation max diff 0; model_seed 20260822)
+evaluation,A7-1_DEPT_A_test_equals_locked,Ilsan,TFT,0,1e-06,TRUE,A7_XS_Ilsan_TFT_DEPT ratio_augmented: max|A_test - locked| (validation max diff 0; model_seed 20260822)
+evaluation,A7-1_DEPT_A_test_equals_locked,Samsung,TFT,0,1e-06,TRUE,A7_XS_Samsung_TFT_DEPT conventional: max|A_test - locked| (validation max diff 0; model_seed 20260822)
+evaluation,A7-1_DEPT_A_test_equals_locked,Samsung,TFT,0,1e-06,TRUE,A7_XS_Samsung_TFT_DEPT ratio_augmented: max|A_test - locked| (validation max diff 0; model_seed 20260822)
+evaluation,NODEPT_prediction_contract,Samsung,LFT,0,0,TRUE,"A7_XS_Samsung_LFT_NODEPT conventional: origins mapped, seed, configuration, site, one threshold"
+evaluation,A7-4_NN_threshold_from_A_validation_controls_only,Samsung,LFT,0,0,TRUE,A7_XS_Samsung_LFT_NODEPT conventional: stored threshold bit-identical to order statistic of 6528 A validation controls (validation specificity 0.9900)
+evaluation,NODEPT_prediction_contract,Ilsan,LFT,0,0,TRUE,"A7_XS_Ilsan_LFT_NODEPT conventional: origins mapped, seed, configuration, site, one threshold"
+evaluation,A7-4_NN_threshold_from_A_validation_controls_only,Ilsan,LFT,0,0,TRUE,A7_XS_Ilsan_LFT_NODEPT conventional: stored threshold bit-identical to order statistic of 2228 A validation controls (validation specificity 0.9901)
+evaluation,A7-5_record_sets,Samsung,LFT,0,0,TRUE,conventional: A_test = locked Samsung_LFT test; B_test = locked Ilsan_LFT test (both roots)
+evaluation,NODEPT_prediction_contract,Samsung,LFT,0,0,TRUE,"A7_XS_Samsung_LFT_NODEPT ratio_augmented: origins mapped, seed, configuration, site, one threshold"
+evaluation,A7-4_NN_threshold_from_A_validation_controls_only,Samsung,LFT,0,0,TRUE,A7_XS_Samsung_LFT_NODEPT ratio_augmented: stored threshold bit-identical to order statistic of 6528 A validation controls (validation specificity 0.9900)
+evaluation,NODEPT_prediction_contract,Ilsan,LFT,0,0,TRUE,"A7_XS_Ilsan_LFT_NODEPT ratio_augmented: origins mapped, seed, configuration, site, one threshold"
+evaluation,A7-4_NN_threshold_from_A_validation_controls_only,Ilsan,LFT,0,0,TRUE,A7_XS_Ilsan_LFT_NODEPT ratio_augmented: stored threshold bit-identical to order statistic of 2228 A validation controls (validation specificity 0.9901)
+evaluation,A7-5_record_sets,Samsung,LFT,0,0,TRUE,ratio_augmented: A_test = locked Samsung_LFT test; B_test = locked Ilsan_LFT test (both roots)
+evaluation,rule_shadow_rows,Samsung,LFT,0,0,TRUE,""
+evaluation,A7-3_rule_feature_set,Samsung,LFT,0,0,TRUE,conventional: 8 inputs (A's conv__ )
+evaluation,A7-3_rule_scales_equal_locked,Samsung,LFT,2.77555756156289e-16,1e-12,TRUE,conventional: centres and scales of 8 inputs vs rule_feature_scalers.csv (27236 training controls)
+evaluation,A7-3_A_to_A_rule_scores_equal_locked,Samsung,LFT,0,1e-12,TRUE,conventional: 29176 A validation + test records
+evaluation,A7-4_rule_threshold_locked,Samsung,LFT,2.1316282072803e-14,1e-12,TRUE,conventional: A's validation order statistic bit-identical to the locked rule threshold 39.45770943 (= rule_validation_thresholds.csv)
+evaluation,A7-3_rule_feature_set,Samsung,LFT,0,0,TRUE,ratio_augmented: 18 inputs (A's conv__ + A's ratio list)
+evaluation,A7-3_rule_scales_equal_locked,Samsung,LFT,4.9960036108132e-16,1e-12,TRUE,ratio_augmented: centres and scales of 18 inputs vs rule_feature_scalers.csv (27236 training controls)
+evaluation,A7-3_A_to_A_rule_scores_equal_locked,Samsung,LFT,0,1e-12,TRUE,ratio_augmented: 29176 A validation + test records
+evaluation,A7-4_rule_threshold_locked,Samsung,LFT,2.1316282072803e-14,1e-12,TRUE,ratio_augmented: A's validation order statistic bit-identical to the locked rule threshold 39.45770943 (= rule_validation_thresholds.csv)
+evaluation,NODEPT_prediction_contract,Ilsan,LFT,0,0,TRUE,"A7_XS_Ilsan_LFT_NODEPT conventional: origins mapped, seed, configuration, site, one threshold"
+evaluation,A7-4_NN_threshold_from_A_validation_controls_only,Ilsan,LFT,0,0,TRUE,A7_XS_Ilsan_LFT_NODEPT conventional: stored threshold bit-identical to order statistic of 2228 A validation controls (validation specificity 0.9901)
+evaluation,NODEPT_prediction_contract,Samsung,LFT,0,0,TRUE,"A7_XS_Samsung_LFT_NODEPT conventional: origins mapped, seed, configuration, site, one threshold"
+evaluation,A7-4_NN_threshold_from_A_validation_controls_only,Samsung,LFT,0,0,TRUE,A7_XS_Samsung_LFT_NODEPT conventional: stored threshold bit-identical to order statistic of 6528 A validation controls (validation specificity 0.9900)
+evaluation,A7-5_record_sets,Ilsan,LFT,0,0,TRUE,conventional: A_test = locked Ilsan_LFT test; B_test = locked Samsung_LFT test (both roots)
+evaluation,NODEPT_prediction_contract,Ilsan,LFT,0,0,TRUE,"A7_XS_Ilsan_LFT_NODEPT ratio_augmented: origins mapped, seed, configuration, site, one threshold"
+evaluation,A7-4_NN_threshold_from_A_validation_controls_only,Ilsan,LFT,0,0,TRUE,A7_XS_Ilsan_LFT_NODEPT ratio_augmented: stored threshold bit-identical to order statistic of 2228 A validation controls (validation specificity 0.9901)
+evaluation,NODEPT_prediction_contract,Samsung,LFT,0,0,TRUE,"A7_XS_Samsung_LFT_NODEPT ratio_augmented: origins mapped, seed, configuration, site, one threshold"
+evaluation,A7-4_NN_threshold_from_A_validation_controls_only,Samsung,LFT,0,0,TRUE,A7_XS_Samsung_LFT_NODEPT ratio_augmented: stored threshold bit-identical to order statistic of 6528 A validation controls (validation specificity 0.9900)
+evaluation,A7-5_record_sets,Ilsan,LFT,0,0,TRUE,ratio_augmented: A_test = locked Ilsan_LFT test; B_test = locked Samsung_LFT test (both roots)
+evaluation,rule_shadow_rows,Ilsan,LFT,0,0,TRUE,""
+evaluation,A7-3_rule_feature_set,Ilsan,LFT,0,0,TRUE,conventional: 8 inputs (A's conv__ )
+evaluation,A7-3_rule_scales_equal_locked,Ilsan,LFT,8.88178419700125e-16,1e-12,TRUE,conventional: centres and scales of 8 inputs vs rule_feature_scalers.csv (10264 training controls)
+evaluation,A7-3_A_to_A_rule_scores_equal_locked,Ilsan,LFT,0,1e-12,TRUE,conventional: 10368 A validation + test records
+evaluation,A7-4_rule_threshold_locked,Ilsan,LFT,1.4210854715202e-14,1e-12,TRUE,conventional: A's validation order statistic bit-identical to the locked rule threshold 37.26561446 (= rule_validation_thresholds.csv)
+evaluation,A7-3_rule_feature_set,Ilsan,LFT,0,0,TRUE,ratio_augmented: 18 inputs (A's conv__ + A's ratio list)
+evaluation,A7-3_rule_scales_equal_locked,Ilsan,LFT,8.88178419700125e-16,1e-12,TRUE,ratio_augmented: centres and scales of 18 inputs vs rule_feature_scalers.csv (10264 training controls)
+evaluation,A7-3_A_to_A_rule_scores_equal_locked,Ilsan,LFT,0,1e-12,TRUE,ratio_augmented: 10368 A validation + test records
+evaluation,A7-4_rule_threshold_locked,Ilsan,LFT,1.4210854715202e-14,1e-12,TRUE,ratio_augmented: A's validation order statistic bit-identical to the locked rule threshold 37.26561446 (= rule_validation_thresholds.csv)
+evaluation,NODEPT_prediction_contract,Samsung,TFT,0,0,TRUE,"A7_XS_Samsung_TFT_NODEPT conventional: origins mapped, seed, configuration, site, one threshold"
+evaluation,A7-4_NN_threshold_from_A_validation_controls_only,Samsung,TFT,0,0,TRUE,A7_XS_Samsung_TFT_NODEPT conventional: stored threshold bit-identical to order statistic of 1310 A validation controls (validation specificity 0.9901)
+evaluation,NODEPT_prediction_contract,Ilsan,TFT,0,0,TRUE,"A7_XS_Ilsan_TFT_NODEPT conventional: origins mapped, seed, configuration, site, one threshold"
+evaluation,A7-4_NN_threshold_from_A_validation_controls_only,Ilsan,TFT,0,0,TRUE,A7_XS_Ilsan_TFT_NODEPT conventional: stored threshold bit-identical to order statistic of 1382 A validation controls (validation specificity 0.9906)
+evaluation,A7-5_record_sets,Samsung,TFT,0,0,TRUE,conventional: A_test = locked Samsung_TFT test; B_test = locked Ilsan_TFT test (both roots)
+evaluation,NODEPT_prediction_contract,Samsung,TFT,0,0,TRUE,"A7_XS_Samsung_TFT_NODEPT ratio_augmented: origins mapped, seed, configuration, site, one threshold"
+evaluation,A7-4_NN_threshold_from_A_validation_controls_only,Samsung,TFT,0,0,TRUE,A7_XS_Samsung_TFT_NODEPT ratio_augmented: stored threshold bit-identical to order statistic of 1310 A validation controls (validation specificity 0.9901)
+evaluation,NODEPT_prediction_contract,Ilsan,TFT,0,0,TRUE,"A7_XS_Ilsan_TFT_NODEPT ratio_augmented: origins mapped, seed, configuration, site, one threshold"
+evaluation,A7-4_NN_threshold_from_A_validation_controls_only,Ilsan,TFT,0,0,TRUE,A7_XS_Ilsan_TFT_NODEPT ratio_augmented: stored threshold bit-identical to order statistic of 1382 A validation controls (validation specificity 0.9906)
+evaluation,A7-5_record_sets,Samsung,TFT,0,0,TRUE,ratio_augmented: A_test = locked Samsung_TFT test; B_test = locked Ilsan_TFT test (both roots)
+evaluation,rule_shadow_rows,Samsung,TFT,0,0,TRUE,""
+evaluation,A7-3_rule_feature_set,Samsung,TFT,0,0,TRUE,conventional: 3 inputs (A's conv__ )
+evaluation,A7-3_rule_scales_equal_locked,Samsung,TFT,2.22044604925031e-16,1e-12,TRUE,conventional: centres and scales of 3 inputs vs rule_feature_scalers.csv (6814 training controls)
+evaluation,A7-3_A_to_A_rule_scores_equal_locked,Samsung,TFT,0,1e-12,TRUE,conventional: 6108 A validation + test records
+evaluation,A7-4_rule_threshold_locked,Samsung,TFT,7.105427357601e-15,1e-12,TRUE,conventional: A's validation order statistic bit-identical to the locked rule threshold 35.60889653 (= rule_validation_thresholds.csv)
+evaluation,A7-3_rule_feature_set,Samsung,TFT,0,0,TRUE,ratio_augmented: 6 inputs (A's conv__ + A's ratio list)
+evaluation,A7-3_rule_scales_equal_locked,Samsung,TFT,4.44089209850063e-16,1e-12,TRUE,ratio_augmented: centres and scales of 6 inputs vs rule_feature_scalers.csv (6814 training controls)
+evaluation,A7-3_A_to_A_rule_scores_equal_locked,Samsung,TFT,0,1e-12,TRUE,ratio_augmented: 6108 A validation + test records
+evaluation,A7-4_rule_threshold_locked,Samsung,TFT,7.105427357601e-15,1e-12,TRUE,ratio_augmented: A's validation order statistic bit-identical to the locked rule threshold 35.60889653 (= rule_validation_thresholds.csv)
+evaluation,NODEPT_prediction_contract,Ilsan,TFT,0,0,TRUE,"A7_XS_Ilsan_TFT_NODEPT conventional: origins mapped, seed, configuration, site, one threshold"
+evaluation,A7-4_NN_threshold_from_A_validation_controls_only,Ilsan,TFT,0,0,TRUE,A7_XS_Ilsan_TFT_NODEPT conventional: stored threshold bit-identical to order statistic of 1382 A validation controls (validation specificity 0.9906)
+evaluation,NODEPT_prediction_contract,Samsung,TFT,0,0,TRUE,"A7_XS_Samsung_TFT_NODEPT conventional: origins mapped, seed, configuration, site, one threshold"
+evaluation,A7-4_NN_threshold_from_A_validation_controls_only,Samsung,TFT,0,0,TRUE,A7_XS_Samsung_TFT_NODEPT conventional: stored threshold bit-identical to order statistic of 1310 A validation controls (validation specificity 0.9901)
+evaluation,A7-5_record_sets,Ilsan,TFT,0,0,TRUE,conventional: A_test = locked Ilsan_TFT test; B_test = locked Samsung_TFT test (both roots)
+evaluation,NODEPT_prediction_contract,Ilsan,TFT,0,0,TRUE,"A7_XS_Ilsan_TFT_NODEPT ratio_augmented: origins mapped, seed, configuration, site, one threshold"
+evaluation,A7-4_NN_threshold_from_A_validation_controls_only,Ilsan,TFT,0,0,TRUE,A7_XS_Ilsan_TFT_NODEPT ratio_augmented: stored threshold bit-identical to order statistic of 1382 A validation controls (validation specificity 0.9906)
+evaluation,NODEPT_prediction_contract,Samsung,TFT,0,0,TRUE,"A7_XS_Samsung_TFT_NODEPT ratio_augmented: origins mapped, seed, configuration, site, one threshold"
+evaluation,A7-4_NN_threshold_from_A_validation_controls_only,Samsung,TFT,0,0,TRUE,A7_XS_Samsung_TFT_NODEPT ratio_augmented: stored threshold bit-identical to order statistic of 1310 A validation controls (validation specificity 0.9901)
+evaluation,A7-5_record_sets,Ilsan,TFT,0,0,TRUE,ratio_augmented: A_test = locked Ilsan_TFT test; B_test = locked Samsung_TFT test (both roots)
+evaluation,rule_shadow_rows,Ilsan,TFT,0,0,TRUE,""
+evaluation,A7-3_rule_feature_set,Ilsan,TFT,0,0,TRUE,conventional: 3 inputs (A's conv__ )
+evaluation,A7-3_rule_scales_equal_locked,Ilsan,TFT,4.44089209850063e-16,1e-12,TRUE,conventional: centres and scales of 3 inputs vs rule_feature_scalers.csv (6330 training controls)
+evaluation,A7-3_A_to_A_rule_scores_equal_locked,Ilsan,TFT,0,1e-12,TRUE,conventional: 6276 A validation + test records
+evaluation,A7-4_rule_threshold_locked,Ilsan,TFT,3.5527136788005e-15,1e-12,TRUE,conventional: A's validation order statistic bit-identical to the locked rule threshold 16.24909557 (= rule_validation_thresholds.csv)
+evaluation,A7-3_rule_feature_set,Ilsan,TFT,0,0,TRUE,ratio_augmented: 6 inputs (A's conv__ + A's ratio list)
+evaluation,A7-3_rule_scales_equal_locked,Ilsan,TFT,4.44089209850063e-16,1e-12,TRUE,ratio_augmented: centres and scales of 6 inputs vs rule_feature_scalers.csv (6330 training controls)
+evaluation,A7-3_A_to_A_rule_scores_equal_locked,Ilsan,TFT,0,1e-12,TRUE,ratio_augmented: 6276 A validation + test records
+evaluation,A7-4_rule_threshold_locked,Ilsan,TFT,3.5527136788005e-15,1e-12,TRUE,ratio_augmented: A's validation order statistic bit-identical to the locked rule threshold 16.24909557 (= rule_validation_thresholds.csv)

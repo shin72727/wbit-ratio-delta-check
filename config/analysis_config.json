@@ -1,0 +1,118 @@
+{
+  "analysis_id": "<analysis identifier>",
+  "created": "2026-08-18",
+  "input_root": "<data root>",
+  "output_root": "<analysis root>",
+  "r_version": "4.5.3",
+  "python_executable": "<python environment>/Scripts/python.exe",
+  "minimum_prior_panels": 2,
+  "minimum_history_gap_hours": 24,
+  "index_strategy": "latest_eligible_complete_panel_per_patient",
+  "patient_identity_reconciliation": {
+    "scope": "site-wide across CBC, LFT, and TFT before patient splitting",
+    "edge_key": ["barcode", "collection_date"],
+    "required_metadata_concordance": ["sex", "age", "department", "coarse_location"],
+    "component_rule": "transitive connected components of exact shared-specimen edges",
+    "unsafe_action": "do not link; ambiguous incomplete panels remain excluded"
+  },
+  "split_percentages": {"train": 64, "validation": 16, "test": 20},
+  "split_hash_salt": "<split salt>",
+  "ratio_definition": "canonical unordered log-ratio log(A)-log(B)",
+  "ratio_minimum_positive_fraction": 0.995,
+  "ratio_minimum_repeated_patients": 100,
+  "selected_ratio_counts": {"CBC": 10, "LFT": 10, "TFT": 3},
+  "pairing": {
+    "primary_strata": ["collection_date", "coarse_location"],
+    "reciprocal_without_replacement": true,
+    "drop_unpaired_odd_event": true,
+    "exact_simulated_class_fraction": 0.5
+  },
+  "seeds": {
+    "pair_train": 20260819,
+    "pair_validation": 20260820,
+    "pair_test": 20260821,
+    "fnn": 20260822,
+    "bootstrap": 20260901
+  },
+  "fnn": {
+    "hidden_units": [64, 32],
+    "activation": "relu",
+    "batch_normalisation": true,
+    "dropout": 0.3,
+    "optimizer": "adam",
+    "learning_rate": 0.001,
+    "loss": "binary_crossentropy",
+    "epochs": 20,
+    "batch_size": 512,
+    "prediction_batch_size": 4096,
+    "numeric_scaling": "training-control median and IQR/1.349; MAD fallback",
+    "scaled_clip": 20
+  },
+  "rule": {
+    "centre": "training-control median",
+    "scale": "1.4826*MAD; IQR/1.349 fallback",
+    "score": "maximum absolute robust z score"
+  },
+  "operating_threshold": {
+    "source": "validation controls",
+    "target_specificity": 0.99
+  },
+  "bootstrap_replicates": 2000,
+  "sites": {
+    "Ilsan": {
+      "study_start": "2019-01-01",
+      "study_end": "2023-12-31",
+      "time_semantics": "stored local clock time tagged UTC; calendar date is used without timezone conversion",
+      "patient_col": "등록번호",
+      "barcode_col": "바코드번호",
+      "analyte_col": "검사명",
+      "result_col": "결과",
+      "sex_col": "성별",
+      "age_col": "나이",
+      "department_col": "과",
+      "location_col": "병실",
+      "collection_col": "채혈일시",
+      "result_time_col": "결과일시",
+      "location_mapping": "외래=Outpatient; all other non-missing room codes=Inpatient; missing=Unknown"
+    },
+    "Samsung": {
+      "study_start": "2021-01-01",
+      "study_end": "2023-12-31",
+      "time_semantics": "result-report calendar date proxy; actual collection time is unavailable",
+      "patient_col": "등록번호",
+      "barcode_col": "바코드번호",
+      "analyte_col": "검사명",
+      "result_col": "결과",
+      "sex_col": "성별",
+      "age_col": "나이",
+      "department_col": "과",
+      "location_col": "입원/외래",
+      "collection_col": "채혈일시",
+      "result_time_col": "결과일시",
+      "location_mapping": "입원=Inpatient; 외래=Outpatient; missing=Unknown"
+    }
+  },
+  "panels": {
+    "CBC": {
+      "analytes": ["HB", "HCT", "WBC", "PLT", "Neutrophil", "Lymphocyte", "Monocyte", "Eosinophil", "Basophil", "Neutrophil(절대치)", "MCV", "MCH", "MCHC", "RBC Count"],
+      "source_files": {
+        "Ilsan": "CBC_data_all_clean_w16.fst",
+        "Samsung": "samsungdata/CBC_data_all_clean_w16_samsung.fst"
+      }
+    },
+    "LFT": {
+      "analytes": ["AST (GOT)", "ALT (GPT)", "ALP", "γ-GT", "Protein", "Albumin", "Cholesterol", "Bilirubin, Total"],
+      "source_files": {
+        "Ilsan": "LFT_data_all_clean_w8.fst",
+        "Samsung": "samsungdata/LFT_data_all_clean_w8_samsung.fst"
+      }
+    },
+    "TFT": {
+      "analytes": ["T3", "T4, Free", "TSH"],
+      "source_files": {
+        "Ilsan": "TFT_data_all_clean_w3.fst",
+        "Samsung": "samsungdata/TFT_data_all_clean_w3_samsung.fst"
+      }
+    }
+  }
+}

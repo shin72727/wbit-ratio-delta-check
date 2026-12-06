@@ -1,0 +1,25 @@
+path,bytes,modified_utc
+<analysis root>/outputs/predictions/fnn/Ilsan_CBC_conventional_predictions.parquet,6911190,2026-08-18T02:20:44Z
+<analysis root>/outputs/predictions/fnn/Ilsan_CBC_ratio_augmented_predictions.parquet,6910971,2026-08-18T02:20:44Z
+<analysis root>/outputs/predictions/fnn/Ilsan_LFT_conventional_predictions.parquet,1202815,2026-08-18T02:20:45Z
+<analysis root>/outputs/predictions/fnn/Ilsan_LFT_ratio_augmented_predictions.parquet,1202817,2026-08-18T02:20:45Z
+<analysis root>/outputs/predictions/fnn/Ilsan_TFT_conventional_predictions.parquet,728072,2026-08-18T02:20:45Z
+<analysis root>/outputs/predictions/fnn/Ilsan_TFT_ratio_augmented_predictions.parquet,727984,2026-08-18T02:20:45Z
+<analysis root>/outputs/predictions/fnn/Samsung_CBC_conventional_predictions.parquet,23843520,2026-08-18T02:20:46Z
+<analysis root>/outputs/predictions/fnn/Samsung_CBC_ratio_augmented_predictions.parquet,23842765,2026-08-18T02:20:47Z
+<analysis root>/outputs/predictions/fnn/Samsung_LFT_conventional_predictions.parquet,3451981,2026-08-18T02:20:48Z
+<analysis root>/outputs/predictions/fnn/Samsung_LFT_ratio_augmented_predictions.parquet,3451498,2026-08-18T02:20:48Z
+<analysis root>/outputs/predictions/fnn/Samsung_TFT_conventional_predictions.parquet,708932,2026-08-18T02:20:48Z
+<analysis root>/outputs/predictions/fnn/Samsung_TFT_ratio_augmented_predictions.parquet,709056,2026-08-18T02:20:48Z
+<analysis root>/outputs/predictions/rule/Ilsan_CBC_conventional_predictions.parquet,5657576,2026-08-18T02:03:04Z
+<analysis root>/outputs/predictions/rule/Ilsan_CBC_ratio_augmented_predictions.parquet,5733778,2026-08-18T02:03:05Z
+<analysis root>/outputs/predictions/rule/Ilsan_LFT_conventional_predictions.parquet,1104432,2026-08-18T02:03:09Z
+<analysis root>/outputs/predictions/rule/Ilsan_LFT_ratio_augmented_predictions.parquet,1122491,2026-08-18T02:03:09Z
+<analysis root>/outputs/predictions/rule/Ilsan_TFT_conventional_predictions.parquet,669630,2026-08-18T02:03:11Z
+<analysis root>/outputs/predictions/rule/Ilsan_TFT_ratio_augmented_predictions.parquet,683172,2026-08-18T02:03:11Z
+<analysis root>/outputs/predictions/rule/Samsung_CBC_conventional_predictions.parquet,15362164,2026-08-18T02:03:40Z
+<analysis root>/outputs/predictions/rule/Samsung_CBC_ratio_augmented_predictions.parquet,15546035,2026-08-18T02:03:42Z
+<analysis root>/outputs/predictions/rule/Samsung_LFT_conventional_predictions.parquet,3068294,2026-08-18T02:03:52Z
+<analysis root>/outputs/predictions/rule/Samsung_LFT_ratio_augmented_predictions.parquet,3128025,2026-08-18T02:03:53Z
+<analysis root>/outputs/predictions/rule/Samsung_TFT_conventional_predictions.parquet,656930,2026-08-18T02:03:55Z
+<analysis root>/outputs/predictions/rule/Samsung_TFT_ratio_augmented_predictions.parquet,667444,2026-08-18T02:03:55Z

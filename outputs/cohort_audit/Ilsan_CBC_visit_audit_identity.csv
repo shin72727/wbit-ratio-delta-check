@@ -1,0 +1,2 @@
+site,panel,raw_patient_ids,linked_raw_patient_ids,reconciled_patient_ids,excluded_conflicting_events,complete_visits,patients,identity_reconciled_visits,first_collection,last_collection
+Ilsan,CBC,209348,0,209348,0,978488,209348,0,2019-01-01,2023-12-31

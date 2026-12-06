@@ -1,0 +1,107 @@
+site,panel,feature,type,eligible_icc_rank,value_source,missing_fraction_train_controls,missing_fraction_all,imputation_median,rule_centre,rule_scale,rule_scale_source,nn_centre,nn_scale,nn_scale_source
+Samsung,LFT,conv__a01,raw_delta,,locked conv__,0,0,,0,5.9304,1.4826*MAD,0,5.93031875463306,IQR/1.349
+Samsung,LFT,conv__a02,raw_delta,,locked conv__,0,0,,0,5.9304,1.4826*MAD,0,5.93031875463306,IQR/1.349
+Samsung,LFT,conv__a03,raw_delta,,locked conv__,0,0,,1,8.8956,1.4826*MAD,1,8.89547813194959,IQR/1.349
+Samsung,LFT,conv__a04,raw_delta,,locked conv__,0,0,,0,5.9304,1.4826*MAD,0,5.93031875463306,IQR/1.349
+Samsung,LFT,conv__a05,raw_delta,,locked conv__,0,0,,0,0.44478,1.4826*MAD,0,0.370644922164566,IQR/1.349
+Samsung,LFT,conv__a06,raw_delta,,locked conv__,0,0,,0,0.29652,1.4826*MAD,0,0.296515937731653,IQR/1.349
+Samsung,LFT,conv__a07,raw_delta,,locked conv__,0,0,,1,20.7564,1.4826*MAD,1,20.7561156412157,IQR/1.349
+Samsung,LFT,conv__a08,raw_delta,,locked conv__,0,0,,0,0.14826,1.4826*MAD,0,0.22238695329874,IQR/1.349
+Samsung,LFT,ln__a01,log_delta,,"reconstructed, train-control median imputed",0,0,0,0,0.240950564873401,1.4826*MAD,0,0.240408207251251,IQR/1.349
+Samsung,LFT,ln__a02,log_delta,,"reconstructed, train-control median imputed",0,0,0,0,0.330832629178447,1.4826*MAD,0,0.330828096833521,IQR/1.349
+Samsung,LFT,ln__a03,log_delta,,"reconstructed, train-control median imputed",0,0,0.0133341235410804,0.0133341235410804,0.133740239035684,1.4826*MAD,0.0133341235410804,0.133680231925769,IQR/1.349
+Samsung,LFT,ln__a04,log_delta,,"reconstructed, train-control median imputed",0,0,0,0,0.247674385921611,1.4826*MAD,0,0.251226346619589,IQR/1.349
+Samsung,LFT,ln__a05,log_delta,,"reconstructed, train-control median imputed",0,0,0,0,0.0566667701272248,1.4826*MAD,0,0.0515888004441774,IQR/1.349
+Samsung,LFT,ln__a06,log_delta,,"reconstructed, train-control median imputed",0,0,0,0,0.0630988843373071,1.4826*MAD,0,0.0631266184879962,IQR/1.349
+Samsung,LFT,ln__a07,log_delta,,"reconstructed, train-control median imputed",0,0,0.00554018037561566,0.00554018037561566,0.122124270481015,1.4826*MAD,0.00554018037561566,0.122378315078662,IQR/1.349
+Samsung,LFT,ln__a08,log_delta,,"reconstructed, train-control median imputed",0,0,0,0,0.330832629178447,1.4826*MAD,0,0.314169197017317,IQR/1.349
+Samsung,LFT,ratio__lr__a04__a07,log_ratio_delta,1,locked ratio_conv__ (stored),0,0,-0.00416540844530711,-0.00416540844530711,0.262028970316511,1.4826*MAD,-0.00416540844530711,0.262466723502967,IQR/1.349
+Samsung,LFT,ratio__lr__a03__a06,log_ratio_delta,2,locked ratio_conv__ (stored),0,0,0.0155627913442515,0.0155627913442515,0.134465531493059,1.4826*MAD,0.0155627913442515,0.134604929715266,IQR/1.349
+Samsung,LFT,ratio__lr__a04__a06,log_ratio_delta,3,locked ratio_conv__ (stored),0,0,0,0,0.250445264804428,1.4826*MAD,0,0.250358962802416,IQR/1.349
+Samsung,LFT,ratio__lr__a03__a04,log_ratio_delta,4,locked ratio_conv__ (stored),0,0,0.0143042039587382,0.0143042039587382,0.251717164717502,1.4826*MAD,0.0143042039587382,0.25178902387069,IQR/1.349
+Samsung,LFT,ratio__lr__a04__a05,log_ratio_delta,5,locked ratio_conv__ (stored),0,0,0,0,0.239576369834095,1.4826*MAD,0,0.240139548136527,IQR/1.349
+Samsung,LFT,ratio__lr__a03__a07,log_ratio_delta,6,locked ratio_conv__ (stored),0,0,0.0093655867759268,0.0093655867759268,0.178106907875881,1.4826*MAD,0.0093655867759268,0.177964756560911,IQR/1.349
+Samsung,LFT,ratio__lr__a03__a05,log_ratio_delta,7,locked ratio_conv__ (stored),0,0,0.010795567232742,0.010795567232742,0.126793495587946,1.4826*MAD,0.010795567232742,0.126662341054621,IQR/1.349
+Samsung,LFT,ratio__lr__a01__a04,log_ratio_delta,8,locked ratio_conv__ (stored),0,0,0.0177645501356825,0.0177645501356825,0.301366768466642,1.4826*MAD,0.0177645501356825,0.301557246334564,IQR/1.349
+Samsung,LFT,ratio__lr__a02__a04,log_ratio_delta,9,locked ratio_conv__ (stored),0,0,0,0,0.326699845234333,1.4826*MAD,0,0.323734359979444,IQR/1.349
+Samsung,LFT,ratio__lr__a04__a08,log_ratio_delta,10,locked ratio_conv__ (stored),0,0,-0.0158743491572901,-0.0158743491572901,0.417466823576352,1.4826*MAD,-0.0158743491572901,0.416952451384603,IQR/1.349
+Samsung,LFT,ratio__lr__a05__a06,log_ratio_delta,11,"reconstructed, train-control median imputed",0,0,0.0060897813341898,0.0060897813341898,0.0491586049511964,1.4826*MAD,0.0060897813341898,0.0489760920235191,IQR/1.349
+Samsung,LFT,ratio__lr__a05__a07,log_ratio_delta,12,"reconstructed, train-control median imputed",0,0,-0.0015684780960088,-0.0015684780960088,0.115107902569715,1.4826*MAD,-0.0015684780960088,0.114864311122014,IQR/1.349
+Samsung,LFT,ratio__lr__a03__a08,log_ratio_delta,13,"reconstructed, train-control median imputed",0,0,0,0,0.355338972251311,1.4826*MAD,0,0.354954565377322,IQR/1.349
+Samsung,LFT,ratio__lr__a06__a07,log_ratio_delta,14,"reconstructed, train-control median imputed",0,0,-0.00699347301616249,-0.00699347301616249,0.116047509685036,1.4826*MAD,-0.00699347301616249,0.116223279195515,IQR/1.349
+Samsung,LFT,ratio__lr__a07__a08,log_ratio_delta,15,"reconstructed, train-control median imputed",0,0,-0.0152674721307884,-0.0152674721307884,0.339743711233612,1.4826*MAD,-0.0152674721307884,0.339952058979328,IQR/1.349
+Samsung,LFT,ratio__lr__a06__a08,log_ratio_delta,16,"reconstructed, train-control median imputed",0,0,-0.0215062052209638,-0.0215062052209638,0.309499887031964,1.4826*MAD,-0.0215062052209638,0.313602291783355,IQR/1.349
+Samsung,LFT,ratio__lr__a05__a08,log_ratio_delta,17,"reconstructed, train-control median imputed",0,0,-0.0134230203321404,-0.0134230203321404,0.311543652193631,1.4826*MAD,-0.0134230203321404,0.312154821200786,IQR/1.349
+Samsung,LFT,ratio__lr__a02__a03,log_ratio_delta,18,"reconstructed, train-control median imputed",0,0,-0.0118344576470026,-0.0118344576470026,0.341991477052535,1.4826*MAD,-0.0118344576470026,0.341967403398194,IQR/1.349
+Samsung,LFT,ratio__lr__a01__a07,log_ratio_delta,19,"reconstructed, train-control median imputed",0,0,0.0127340215451988,0.0127340215451988,0.271656018150845,1.4826*MAD,0.0127340215451988,0.271555803587264,IQR/1.349
+Samsung,LFT,ratio__lr__a01__a02,log_ratio_delta,20,"reconstructed, train-control median imputed",0,0,0.0123306124574789,0.0123306124574789,0.23044267681112,1.4826*MAD,0.0123306124574789,0.230709413523936,IQR/1.349
+Samsung,LFT,ratio__lr__a01__a03,log_ratio_delta,21,"reconstructed, train-control median imputed",0,0,0.00191405145797607,0.00191405145797607,0.26830714509919,1.4826*MAD,0.00191405145797607,0.268010648718125,IQR/1.349
+Samsung,LFT,ratio__lr__a01__a06,log_ratio_delta,22,"reconstructed, train-control median imputed",0,0,0.0198786209128624,0.0198786209128624,0.24233622935599,1.4826*MAD,0.0198786209128624,0.243207267430142,IQR/1.349
+Samsung,LFT,ratio__lr__a01__a08,log_ratio_delta,23,"reconstructed, train-control median imputed",0,0,0,0,0.396564906748056,1.4826*MAD,0,0.396320053644068,IQR/1.349
+Samsung,LFT,ratio__lr__a02__a08,log_ratio_delta,24,"reconstructed, train-control median imputed",0,0,-0.0130720815673526,-0.0130720815673526,0.467784501622004,1.4826*MAD,-0.0130720815673526,0.469878156985431,IQR/1.349
+Samsung,LFT,ratio__lr__a02__a07,log_ratio_delta,25,"reconstructed, train-control median imputed",0,0,-0.00063795135162481,-0.00063795135162481,0.350743274510897,1.4826*MAD,-0.00063795135162481,0.350374642044356,IQR/1.349
+Samsung,LFT,ratio__lr__a02__a06,log_ratio_delta,26,"reconstructed, train-control median imputed",0,0,0.00155159069141919,0.00155159069141919,0.331316229060672,1.4826*MAD,0.00155159069141919,0.331149514739541,IQR/1.349
+Samsung,LFT,ratio__lr__a01__a05,log_ratio_delta,27,"reconstructed, train-control median imputed",0,0,0.012903404835908,0.012903404835908,0.233486717845065,1.4826*MAD,0.012903404835908,0.233389434548525,IQR/1.349
+Samsung,LFT,ratio__lr__a02__a05,log_ratio_delta,28,"reconstructed, train-control median imputed",0,0,0,0,0.328477426141463,1.4826*MAD,0,0.328387661942327,IQR/1.349
+Samsung,TFT,conv__a01,raw_delta,,locked conv__,0,0,,-1,17.7912,1.4826*MAD,-1,17.939214232765,IQR/1.349
+Samsung,TFT,conv__a02,raw_delta,,locked conv__,0,0,,0.01,0.177912,1.4826*MAD,0.01,0.185322461082283,IQR/1.349
+Samsung,TFT,conv__a03,raw_delta,,locked conv__,0,0,,0,1.423296,1.4826*MAD,0,1.42735359525575,IQR/1.349
+Samsung,TFT,ln__a01,log_delta,,"reconstructed, train-control median imputed",0,0,-0.011358327798737,-0.011358327798737,0.171874204627047,1.4826*MAD,-0.011358327798737,0.1718959918179,IQR/1.349
+Samsung,TFT,ln__a02,log_delta,,"reconstructed, train-control median imputed",0,0,0.0100503358535015,0.0100503358535015,0.147759614409732,1.4826*MAD,0.0100503358535015,0.148519730681283,IQR/1.349
+Samsung,TFT,ln__a03,log_delta,,"reconstructed, train-control median imputed",0,0,0,0,0.68661766154801,1.4826*MAD,0,0.68268373844421,IQR/1.349
+Samsung,TFT,ratio__lr__a01__a02,log_ratio_delta,1,locked ratio_conv__ (stored),0,0,-0.0242458903238711,-0.0242458903238711,0.192568172526387,1.4826*MAD,-0.0242458903238711,0.192314436408892,IQR/1.349
+Samsung,TFT,ratio__lr__a01__a03,log_ratio_delta,2,locked ratio_conv__ (stored),0,0,-0.0138757600113619,-0.0138757600113619,0.706095849236996,1.4826*MAD,-0.0138757600113619,0.706412379863456,IQR/1.349
+Samsung,TFT,ratio__lr__a02__a03,log_ratio_delta,3,locked ratio_conv__ (stored),0,0,0.0103225777774853,0.0103225777774853,0.750994387076808,1.4826*MAD,0.0103225777774853,0.74922838868347,IQR/1.349
+Ilsan,LFT,conv__a01,raw_delta,,locked conv__,0,0,,0,5.9304,1.4826*MAD,0,5.93031875463306,IQR/1.349
+Ilsan,LFT,conv__a02,raw_delta,,locked conv__,0,0,,0,7.413,1.4826*MAD,0,6.67160859896219,IQR/1.349
+Ilsan,LFT,conv__a03,raw_delta,,locked conv__,0,0,,1,8.8956,1.4826*MAD,1,9.63676797627872,IQR/1.349
+Ilsan,LFT,conv__a04,raw_delta,,locked conv__,0,0,,0,5.9304,1.4826*MAD,0,6.67160859896219,IQR/1.349
+Ilsan,LFT,conv__a05,raw_delta,,locked conv__,0,0,,-0.0200000000000005,0.340998000000001,1.4826*MAD,-0.0200000000000005,0.348406226834692,IQR/1.349
+Ilsan,LFT,conv__a06,raw_delta,,locked conv__,0,0,,-0.0300000000000003,0.22239,1.4826*MAD,-0.0300000000000003,0.229799851742031,IQR/1.349
+Ilsan,LFT,conv__a07,raw_delta,,locked conv__,0,0,,0,20.0151,1.4826*MAD,0,20.0889547813195,IQR/1.349
+Ilsan,LFT,conv__a08,raw_delta,,locked conv__,0,0,,0.01,0.207564,1.4826*MAD,0.01,0.207561156412157,IQR/1.349
+Ilsan,LFT,ln__a01,log_delta,,"reconstructed, train-control median imputed",0,0,0,0,0.240023360249706,1.4826*MAD,0,0.234743965400321,IQR/1.349
+Ilsan,LFT,ln__a02,log_delta,,"reconstructed, train-control median imputed",0,0,0,0,0.350470002358028,1.4826*MAD,0,0.34959593077295,IQR/1.349
+Ilsan,LFT,ln__a03,log_delta,,"reconstructed, train-control median imputed",0,0,0.0123463062951861,0.0123463062951861,0.133890415096237,1.4826*MAD,0.0123463062951861,0.133463775790743,IQR/1.349
+Ilsan,LFT,ln__a04,log_delta,,"reconstructed, train-control median imputed",0,0,0,0,0.258496331780847,1.4826*MAD,0,0.258196215172881,IQR/1.349
+Ilsan,LFT,ln__a05,log_delta,,"reconstructed, train-control median imputed",0,0,-0.0029090944993837,-0.0029090944993837,0.0487552565690881,1.4826*MAD,-0.0029090944993837,0.0488355199582561,IQR/1.349
+Ilsan,LFT,ln__a06,log_delta,,"reconstructed, train-control median imputed",0,0,-0.00716019003146096,-0.00716019003146096,0.0506446902269293,1.4826*MAD,-0.00716019003146096,0.0507121744102497,IQR/1.349
+Ilsan,LFT,ln__a07,log_delta,,"reconstructed, train-control median imputed",0,0,0,0,0.127046086930206,1.4826*MAD,0,0.127053550452377,IQR/1.349
+Ilsan,LFT,ln__a08,log_delta,,"reconstructed, train-control median imputed",0,0,0.0229895182246988,0.0229895182246988,0.31843479962614,1.4826*MAD,0.0229895182246988,0.319124367208804,IQR/1.349
+Ilsan,LFT,ratio__lr__a03__a04,log_ratio_delta,1,locked ratio_conv__ (stored),0,0,0.0304048092897598,0.0304048092897598,0.260073515474679,1.4826*MAD,0.0304048092897598,0.260644711859877,IQR/1.349
+Ilsan,LFT,ratio__lr__a03__a06,log_ratio_delta,2,locked ratio_conv__ (stored),0,0,0.017226356340688,0.017226356340688,0.132383595669417,1.4826*MAD,0.017226356340688,0.13237041876661,IQR/1.349
+Ilsan,LFT,ratio__lr__a04__a07,log_ratio_delta,3,locked ratio_conv__ (stored),0,0,-0.016526144498517,-0.016526144498517,0.265786561848771,1.4826*MAD,-0.016526144498517,0.265448359384566,IQR/1.349
+Ilsan,LFT,ratio__lr__a04__a06,log_ratio_delta,4,locked ratio_conv__ (stored),0,0,-0.0103641540877188,-0.0103641540877188,0.2539973885716,1.4826*MAD,-0.0103641540877188,0.253816874755234,IQR/1.349
+Ilsan,LFT,ratio__lr__a05__a06,log_ratio_delta,5,locked ratio_conv__ (stored),0,0,0.00405373477922399,0.00405373477922399,0.0377574232436994,1.4826*MAD,0.00405373477922399,0.0379247216033849,IQR/1.349
+Ilsan,LFT,ratio__lr__a04__a05,log_ratio_delta,6,locked ratio_conv__ (stored),0,0,-0.0141395107687856,-0.0141395107687856,0.253372924434952,1.4826*MAD,-0.0141395107687856,0.252864308836923,IQR/1.349
+Ilsan,LFT,ratio__lr__a03__a05,log_ratio_delta,7,locked ratio_conv__ (stored),0,0,0.0127145585440012,0.0127145585440012,0.125010023314042,1.4826*MAD,0.0127145585440012,0.125028064764055,IQR/1.349
+Ilsan,LFT,ratio__lr__a03__a07,log_ratio_delta,8,locked ratio_conv__ (stored),0,0,0.0103414027400706,0.0103414027400706,0.174618574055006,1.4826*MAD,0.0103414027400706,0.174775382383983,IQR/1.349
+Ilsan,LFT,ratio__lr__a01__a04,log_ratio_delta,9,locked ratio_conv__ (stored),0,0,0.0183491386681967,0.0183491386681967,0.297024176360987,1.4826*MAD,0.0183491386681967,0.296774064298056,IQR/1.349
+Ilsan,LFT,ratio__lr__a04__a08,log_ratio_delta,10,locked ratio_conv__ (stored),0,0,-0.0486278528549076,-0.0486278528549076,0.420339276997793,1.4826*MAD,-0.0486278528549076,0.420222132512359,IQR/1.349
+Ilsan,LFT,ratio__lr__a02__a04,log_ratio_delta,11,"reconstructed, train-control median imputed",0,0,0.0104712998672956,0.0104712998672956,0.331690367125425,1.4826*MAD,0.0104712998672956,0.332636197774982,IQR/1.349
+Ilsan,LFT,ratio__lr__a06__a08,log_ratio_delta,12,"reconstructed, train-control median imputed",0,0,-0.0312582996965385,-0.0312582996965385,0.30903574879597,1.4826*MAD,-0.0312582996965385,0.308989716787942,IQR/1.349
+Ilsan,LFT,ratio__lr__a03__a08,log_ratio_delta,13,"reconstructed, train-control median imputed",0,0,-0.015592905469437,-0.015592905469437,0.35062931177729,1.4826*MAD,-0.015592905469437,0.350838717886222,IQR/1.349
+Ilsan,LFT,ratio__lr__a05__a08,log_ratio_delta,14,"reconstructed, train-control median imputed",0,0,-0.0284191497382684,-0.0284191497382684,0.312943381146126,1.4826*MAD,-0.0284191497382684,0.31323776915504,IQR/1.349
+Ilsan,LFT,ratio__lr__a07__a08,log_ratio_delta,15,"reconstructed, train-control median imputed",0,0,-0.0300654630457098,-0.0300654630457098,0.344048575991274,1.4826*MAD,-0.0300654630457098,0.3442138648434,IQR/1.349
+Ilsan,LFT,ratio__lr__a05__a07,log_ratio_delta,16,"reconstructed, train-control median imputed",0,0,-0.00281469230034759,-0.00281469230034759,0.117120335736195,1.4826*MAD,-0.00281469230034759,0.117133127966386,IQR/1.349
+Ilsan,LFT,ratio__lr__a06__a07,log_ratio_delta,17,"reconstructed, train-control median imputed",0,0,-0.00841979523934344,-0.00841979523934344,0.119329807574995,1.4826*MAD,-0.00841979523934344,0.119545289867981,IQR/1.349
+Ilsan,LFT,ratio__lr__a01__a02,log_ratio_delta,18,"reconstructed, train-control median imputed",0,0,0.00623054975063608,0.00623054975063608,0.237781210972186,1.4826*MAD,0.00623054975063608,0.236486033004442,IQR/1.349
+Ilsan,LFT,ratio__lr__a02__a03,log_ratio_delta,19,"reconstructed, train-control median imputed",0,0,-0.0138051668202306,-0.0138051668202306,0.3621158624712,1.4826*MAD,-0.0138051668202306,0.363306768214575,IQR/1.349
+Ilsan,LFT,ratio__lr__a01__a03,log_ratio_delta,20,"reconstructed, train-control median imputed",0,0,-0.00782095367678837,-0.00782095367678837,0.266942355941053,1.4826*MAD,-0.00782095367678837,0.266781357682031,IQR/1.349
+Ilsan,LFT,ratio__lr__a02__a08,log_ratio_delta,21,"reconstructed, train-control median imputed",0,0,-0.034957647841486,-0.034957647841486,0.478345649306798,1.4826*MAD,-0.034957647841486,0.479554443099793,IQR/1.349
+Ilsan,LFT,ratio__lr__a01__a08,log_ratio_delta,22,"reconstructed, train-control median imputed",0,0,-0.025248082007266,-0.025248082007266,0.388338704700345,1.4826*MAD,-0.025248082007266,0.388860089804786,IQR/1.349
+Ilsan,LFT,ratio__lr__a01__a06,log_ratio_delta,23,"reconstructed, train-control median imputed",0,0,0.0112272152256016,0.0112272152256016,0.235119743749227,1.4826*MAD,0.0112272152256016,0.234706421727225,IQR/1.349
+Ilsan,LFT,ratio__lr__a01__a07,log_ratio_delta,24,"reconstructed, train-control median imputed",0,0,0.00290491758851763,0.00290491758851763,0.271100224674713,1.4826*MAD,0.00290491758851763,0.270747222747071,IQR/1.349
+Ilsan,LFT,ratio__lr__a02__a07,log_ratio_delta,25,"reconstructed, train-control median imputed",0,0,-0.0032760488653909,-0.0032760488653909,0.371609070842073,1.4826*MAD,-0.0032760488653909,0.371342590483095,IQR/1.349
+Ilsan,LFT,ratio__lr__a02__a06,log_ratio_delta,26,"reconstructed, train-control median imputed",0,0,0.00274098472294537,0.00274098472294537,0.351607453422173,1.4826*MAD,0.00274098472294537,0.3508074338243,IQR/1.349
+Ilsan,LFT,ratio__lr__a02__a05,log_ratio_delta,27,"reconstructed, train-control median imputed",0,0,-0.000657557928498198,-0.000657557928498198,0.349458587258224,1.4826*MAD,-0.000657557928498198,0.349246819022978,IQR/1.349
+Ilsan,LFT,ratio__lr__a01__a05,log_ratio_delta,28,"reconstructed, train-control median imputed",0,0,0.00713738147306109,0.00713738147306109,0.233899622224207,1.4826*MAD,0.00713738147306109,0.233634823217999,IQR/1.349
+Ilsan,TFT,conv__a01,raw_delta,,locked conv__,0,0,,-0.00999999999999979,0.14826,1.4826*MAD,-0.00999999999999979,0.155670867309118,IQR/1.349
+Ilsan,TFT,conv__a02,raw_delta,,locked conv__,0,0,,0,0.163086,1.4826*MAD,0,0.163083765752409,IQR/1.349
+Ilsan,TFT,conv__a03,raw_delta,,locked conv__,0,0,,-0.00999999999999997,0.88956,1.4826*MAD,-0.00999999999999997,0.889547813194959,IQR/1.349
+Ilsan,TFT,ln__a01,log_delta,,"reconstructed, train-control median imputed",0,0,-0.00611622701743608,-0.00611622701743608,0.148931539929696,1.4826*MAD,-0.00611622701743608,0.148958642429902,IQR/1.349
+Ilsan,TFT,ln__a02,log_delta,,"reconstructed, train-control median imputed",0,0,0,0,0.127767052446984,1.4826*MAD,0,0.127477089151941,IQR/1.349
+Ilsan,TFT,ln__a03,log_delta,,"reconstructed, train-control median imputed",0,0,-0.00486665061918912,-0.00486665061918912,0.538704756317584,1.4826*MAD,-0.00486665061918912,0.534934647050625,IQR/1.349
+Ilsan,TFT,ratio__lr__a01__a02,log_ratio_delta,1,locked ratio_conv__ (stored),0,0,-0.00578036304925196,-0.00578036304925196,0.163020892504861,1.4826*MAD,-0.00578036304925196,0.162900278687311,IQR/1.349
+Ilsan,TFT,ratio__lr__a01__a03,log_ratio_delta,2,locked ratio_conv__ (stored),0,0,0.0131163256109866,0.0131163256109866,0.558996812294471,1.4826*MAD,0.0131163256109866,0.560007238322775,IQR/1.349
+Ilsan,TFT,ratio__lr__a02__a03,log_ratio_delta,3,locked ratio_conv__ (stored),0,0,0.0246009115355523,0.0246009115355523,0.573628376482159,1.4826*MAD,0.0246009115355523,0.572192871194945,IQR/1.349

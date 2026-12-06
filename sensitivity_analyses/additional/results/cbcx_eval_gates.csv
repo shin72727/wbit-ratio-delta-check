@@ -1,0 +1,47 @@
+site,gate,value,tolerance,pass,detail
+Samsung,G4_rule_B_scores,0.0,1e-09,True,per-record rule scores equal the stored locked predictions (conventional)
+Samsung,G4_rule_B_auroc,2.220446049250313e-16,1e-12,True,AUROC equals locked test_metrics (conventional)
+Samsung,G4_rule_B_sens_spec,4.440892098500626e-16,1e-12,True,sensitivity and specificity equal locked test_metrics
+Samsung,G4_rule_B_threshold,4.796163466380676e-14,1e-09,True,threshold equals locked test_metrics
+Samsung,G0_rule_B_draws,6.661338147750939e-16,1e-12,True,"per-draw AUROC equals the locked bootstrap file (2,000 draws)"
+Samsung,G4_rule_E_scores,0.0,1e-09,True,per-record rule scores equal the stored locked predictions (ratio_augmented)
+Samsung,G4_rule_E_auroc,3.3306690738754696e-16,1e-12,True,AUROC equals locked test_metrics (ratio_augmented)
+Samsung,G4_rule_E_sens_spec,2.220446049250313e-16,1e-12,True,sensitivity and specificity equal locked test_metrics
+Samsung,G4_rule_E_threshold,1.0658141036401503e-14,1e-09,True,threshold equals locked test_metrics
+Samsung,G0_rule_E_draws,6.661338147750939e-16,1e-12,True,"per-draw AUROC equals the locked bootstrap file (2,000 draws)"
+Samsung,G2_trainer_contract,0.0,0,True,trainer contract dry run passed for 52 root x configuration checks at this hospital
+Samsung,G4_fnn_B_auroc,0.0,1e-12,True,AUROC equals locked test_metrics (conventional)
+Samsung,G4_fnn_B_sens_spec,2.220446049250313e-16,1e-12,True,sensitivity and specificity equal locked test_metrics
+Samsung,G4_fnn_B_threshold,3.3306690738754696e-16,1e-09,True,threshold equals locked test_metrics
+Samsung,G0_fnn_B_draws,5.551115123125783e-16,1e-12,True,"per-draw AUROC equals the locked bootstrap file (2,000 draws)"
+Samsung,G3_reproduction_B,0.0,1e-06,True,retrained 14-input root reproduces the stored conventional predictions
+Samsung,G3_reproduction_B_flags,0.0,0,True,flags of the retrained root identical to the stored predictions
+Samsung,G4_fnn_E_auroc,3.3306690738754696e-16,1e-12,True,AUROC equals locked test_metrics (ratio_augmented)
+Samsung,G4_fnn_E_sens_spec,2.220446049250313e-16,1e-12,True,sensitivity and specificity equal locked test_metrics
+Samsung,G4_fnn_E_threshold,1.1102230246251565e-16,1e-09,True,threshold equals locked test_metrics
+Samsung,G0_fnn_E_draws,5.551115123125783e-16,1e-12,True,"per-draw AUROC equals the locked bootstrap file (2,000 draws)"
+Samsung,G3_reproduction_E,0.0,1e-06,True,retrained 14-input root reproduces the stored ratio_augmented predictions
+Samsung,G3_reproduction_E_flags,0.0,0,True,flags of the retrained root identical to the stored predictions
+Ilsan,G4_rule_B_scores,0.0,1e-09,True,per-record rule scores equal the stored locked predictions (conventional)
+Ilsan,G4_rule_B_auroc,2.220446049250313e-16,1e-12,True,AUROC equals locked test_metrics (conventional)
+Ilsan,G4_rule_B_sens_spec,1.1102230246251565e-16,1e-12,True,sensitivity and specificity equal locked test_metrics
+Ilsan,G4_rule_B_threshold,3.730349362740526e-14,1e-09,True,threshold equals locked test_metrics
+Ilsan,G0_rule_B_draws,6.661338147750939e-16,1e-12,True,"per-draw AUROC equals the locked bootstrap file (2,000 draws)"
+Ilsan,G4_rule_E_scores,0.0,1e-09,True,per-record rule scores equal the stored locked predictions (ratio_augmented)
+Ilsan,G4_rule_E_auroc,2.220446049250313e-16,1e-12,True,AUROC equals locked test_metrics (ratio_augmented)
+Ilsan,G4_rule_E_sens_spec,3.3306690738754696e-16,1e-12,True,sensitivity and specificity equal locked test_metrics
+Ilsan,G4_rule_E_threshold,2.3092638912203256e-14,1e-09,True,threshold equals locked test_metrics
+Ilsan,G0_rule_E_draws,6.661338147750939e-16,1e-12,True,"per-draw AUROC equals the locked bootstrap file (2,000 draws)"
+Ilsan,G2_trainer_contract,0.0,0,True,trainer contract dry run passed for 52 root x configuration checks at this hospital
+Ilsan,G4_fnn_B_auroc,2.220446049250313e-16,1e-12,True,AUROC equals locked test_metrics (conventional)
+Ilsan,G4_fnn_B_sens_spec,2.220446049250313e-16,1e-12,True,sensitivity and specificity equal locked test_metrics
+Ilsan,G4_fnn_B_threshold,4.440892098500626e-16,1e-09,True,threshold equals locked test_metrics
+Ilsan,G0_fnn_B_draws,5.551115123125783e-16,1e-12,True,"per-draw AUROC equals the locked bootstrap file (2,000 draws)"
+Ilsan,G3_reproduction_B,0.0,1e-06,True,retrained 14-input root reproduces the stored conventional predictions
+Ilsan,G3_reproduction_B_flags,0.0,0,True,flags of the retrained root identical to the stored predictions
+Ilsan,G4_fnn_E_auroc,4.440892098500626e-16,1e-12,True,AUROC equals locked test_metrics (ratio_augmented)
+Ilsan,G4_fnn_E_sens_spec,5.551115123125783e-16,1e-12,True,sensitivity and specificity equal locked test_metrics
+Ilsan,G4_fnn_E_threshold,1.1102230246251565e-16,1e-09,True,threshold equals locked test_metrics
+Ilsan,G0_fnn_E_draws,5.551115123125783e-16,1e-12,True,"per-draw AUROC equals the locked bootstrap file (2,000 draws)"
+Ilsan,G3_reproduction_E,0.0,1e-06,True,retrained 14-input root reproduces the stored ratio_augmented predictions
+Ilsan,G3_reproduction_E_flags,0.0,0,True,flags of the retrained root identical to the stored predictions

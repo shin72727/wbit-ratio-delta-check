@@ -1,0 +1,65 @@
+site,panel,family,contrast,minuend,subtrahend,metric,delta,ci_lower,ci_upper,delta_fmt,ci_fmt,ci_position
+Samsung,LFT,within_comparator,ENR+ratios - ENR,ENR_RATIO,ENR,auroc,0.00421619183665922,0.00298115175267379,0.00545564747027562,+0.0042,+0.0030 to +0.0055,above 0
+Samsung,LFT,within_comparator,ENR+ratios - ENR,ENR_RATIO,ENR,pauc_sp99_normalised,0.0202611924216023,-0.0234287739595712,0.0611898817183776,+0.0203,-0.0234 to +0.0612,includes 0
+Samsung,LFT,within_comparator,ENR+ratios - ENR,ENR_RATIO,ENR,sensitivity,0.0392059553349876,0.0305241935483872,0.0476426799007444,+0.0392,+0.0305 to +0.0476,above 0
+Samsung,LFT,within_comparator,ENR+ratios - ENR,ENR_RATIO,ENR,specificity,-0.00136476426799004,-0.00359801488833744,0.000868486352357256,-0.0014,-0.0036 to +0.0009,includes 0
+Samsung,LFT,secondary,ENR - NN conventional (locked),ENR,NN_CONV,auroc,0.043010462782235,0.0404091787554877,0.0456095956043077,+0.0430,+0.0404 to +0.0456,above 0
+Samsung,LFT,secondary,ENR - NN conventional (locked),ENR,NN_CONV,pauc_sp99_normalised,0.230405334679728,0.185502235097809,0.275943374443535,+0.2304,+0.1855 to +0.2759,above 0
+Samsung,LFT,secondary,ENR - NN conventional (locked),ENR,NN_CONV,sensitivity,0.274193548387097,0.261541563275434,0.286352357320099,+0.2742,+0.2615 to +0.2864,above 0
+Samsung,LFT,secondary,ENR - NN conventional (locked),ENR,NN_CONV,specificity,0.000620347394540977,-0.00210918114143921,0.00322580645161297,+0.0006,-0.0021 to +0.0032,includes 0
+Samsung,LFT,secondary,ENR+ratios - NN ratio-augmented (locked),ENR_RATIO,NN_RATIO,auroc,0.00591139499658266,0.00487899973985431,0.00696789817682522,+0.0059,+0.0049 to +0.0070,above 0
+Samsung,LFT,secondary,ENR+ratios - NN ratio-augmented (locked),ENR_RATIO,NN_RATIO,pauc_sp99_normalised,0.0354727878381125,0.00353021538215249,0.0680388248188216,+0.0355,+0.0035 to +0.0680,above 0
+Samsung,LFT,secondary,ENR+ratios - NN ratio-augmented (locked),ENR_RATIO,NN_RATIO,sensitivity,0.0790322580645161,0.0712158808933002,0.0869727047146403,+0.0790,+0.0712 to +0.0870,above 0
+Samsung,LFT,secondary,ENR+ratios - NN ratio-augmented (locked),ENR_RATIO,NN_RATIO,specificity,-0.00297766749379647,-0.00496277915632748,-0.00111662531017365,-0.0030,-0.0050 to -0.0011,below 0
+Samsung,LFT,secondary,ENR - NN ratio-augmented (locked),ENR,NN_RATIO,auroc,0.00169520315992344,0.000220587759914709,0.00324436934683422,+0.0017,+0.0002 to +0.0032,above 0
+Samsung,LFT,secondary,ENR - NN ratio-augmented (locked),ENR,NN_RATIO,pauc_sp99_normalised,0.0152115954165101,-0.033127636091596,0.065482493273156,+0.0152,-0.0331 to +0.0655,includes 0
+Samsung,LFT,secondary,ENR - NN ratio-augmented (locked),ENR,NN_RATIO,sensitivity,0.0398263027295285,0.0299007444168734,0.0495006203473946,+0.0398,+0.0299 to +0.0495,above 0
+Samsung,LFT,secondary,ENR - NN ratio-augmented (locked),ENR,NN_RATIO,specificity,-0.00161290322580643,-0.00397022332506203,0.000744416873449172,-0.0016,-0.0040 to +0.0007,includes 0
+Ilsan,LFT,within_comparator,ENR+ratios - ENR,ENR_RATIO,ENR,auroc,0.01080106331747,0.00810150989890515,0.0136924068796109,+0.0108,+0.0081 to +0.0137,above 0
+Ilsan,LFT,within_comparator,ENR+ratios - ENR,ENR_RATIO,ENR,pauc_sp99_normalised,0.107745810910036,0.0499202328787943,0.166580586078909,+0.1077,+0.0499 to +0.1666,above 0
+Ilsan,LFT,within_comparator,ENR+ratios - ENR,ENR_RATIO,ENR,sensitivity,0.0943843031123139,0.0788311907983763,0.109607577807848,+0.0944,+0.0788 to +0.1096,above 0
+Ilsan,LFT,within_comparator,ENR+ratios - ENR,ENR_RATIO,ENR,specificity,0.000676589986468135,-0.00270635994587287,0.00405953991880925,+0.0007,-0.0027 to +0.0041,includes 0
+Ilsan,LFT,secondary,ENR - NN conventional (locked),ENR,NN_CONV,auroc,0.0330148332512391,0.0286945123539472,0.0371898237753172,+0.0330,+0.0287 to +0.0372,above 0
+Ilsan,LFT,secondary,ENR - NN conventional (locked),ENR,NN_CONV,pauc_sp99_normalised,0.112456763244775,0.0458844056536922,0.182206026686394,+0.1125,+0.0459 to +0.1822,above 0
+Ilsan,LFT,secondary,ENR - NN conventional (locked),ENR,NN_CONV,sensitivity,0.139377537212449,0.120779769959405,0.157983761840325,+0.1394,+0.1208 to +0.1580,above 0
+Ilsan,LFT,secondary,ENR - NN conventional (locked),ENR,NN_CONV,specificity,-0.000676589986468135,-0.00472767253044654,0.00338294993234101,-0.0007,-0.0047 to +0.0034,includes 0
+Ilsan,LFT,secondary,ENR+ratios - NN ratio-augmented (locked),ENR_RATIO,NN_RATIO,auroc,0.00869776340774298,0.00653912863403895,0.0107413810309437,+0.0087,+0.0065 to +0.0107,above 0
+Ilsan,LFT,secondary,ENR+ratios - NN ratio-augmented (locked),ENR_RATIO,NN_RATIO,pauc_sp99_normalised,0.0734704397010919,0.0213080640554017,0.130488996486127,+0.0735,+0.0213 to +0.1305,above 0
+Ilsan,LFT,secondary,ENR+ratios - NN ratio-augmented (locked),ENR_RATIO,NN_RATIO,sensitivity,0.0696887686062246,0.057510148849797,0.0822056833558863,+0.0697,+0.0575 to +0.0822,above 0
+Ilsan,LFT,secondary,ENR+ratios - NN ratio-augmented (locked),ENR_RATIO,NN_RATIO,specificity,0.000676589986468135,-0.00202976995940462,0.00338294993234101,+0.0007,-0.0020 to +0.0034,includes 0
+Ilsan,LFT,secondary,ENR - NN ratio-augmented (locked),ENR,NN_RATIO,auroc,-0.00210329990972702,-0.00580171907873901,0.00121404671538,-0.0021,-0.0058 to +0.0012,includes 0
+Ilsan,LFT,secondary,ENR - NN ratio-augmented (locked),ENR,NN_RATIO,pauc_sp99_normalised,-0.0342753712089445,-0.105034575670959,0.0379067322076975,-0.0343,-0.1050 to +0.0379,includes 0
+Ilsan,LFT,secondary,ENR - NN ratio-augmented (locked),ENR,NN_RATIO,sensitivity,-0.0246955345060894,-0.0412719891745603,-0.00710419485791608,-0.0247,-0.0413 to -0.0071,below 0
+Ilsan,LFT,secondary,ENR - NN ratio-augmented (locked),ENR,NN_RATIO,specificity,0,-0.00439783491204326,0.00405953991880914,+0.00000,-0.0044 to +0.0041,includes 0
+Samsung,TFT,within_comparator,ENR+ratios - ENR,ENR_RATIO,ENR,auroc,0.00783715859355283,0.00292048162507371,0.012861585396326,+0.0078,+0.0029 to +0.0129,above 0
+Samsung,TFT,within_comparator,ENR+ratios - ENR,ENR_RATIO,ENR,pauc_sp99_normalised,0.00789469531184245,-0.0175579049532867,0.0357445382859187,+0.0079,-0.0176 to +0.0357,includes 0
+Samsung,TFT,within_comparator,ENR+ratios - ENR,ENR_RATIO,ENR,sensitivity,-0.00516055045871561,-0.0172018348623853,0.00573394495412846,-0.0052,-0.0172 to +0.0057,includes 0
+Samsung,TFT,within_comparator,ENR+ratios - ENR,ENR_RATIO,ENR,specificity,0.00344036697247707,-0.000573394495412938,0.0080275229357798,+0.0034,-0.0006 to +0.0080,includes 0
+Samsung,TFT,secondary,ENR - NN conventional (locked),ENR,NN_CONV,auroc,0.0363017238658362,0.0302076730309948,0.0424478700893233,+0.0363,+0.0302 to +0.0424,above 0
+Samsung,TFT,secondary,ENR - NN conventional (locked),ENR,NN_CONV,pauc_sp99_normalised,0.0280450404006397,0.00418397151965325,0.0593902883280027,+0.0280,+0.0042 to +0.0594,above 0
+Samsung,TFT,secondary,ENR - NN conventional (locked),ENR,NN_CONV,sensitivity,0.0435779816513761,0.0309633027522936,0.0573394495412844,+0.0436,+0.0310 to +0.0573,above 0
+Samsung,TFT,secondary,ENR - NN conventional (locked),ENR,NN_CONV,specificity,0.000573394495412827,-0.0040137614678899,0.00514621559633018,+0.0006,-0.0040 to +0.0051,includes 0
+Samsung,TFT,secondary,ENR+ratios - NN ratio-augmented (locked),ENR_RATIO,NN_RATIO,auroc,0.0223715911960273,0.0180070365762562,0.0271286530884396,+0.0224,+0.0180 to +0.0271,above 0
+Samsung,TFT,secondary,ENR+ratios - NN ratio-augmented (locked),ENR_RATIO,NN_RATIO,pauc_sp99_normalised,0.0327111038633112,0.00916270594857338,0.0626689278048986,+0.0327,+0.0092 to +0.0627,above 0
+Samsung,TFT,secondary,ENR+ratios - NN ratio-augmented (locked),ENR_RATIO,NN_RATIO,sensitivity,0.00573394495412843,-0.00573394495412843,0.0177752293577982,+0.0057,-0.0057 to +0.0178,includes 0
+Samsung,TFT,secondary,ENR+ratios - NN ratio-augmented (locked),ENR_RATIO,NN_RATIO,specificity,0.00573394495412849,0.00229357798165131,0.00974770642201839,+0.0057,+0.0023 to +0.0097,above 0
+Samsung,TFT,secondary,ENR - NN ratio-augmented (locked),ENR,NN_RATIO,auroc,0.0145344326024744,0.00785630188168085,0.0210414080254188,+0.0145,+0.0079 to +0.0210,above 0
+Samsung,TFT,secondary,ENR - NN ratio-augmented (locked),ENR,NN_RATIO,pauc_sp99_normalised,0.0248164085514687,-0.00369185174859015,0.0562764340122886,+0.0248,-0.0037 to +0.0563,includes 0
+Samsung,TFT,secondary,ENR - NN ratio-augmented (locked),ENR,NN_RATIO,sensitivity,0.010894495412844,-0.00227924311926604,0.0246559633027523,+0.0109,-0.0023 to +0.0247,includes 0
+Samsung,TFT,secondary,ENR - NN ratio-augmented (locked),ENR,NN_RATIO,specificity,0.00229357798165142,-0.00286697247706424,0.00745412844036697,+0.0023,-0.0029 to +0.0075,includes 0
+Ilsan,TFT,within_comparator,ENR+ratios - ENR,ENR_RATIO,ENR,auroc,0.00497934838445213,0.000387290759699302,0.00970408647734289,+0.0050,+0.0004 to +0.0097,above 0
+Ilsan,TFT,within_comparator,ENR+ratios - ENR,ENR_RATIO,ENR,pauc_sp99_normalised,0.0236248255249817,-0.00171981128159363,0.0474182237535089,+0.0236,-0.0017 to +0.0474,includes 0
+Ilsan,TFT,within_comparator,ENR+ratios - ENR,ENR_RATIO,ENR,sensitivity,-0.0427107061503417,-0.0580865603644647,-0.0284738041002278,-0.0427,-0.0581 to -0.0285,below 0
+Ilsan,TFT,within_comparator,ENR+ratios - ENR,ENR_RATIO,ENR,specificity,0.00398633257403191,-0.000569476082004528,0.00854214123006825,+0.0040,-0.0006 to +0.0085,includes 0
+Ilsan,TFT,secondary,ENR - NN conventional (locked),ENR,NN_CONV,auroc,0.0308556475423021,0.025156395125596,0.0363782318416259,+0.0309,+0.0252 to +0.0364,above 0
+Ilsan,TFT,secondary,ENR - NN conventional (locked),ENR,NN_CONV,pauc_sp99_normalised,0.00417053668256183,-0.0268891947426591,0.0243226283072421,+0.0042,-0.0269 to +0.0243,includes 0
+Ilsan,TFT,secondary,ENR - NN conventional (locked),ENR,NN_CONV,sensitivity,0.0518223234624146,0.0381548974943053,0.0654897494305239,+0.0518,+0.0382 to +0.0655,above 0
+Ilsan,TFT,secondary,ENR - NN conventional (locked),ENR,NN_CONV,specificity,-0.00569476082004561,-0.0108200455580866,-0.00113895216400917,-0.0057,-0.0108 to -0.0011,below 0
+Ilsan,TFT,secondary,ENR+ratios - NN ratio-augmented (locked),ENR_RATIO,NN_RATIO,auroc,0.0190294519019723,0.0148884673310123,0.0232834722863621,+0.0190,+0.0149 to +0.0233,above 0
+Ilsan,TFT,secondary,ENR+ratios - NN ratio-augmented (locked),ENR_RATIO,NN_RATIO,pauc_sp99_normalised,0.0170427716751158,-0.00469272938600364,0.0359090667337757,+0.0170,-0.0047 to +0.0359,includes 0
+Ilsan,TFT,secondary,ENR+ratios - NN ratio-augmented (locked),ENR_RATIO,NN_RATIO,sensitivity,0.056378132118451,0.0432801822323463,0.0689066059225513,+0.0564,+0.0433 to +0.0689,above 0
+Ilsan,TFT,secondary,ENR+ratios - NN ratio-augmented (locked),ENR_RATIO,NN_RATIO,specificity,-0.00569476082004561,-0.00968109339407752,-0.00170842824601369,-0.0057,-0.0097 to -0.0017,below 0
+Ilsan,TFT,secondary,ENR - NN ratio-augmented (locked),ENR,NN_RATIO,auroc,0.0140501035175201,0.00816851173458006,0.0196963648227229,+0.0141,+0.0082 to +0.0197,above 0
+Ilsan,TFT,secondary,ENR - NN ratio-augmented (locked),ENR,NN_RATIO,pauc_sp99_normalised,-0.00658205384986586,-0.0271178607935825,0.0156934117195324,-0.0066,-0.0271 to +0.0157,includes 0
+Ilsan,TFT,secondary,ENR - NN ratio-augmented (locked),ENR,NN_RATIO,sensitivity,0.0990888382687927,0.0837129840546697,0.116173120728929,+0.0991,+0.0837 to +0.1162,above 0
+Ilsan,TFT,secondary,ENR - NN ratio-augmented (locked),ENR,NN_RATIO,specificity,-0.00968109339407752,-0.0148063781321185,-0.00512528473804097,-0.0097,-0.0148 to -0.0051,below 0

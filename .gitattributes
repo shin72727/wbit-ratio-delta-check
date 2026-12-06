@@ -1,0 +1,5 @@
+# The SHA-256 values in sensitivity_analyses/additional/results/FILES.md refer to these files as
+# stored. Store and check them out without line-ending conversion, so that the checksums hold on
+# every platform and core.autocrlf setting.
+sensitivity_analyses/additional/scripts/** -text
+sensitivity_analyses/additional/results/*.csv -text

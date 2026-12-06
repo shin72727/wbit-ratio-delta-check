@@ -1,0 +1,7 @@
+phase,checked_at,check,n,n_ok,n_fail,passed,detail
+before_A1,2026-10-21T16:09:45,sha256_manifest,258,258,0,True,all manifest files re-hashed and matched
+before_A1,2026-10-21T16:09:45,newer_than_2026-10-21_locked,0,,0,True,none in the locked workspace
+before_A1,2026-10-21T16:09:45,newer_than_2026-10-21_band_dose,0,,0,True,none in band_dose
+after_A5,2026-10-21T16:41:23,sha256_manifest,258,258,0,True,all manifest files re-hashed and matched
+after_A5,2026-10-21T16:41:23,newer_than_2026-10-21_locked,0,,0,True,none in the locked workspace
+after_A5,2026-10-21T16:41:23,newer_than_2026-10-21_band_dose,0,,0,True,none in band_dose

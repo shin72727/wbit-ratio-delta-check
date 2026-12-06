@@ -1,0 +1,57 @@
+run,gate,value,tolerance,pass,detail
+Samsung_LFT_V0,G1a,0.0,0.0,True,stored threshold equals the validation rule (ceil(0.99 n)-th non-swapped score)
+Samsung_LFT_V0,G1b,5.960464477539063e-08,1e-06,True,predictions from the stored network equal the stored predictions
+Samsung_LFT_V0,G1c,0.0,0.0,True,flags at the stored threshold identical to the stored predictions
+Samsung_LFT_V0,G0,5.551115123125783e-16,1e-12,True,"per-draw AUROC of the stored predictions equals the locked bootstrap file (2,000 draws)"
+Samsung_LFT_V1,G1a,0.0,0.0,True,stored threshold equals the validation rule (ceil(0.99 n)-th non-swapped score)
+Samsung_LFT_V1,G1b,1.1920928955078125e-07,1e-06,True,predictions from the stored network equal the stored predictions
+Samsung_LFT_V1,G1c,0.0,0.0,True,flags at the stored threshold identical to the stored predictions
+Samsung_LFT_V1,G0,5.551115123125783e-16,1e-12,True,"per-draw AUROC of the stored predictions equals the locked bootstrap file (2,000 draws)"
+Samsung_LFT_V4,G1a,0.0,0.0,True,stored threshold equals the validation rule (ceil(0.99 n)-th non-swapped score)
+Samsung_LFT_V4,G1b,5.960464477539063e-08,1e-06,True,predictions from the stored network equal the stored predictions
+Samsung_LFT_V4,G1c,0.0,0.0,True,flags at the stored threshold identical to the stored predictions
+Samsung_LFT_V4,G0-V4,3.3306690738754696e-16,1e-12,True,point AUROC of the stored predictions equals repsel_nn_auroc.csv
+Ilsan_LFT_V0,G1a,0.0,0.0,True,stored threshold equals the validation rule (ceil(0.99 n)-th non-swapped score)
+Ilsan_LFT_V0,G1b,2.9802322387695312e-08,1e-06,True,predictions from the stored network equal the stored predictions
+Ilsan_LFT_V0,G1c,0.0,0.0,True,flags at the stored threshold identical to the stored predictions
+Ilsan_LFT_V0,G0,5.551115123125783e-16,1e-12,True,"per-draw AUROC of the stored predictions equals the locked bootstrap file (2,000 draws)"
+Ilsan_LFT_V1,G1a,0.0,0.0,True,stored threshold equals the validation rule (ceil(0.99 n)-th non-swapped score)
+Ilsan_LFT_V1,G1b,5.960464477539063e-08,1e-06,True,predictions from the stored network equal the stored predictions
+Ilsan_LFT_V1,G1c,0.0,0.0,True,flags at the stored threshold identical to the stored predictions
+Ilsan_LFT_V1,G0,5.551115123125783e-16,1e-12,True,"per-draw AUROC of the stored predictions equals the locked bootstrap file (2,000 draws)"
+Ilsan_LFT_V4,G1a,0.0,0.0,True,stored threshold equals the validation rule (ceil(0.99 n)-th non-swapped score)
+Ilsan_LFT_V4,G1b,5.960464477539063e-08,1e-06,True,predictions from the stored network equal the stored predictions
+Ilsan_LFT_V4,G1c,0.0,0.0,True,flags at the stored threshold identical to the stored predictions
+Ilsan_LFT_V4,G0-V4,1.1102230246251565e-16,1e-12,True,point AUROC of the stored predictions equals repsel_nn_auroc.csv
+Samsung_TFT_V0,G1a,0.0,0.0,True,stored threshold equals the validation rule (ceil(0.99 n)-th non-swapped score)
+Samsung_TFT_V0,G1b,0.0,1e-06,True,predictions from the stored network equal the stored predictions
+Samsung_TFT_V0,G1c,0.0,0.0,True,flags at the stored threshold identical to the stored predictions
+Samsung_TFT_V0,G0,6.661338147750939e-16,1e-12,True,"per-draw AUROC of the stored predictions equals the locked bootstrap file (2,000 draws)"
+Samsung_TFT_V1,G1a,0.0,0.0,True,stored threshold equals the validation rule (ceil(0.99 n)-th non-swapped score)
+Samsung_TFT_V1,G1b,2.9802322387695312e-08,1e-06,True,predictions from the stored network equal the stored predictions
+Samsung_TFT_V1,G1c,0.0,0.0,True,flags at the stored threshold identical to the stored predictions
+Samsung_TFT_V1,G0,6.661338147750939e-16,1e-12,True,"per-draw AUROC of the stored predictions equals the locked bootstrap file (2,000 draws)"
+Samsung_TFT_V4,G1a,0.0,0.0,True,stored threshold equals the validation rule (ceil(0.99 n)-th non-swapped score)
+Samsung_TFT_V4,G1b,7.450580596923828e-08,1e-06,True,predictions from the stored network equal the stored predictions
+Samsung_TFT_V4,G1c,0.0,0.0,True,flags at the stored threshold identical to the stored predictions
+Samsung_TFT_V4,G0-V4,3.3306690738754696e-16,1e-12,True,point AUROC of the stored predictions equals repsel_nn_auroc.csv
+Ilsan_TFT_V0,G1a,0.0,0.0,True,stored threshold equals the validation rule (ceil(0.99 n)-th non-swapped score)
+Ilsan_TFT_V0,G1b,1.1920928955078125e-07,1e-06,True,predictions from the stored network equal the stored predictions
+Ilsan_TFT_V0,G1c,0.0,0.0,True,flags at the stored threshold identical to the stored predictions
+Ilsan_TFT_V0,G0,6.661338147750939e-16,1e-12,True,"per-draw AUROC of the stored predictions equals the locked bootstrap file (2,000 draws)"
+Ilsan_TFT_V1,G1a,0.0,0.0,True,stored threshold equals the validation rule (ceil(0.99 n)-th non-swapped score)
+Ilsan_TFT_V1,G1b,5.960464477539063e-08,1e-06,True,predictions from the stored network equal the stored predictions
+Ilsan_TFT_V1,G1c,0.0,0.0,True,flags at the stored threshold identical to the stored predictions
+Ilsan_TFT_V1,G0,6.661338147750939e-16,1e-12,True,"per-draw AUROC of the stored predictions equals the locked bootstrap file (2,000 draws)"
+Ilsan_TFT_V4,G1a,0.0,0.0,True,stored threshold equals the validation rule (ceil(0.99 n)-th non-swapped score)
+Ilsan_TFT_V4,G1b,1.1920928955078125e-07,1e-06,True,predictions from the stored network equal the stored predictions
+Ilsan_TFT_V4,G1c,0.0,0.0,True,flags at the stored threshold identical to the stored predictions
+Ilsan_TFT_V4,G0-V4,3.3306690738754696e-16,1e-12,True,point AUROC of the stored predictions equals repsel_nn_auroc.csv
+Samsung_CBC_V1,G1a,0.0,0.0,True,stored threshold equals the validation rule (ceil(0.99 n)-th non-swapped score)
+Samsung_CBC_V1,G1b,5.960464477539063e-08,1e-06,True,predictions from the stored network equal the stored predictions
+Samsung_CBC_V1,G1c,0.0,0.0,True,flags at the stored threshold identical to the stored predictions
+Samsung_CBC_V1,G0,5.551115123125783e-16,1e-12,True,"per-draw AUROC of the stored predictions equals the locked bootstrap file (2,000 draws)"
+Ilsan_CBC_V1,G1a,0.0,0.0,True,stored threshold equals the validation rule (ceil(0.99 n)-th non-swapped score)
+Ilsan_CBC_V1,G1b,0.0,1e-06,True,predictions from the stored network equal the stored predictions
+Ilsan_CBC_V1,G1c,0.0,0.0,True,flags at the stored threshold identical to the stored predictions
+Ilsan_CBC_V1,G0,5.551115123125783e-16,1e-12,True,"per-draw AUROC of the stored predictions equals the locked bootstrap file (2,000 draws)"

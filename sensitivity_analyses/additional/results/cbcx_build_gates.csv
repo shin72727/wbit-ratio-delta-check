@@ -1,0 +1,69 @@
+gate,site,panel,value,tolerance,pass,detail
+join_rows,Samsung,CBC,0,0,True,reconstructed records 406528 vs locked paired 406528
+G1a_raw_reconstruction,Samsung,CBC,1.4210854715202004e-14,1e-09,True,"max |current - previous - stored raw difference|, simulated records"
+G1b_ratio_reconstruction,Samsung,CBC,7.993605777301127e-15,1e-06,True,"max |rebuilt - stored log-ratio change| over the 10 locked selected ratios, non-imputed rows"
+G1c_positive_fraction,Samsung,CBC,4.440892098500626e-16,1e-12,True,ratio positive fractions in 1585948 training visits equal the locked ranking file
+record_order,Samsung,CBC,0,0,True,feature rows in the order of the locked pair table
+raw_identity,Samsung,CBC,0,0,True,raw differences identical to the locked pair table
+features_finite,Samsung,CBC,0,0,True,non-finite log or ratio changes after imputation
+G5_rule_scales,Samsung,CBC,0,0,True,inputs with zero or non-finite rule scale
+G5_network_scales,Samsung,CBC,0,0,True,inputs the network preprocessor would drop for zero scale
+join_rows,Ilsan,CBC,0,0,True,reconstructed records 154532 vs locked paired 154532
+G1a_raw_reconstruction,Ilsan,CBC,1.4210854715202004e-14,1e-09,True,"max |current - previous - stored raw difference|, simulated records"
+G1b_ratio_reconstruction,Ilsan,CBC,4.440892098500626e-16,1e-06,True,"max |rebuilt - stored log-ratio change| over the 10 locked selected ratios, non-imputed rows"
+G1c_positive_fraction,Ilsan,CBC,5.551115123125783e-16,1e-12,True,ratio positive fractions in 611214 training visits equal the locked ranking file
+record_order,Ilsan,CBC,0,0,True,feature rows in the order of the locked pair table
+raw_identity,Ilsan,CBC,0,0,True,raw differences identical to the locked pair table
+features_finite,Ilsan,CBC,0,0,True,non-finite log or ratio changes after imputation
+G5_rule_scales,Ilsan,CBC,0,0,True,inputs with zero or non-finite rule scale
+G5_network_scales,Ilsan,CBC,0,0,True,inputs the network preprocessor would drop for zero scale
+root_parquet,CBCX_ICC10 Samsung,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=11 second=10"
+root_parquet,CBCX_LOG Samsung,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=11 second=9"
+root_parquet,CBCX_IDX3 Samsung,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=11 second=3"
+root_parquet,CBCX_LOGICC Samsung,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=11 second=19"
+root_parquet,CBCX_REPRO14 Samsung,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=14 second=10"
+root_parquet,CBCX_RAND01 Samsung,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=11 second=10"
+root_parquet,CBCX_RAND02 Samsung,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=11 second=10"
+root_parquet,CBCX_RAND03 Samsung,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=11 second=10"
+root_parquet,CBCX_RAND04 Samsung,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=11 second=10"
+root_parquet,CBCX_RAND05 Samsung,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=11 second=10"
+root_parquet,CBCX_RAND06 Samsung,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=11 second=10"
+root_parquet,CBCX_RAND07 Samsung,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=11 second=10"
+root_parquet,CBCX_RAND08 Samsung,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=11 second=10"
+root_parquet,CBCX_RAND09 Samsung,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=11 second=10"
+root_parquet,CBCX_RAND10 Samsung,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=11 second=10"
+root_parquet,CBCX_RAND11 Samsung,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=11 second=10"
+root_parquet,CBCX_RAND12 Samsung,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=11 second=10"
+root_parquet,CBCX_RAND13 Samsung,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=11 second=10"
+root_parquet,CBCX_RAND14 Samsung,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=11 second=10"
+root_parquet,CBCX_RAND15 Samsung,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=11 second=10"
+root_parquet,CBCX_RAND16 Samsung,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=11 second=10"
+root_parquet,CBCX_RAND17 Samsung,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=11 second=10"
+root_parquet,CBCX_RAND18 Samsung,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=11 second=10"
+root_parquet,CBCX_RAND19 Samsung,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=11 second=10"
+root_parquet,CBCX_RAND20 Samsung,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=11 second=10"
+root_parquet,CBCX_ICC10 Ilsan,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=11 second=10"
+root_parquet,CBCX_LOG Ilsan,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=11 second=9"
+root_parquet,CBCX_IDX3 Ilsan,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=11 second=3"
+root_parquet,CBCX_LOGICC Ilsan,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=11 second=19"
+root_parquet,CBCX_REPRO14 Ilsan,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=14 second=10"
+root_parquet,CBCX_RAND01 Ilsan,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=11 second=10"
+root_parquet,CBCX_RAND02 Ilsan,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=11 second=10"
+root_parquet,CBCX_RAND03 Ilsan,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=11 second=10"
+root_parquet,CBCX_RAND04 Ilsan,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=11 second=10"
+root_parquet,CBCX_RAND05 Ilsan,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=11 second=10"
+root_parquet,CBCX_RAND06 Ilsan,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=11 second=10"
+root_parquet,CBCX_RAND07 Ilsan,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=11 second=10"
+root_parquet,CBCX_RAND08 Ilsan,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=11 second=10"
+root_parquet,CBCX_RAND09 Ilsan,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=11 second=10"
+root_parquet,CBCX_RAND10 Ilsan,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=11 second=10"
+root_parquet,CBCX_RAND11 Ilsan,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=11 second=10"
+root_parquet,CBCX_RAND12 Ilsan,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=11 second=10"
+root_parquet,CBCX_RAND13 Ilsan,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=11 second=10"
+root_parquet,CBCX_RAND14 Ilsan,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=11 second=10"
+root_parquet,CBCX_RAND15 Ilsan,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=11 second=10"
+root_parquet,CBCX_RAND16 Ilsan,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=11 second=10"
+root_parquet,CBCX_RAND17 Ilsan,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=11 second=10"
+root_parquet,CBCX_RAND18 Ilsan,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=11 second=10"
+root_parquet,CBCX_RAND19 Ilsan,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=11 second=10"
+root_parquet,CBCX_RAND20 Ilsan,CBC,0,0,True,"columns, row order, core columns and raw differences equal the locked pair table; raw=11 second=10"

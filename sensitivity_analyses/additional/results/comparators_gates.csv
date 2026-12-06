@@ -1,0 +1,170 @@
+gate,site,panel,value,tolerance,passed,detail
+INT_sha256_before,locked,-,0,0,TRUE,258 files of outputs/validation/sha256_manifest.csv re-hashed
+INT_newer_before,locked+band_dose,-,0,0,TRUE,entries modified after 2026-10-21 00:00 (find -newermt equivalent)
+VERBATIM,all,-,0,0,TRUE,sourced rule/AUROC functions identical to band_dose/02_rule_dose.R and auc_functions.R
+A8-0_conv_ratio_vs_locked,Samsung,LFT,0,0,TRUE,conv__ (8) and ICC ratio (10) columns identical to locked paired parquet (83648 rows)
+A8-0_log_vs_REPSEL_parquet,Samsung,LFT,0,0,TRUE,ln__ columns identical to roots/REPSEL_<panel>_LOG conv__ln_ columns
+A8-0_no_log_imputation,Samsung,LFT,0,0,TRUE,no current/previous level <= 0: missing (imputed) fraction of every log change is 0
+A8-0b_ratio_equals_log_difference,Samsung,LFT,2.66453525910038e-15,1e-09,TRUE,"max |ICC ratio change - (ln change numerator - ln change denominator)|, all records"
+ENV_rule_V0,Samsung,LFT,0,1e-09,TRUE,V0 rule scores vs locked rule conventional predictions per record (29176 rows)
+ENV_rule_V1,Samsung,LFT,0,1e-09,TRUE,V1 rule scores vs locked rule ratio_augmented predictions per record (29176 rows)
+RS_blocks,Samsung,LFT,0,0,TRUE,"4030 test pair blocks of 4 records (2 authentic, 2 simulated)"
+RS_features_vs_locked_test,Samsung,LFT,0,0,TRUE,"feature test records == locked test records (same set, labels, split)"
+RS_fnn_conventional,Samsung,LFT,0,0,TRUE,locked fnn conventional test records == evaluation order set
+THR_locked,Samsung,LFT,2.22044604925031e-07,1,TRUE,locked fnn conventional: parquet threshold == validation order statistic (<= 64 eps) and == test_metrics (<= 1e-9 rel)
+RS_fnn_ratio_augmented,Samsung,LFT,0,0,TRUE,locked fnn ratio_augmented test records == evaluation order set
+THR_locked,Samsung,LFT,0,1,TRUE,locked fnn ratio_augmented: parquet threshold == validation order statistic (<= 64 eps) and == test_metrics (<= 1e-9 rel)
+RS_rule_conventional,Samsung,LFT,0,0,TRUE,locked rule conventional test records == evaluation order set
+THR_locked,Samsung,LFT,5.40231107711756e-07,1,TRUE,locked rule conventional: parquet threshold == validation order statistic (<= 64 eps) and == test_metrics (<= 1e-9 rel)
+RS_rule_ratio_augmented,Samsung,LFT,0,0,TRUE,locked rule ratio_augmented test records == evaluation order set
+THR_locked,Samsung,LFT,5.40231107711756e-07,1,TRUE,locked rule ratio_augmented: parquet threshold == validation order statistic (<= 64 eps) and == test_metrics (<= 1e-9 rel)
+ENV_rule_V0_metrics,Samsung,LFT,2.1316282072803e-14,1e-09,TRUE,V0 threshold/AUROC/sensitivity/specificity vs locked test_metrics (rule conventional)
+ENV_rule_V1_metrics,Samsung,LFT,2.1316282072803e-14,1e-09,TRUE,V1 threshold/AUROC/sensitivity/specificity vs locked test_metrics (rule ratio_augmented)
+A8-1c_ratio_linear_map,Samsung,LFT,3.77475828372553e-15,1e-09,TRUE,each ICC ratio == +-1 combination of the 7 basis ratios (all records); rank 7 of 10
+A8-1b_M2_extended_eq_basis,Samsung,LFT,1.1454178297616e-12,1e-08,TRUE,"M2 distance on raw + all ICC ratios (pseudo-inverse) == basis-fit distance; |a-b|/max(1,|b|)"
+A8-1_M4_eq_M3,Samsung,LFT,5.69292770187574e-15,1e-08,TRUE,"M4 (M3 extended to ICC ratios, pseudo-inverse) == M3; |a-b|/max(1,|b|), all records"
+A8-2_quadratic_form,Samsung,LFT,8.10948117202661e-13,1e-10,TRUE,"mahalanobis() vs explicit d'S^-1 d (solve) / eigen pseudo-inverse, 100 test records: M1=6.1e-16 M3=4.1e-16 M2b=8.1e-13 M2=2.6e-13 M4=4.4e-15"
+A8-PD_scatter,Samsung,LFT,0,0,TRUE,"M1 scatter positive definite (min/max eigenvalue 0.0979; MCD (MASS::cov.rob, method = mcd, nsamp = 5000))"
+A8-PD_scatter,Samsung,LFT,0,0,TRUE,"M3 scatter positive definite (min/max eigenvalue 0.0993; MCD (MASS::cov.rob, method = mcd, nsamp = 5000))"
+A8-PD_scatter,Samsung,LFT,0,0,TRUE,"M2b scatter positive definite (min/max eigenvalue 2.29e-05; MCD (MASS::cov.rob, method = mcd, nsamp = 5000))"
+A8-THR,Samsung,LFT,0,0,TRUE,"M1 validation threshold 2122.99, validation specificity 0.99004"
+A8-THR,Samsung,LFT,0,0,TRUE,"M2 validation threshold 13264.9, validation specificity 0.99004"
+A8-THR,Samsung,LFT,0,0,TRUE,"M3 validation threshold 102.504, validation specificity 0.99004"
+A8-THR,Samsung,LFT,0,0,TRUE,"M4 validation threshold 102.504, validation specificity 0.99004"
+A8-THR,Samsung,LFT,0,0,TRUE,"LR1 validation threshold 5.10586, validation specificity 0.99004"
+A8-THR,Samsung,LFT,0,0,TRUE,"LR2 validation threshold 4.90855, validation specificity 0.99004"
+A8-0_conv_ratio_vs_locked,Samsung,TFT,0,0,TRUE,conv__ (3) and ICC ratio (3) columns identical to locked paired parquet (19736 rows)
+A8-0_log_vs_REPSEL_parquet,Samsung,TFT,0,0,TRUE,ln__ columns identical to roots/REPSEL_<panel>_LOG conv__ln_ columns
+A8-0_no_log_imputation,Samsung,TFT,0,0,TRUE,no current/previous level <= 0: missing (imputed) fraction of every log change is 0
+A8-0b_ratio_equals_log_difference,Samsung,TFT,4.03233002543857e-13,1e-09,TRUE,"max |ICC ratio change - (ln change numerator - ln change denominator)|, all records"
+ENV_rule_V0,Samsung,TFT,0,1e-09,TRUE,V0 rule scores vs locked rule conventional predictions per record (6108 rows)
+ENV_rule_V1,Samsung,TFT,0,1e-09,TRUE,V1 rule scores vs locked rule ratio_augmented predictions per record (6108 rows)
+RS_blocks,Samsung,TFT,0,0,TRUE,"872 test pair blocks of 4 records (2 authentic, 2 simulated)"
+RS_features_vs_locked_test,Samsung,TFT,0,0,TRUE,"feature test records == locked test records (same set, labels, split)"
+RS_fnn_conventional,Samsung,TFT,0,0,TRUE,locked fnn conventional test records == evaluation order set
+THR_locked,Samsung,TFT,4.44089209850063e-07,1,TRUE,locked fnn conventional: parquet threshold == validation order statistic (<= 64 eps) and == test_metrics (<= 1e-9 rel)
+RS_fnn_ratio_augmented,Samsung,TFT,0,0,TRUE,locked fnn ratio_augmented test records == evaluation order set
+THR_locked,Samsung,TFT,0,1,TRUE,locked fnn ratio_augmented: parquet threshold == validation order statistic (<= 64 eps) and == test_metrics (<= 1e-9 rel)
+RS_rule_conventional,Samsung,TFT,0,0,TRUE,locked rule conventional test records == evaluation order set
+THR_locked,Samsung,TFT,1.99540790346949e-07,1,TRUE,locked rule conventional: parquet threshold == validation order statistic (<= 64 eps) and == test_metrics (<= 1e-9 rel)
+RS_rule_ratio_augmented,Samsung,TFT,0,0,TRUE,locked rule ratio_augmented test records == evaluation order set
+THR_locked,Samsung,TFT,1.99540790346949e-07,1,TRUE,locked rule ratio_augmented: parquet threshold == validation order statistic (<= 64 eps) and == test_metrics (<= 1e-9 rel)
+ENV_rule_V0_metrics,Samsung,TFT,7.105427357601e-15,1e-09,TRUE,V0 threshold/AUROC/sensitivity/specificity vs locked test_metrics (rule conventional)
+ENV_rule_V1_metrics,Samsung,TFT,7.105427357601e-15,1e-09,TRUE,V1 threshold/AUROC/sensitivity/specificity vs locked test_metrics (rule ratio_augmented)
+A8-1c_ratio_linear_map,Samsung,TFT,3.88578058618805e-15,1e-09,TRUE,each ICC ratio == +-1 combination of the 2 basis ratios (all records); rank 2 of 3
+A8-1b_M2_extended_eq_basis,Samsung,TFT,1.5566552221568e-14,1e-08,TRUE,"M2 distance on raw + all ICC ratios (pseudo-inverse) == basis-fit distance; |a-b|/max(1,|b|)"
+A8-1_M4_eq_M3,Samsung,TFT,7.02191135173718e-14,1e-08,TRUE,"M4 (M3 extended to ICC ratios, pseudo-inverse) == M3; |a-b|/max(1,|b|), all records"
+A8-2_quadratic_form,Samsung,TFT,1.1940915082359e-14,1e-10,TRUE,"mahalanobis() vs explicit d'S^-1 d (solve) / eigen pseudo-inverse, 100 test records: M1=3.7e-16 M3=3.8e-16 M2b=3.1e-15 M2=1.2e-14 M4=3e-15"
+A8-PD_scatter,Samsung,TFT,0,0,TRUE,"M1 scatter positive definite (min/max eigenvalue 0.534; MCD (MASS::cov.rob, method = mcd, nsamp = 5000))"
+A8-PD_scatter,Samsung,TFT,0,0,TRUE,"M3 scatter positive definite (min/max eigenvalue 0.505; MCD (MASS::cov.rob, method = mcd, nsamp = 5000))"
+A8-PD_scatter,Samsung,TFT,0,0,TRUE,"M2b scatter positive definite (min/max eigenvalue 0.00888; MCD (MASS::cov.rob, method = mcd, nsamp = 5000))"
+A8-THR,Samsung,TFT,0,0,TRUE,"M1 validation threshold 1483.98, validation specificity 0.99008"
+A8-THR,Samsung,TFT,0,0,TRUE,"M2 validation threshold 3753.51, validation specificity 0.99008"
+A8-THR,Samsung,TFT,0,0,TRUE,"M3 validation threshold 167.374, validation specificity 0.99008"
+A8-THR,Samsung,TFT,0,0,TRUE,"M4 validation threshold 167.374, validation specificity 0.99008"
+A8-THR,Samsung,TFT,0,0,TRUE,"LR1 validation threshold 2.91715, validation specificity 0.99008"
+A8-THR,Samsung,TFT,0,0,TRUE,"LR2 validation threshold 2.4471, validation specificity 0.99008"
+A8-0_conv_ratio_vs_locked,Ilsan,LFT,0,0,TRUE,conv__ (8) and ICC ratio (10) columns identical to locked paired parquet (30896 rows)
+A8-0_log_vs_REPSEL_parquet,Ilsan,LFT,0,0,TRUE,ln__ columns identical to roots/REPSEL_<panel>_LOG conv__ln_ columns
+A8-0_no_log_imputation,Ilsan,LFT,0,0,TRUE,no current/previous level <= 0: missing (imputed) fraction of every log change is 0
+A8-0b_ratio_equals_log_difference,Ilsan,LFT,1.77635683940025e-15,1e-09,TRUE,"max |ICC ratio change - (ln change numerator - ln change denominator)|, all records"
+ENV_rule_V0,Ilsan,LFT,0,1e-09,TRUE,V0 rule scores vs locked rule conventional predictions per record (10368 rows)
+ENV_rule_V1,Ilsan,LFT,0,1e-09,TRUE,V1 rule scores vs locked rule ratio_augmented predictions per record (10368 rows)
+RS_blocks,Ilsan,LFT,0,0,TRUE,"1478 test pair blocks of 4 records (2 authentic, 2 simulated)"
+RS_features_vs_locked_test,Ilsan,LFT,0,0,TRUE,"feature test records == locked test records (same set, labels, split)"
+RS_fnn_conventional,Ilsan,LFT,0,0,TRUE,locked fnn conventional test records == evaluation order set
+THR_locked,Ilsan,LFT,1.11022302462516e-07,1,TRUE,locked fnn conventional: parquet threshold == validation order statistic (<= 64 eps) and == test_metrics (<= 1e-9 rel)
+RS_fnn_ratio_augmented,Ilsan,LFT,0,0,TRUE,locked fnn ratio_augmented test records == evaluation order set
+THR_locked,Ilsan,LFT,0,1,TRUE,locked fnn ratio_augmented: parquet threshold == validation order statistic (<= 64 eps) and == test_metrics (<= 1e-9 rel)
+RS_rule_conventional,Ilsan,LFT,0,0,TRUE,locked rule conventional test records == evaluation order set
+THR_locked,Ilsan,LFT,3.81339605443593e-07,1,TRUE,locked rule conventional: parquet threshold == validation order statistic (<= 64 eps) and == test_metrics (<= 1e-9 rel)
+RS_rule_ratio_augmented,Ilsan,LFT,0,0,TRUE,locked rule ratio_augmented test records == evaluation order set
+THR_locked,Ilsan,LFT,3.81339605443593e-07,1,TRUE,locked rule ratio_augmented: parquet threshold == validation order statistic (<= 64 eps) and == test_metrics (<= 1e-9 rel)
+ENV_rule_V0_metrics,Ilsan,LFT,1.4210854715202e-14,1e-09,TRUE,V0 threshold/AUROC/sensitivity/specificity vs locked test_metrics (rule conventional)
+ENV_rule_V1_metrics,Ilsan,LFT,1.4210854715202e-14,1e-09,TRUE,V1 threshold/AUROC/sensitivity/specificity vs locked test_metrics (rule ratio_augmented)
+A8-1c_ratio_linear_map,Ilsan,LFT,2.04551554660318e-15,1e-09,TRUE,each ICC ratio == +-1 combination of the 6 basis ratios (all records); rank 6 of 10
+A8-1b_M2_extended_eq_basis,Ilsan,LFT,1.31727487012753e-13,1e-08,TRUE,"M2 distance on raw + all ICC ratios (pseudo-inverse) == basis-fit distance; |a-b|/max(1,|b|)"
+A8-1_M4_eq_M3,Ilsan,LFT,2.70749360640621e-15,1e-08,TRUE,"M4 (M3 extended to ICC ratios, pseudo-inverse) == M3; |a-b|/max(1,|b|), all records"
+A8-2_quadratic_form,Ilsan,LFT,1.82193172050485e-13,1e-10,TRUE,"mahalanobis() vs explicit d'S^-1 d (solve) / eigen pseudo-inverse, 100 test records: M1=7.2e-16 M3=4.9e-16 M2b=5e-14 M2=1.8e-13 M4=5e-15"
+A8-PD_scatter,Ilsan,LFT,0,0,TRUE,"M1 scatter positive definite (min/max eigenvalue 0.0832; MCD (MASS::cov.rob, method = mcd, nsamp = 5000))"
+A8-PD_scatter,Ilsan,LFT,0,0,TRUE,"M3 scatter positive definite (min/max eigenvalue 0.084; MCD (MASS::cov.rob, method = mcd, nsamp = 5000))"
+A8-PD_scatter,Ilsan,LFT,0,0,TRUE,"M2b scatter positive definite (min/max eigenvalue 0.000404; MCD (MASS::cov.rob, method = mcd, nsamp = 5000))"
+A8-THR,Ilsan,LFT,0,0,TRUE,"M1 validation threshold 1620.99, validation specificity 0.99013"
+A8-THR,Ilsan,LFT,0,0,TRUE,"M2 validation threshold 9234.74, validation specificity 0.99013"
+A8-THR,Ilsan,LFT,0,0,TRUE,"M3 validation threshold 93.5604, validation specificity 0.99013"
+A8-THR,Ilsan,LFT,0,0,TRUE,"M4 validation threshold 93.5604, validation specificity 0.99013"
+A8-THR,Ilsan,LFT,0,0,TRUE,"LR1 validation threshold 4.65227, validation specificity 0.99013"
+A8-THR,Ilsan,LFT,0,0,TRUE,"LR2 validation threshold 4.21793, validation specificity 0.99013"
+A8-0_conv_ratio_vs_locked,Ilsan,TFT,0,0,TRUE,conv__ (3) and ICC ratio (3) columns identical to locked paired parquet (18936 rows)
+A8-0_log_vs_REPSEL_parquet,Ilsan,TFT,0,0,TRUE,ln__ columns identical to roots/REPSEL_<panel>_LOG conv__ln_ columns
+A8-0_no_log_imputation,Ilsan,TFT,0,0,TRUE,no current/previous level <= 0: missing (imputed) fraction of every log change is 0
+A8-0b_ratio_equals_log_difference,Ilsan,TFT,2.02504679691629e-13,1e-09,TRUE,"max |ICC ratio change - (ln change numerator - ln change denominator)|, all records"
+ENV_rule_V0,Ilsan,TFT,0,1e-09,TRUE,V0 rule scores vs locked rule conventional predictions per record (6276 rows)
+ENV_rule_V1,Ilsan,TFT,0,1e-09,TRUE,V1 rule scores vs locked rule ratio_augmented predictions per record (6276 rows)
+RS_blocks,Ilsan,TFT,0,0,TRUE,"878 test pair blocks of 4 records (2 authentic, 2 simulated)"
+RS_features_vs_locked_test,Ilsan,TFT,0,0,TRUE,"feature test records == locked test records (same set, labels, split)"
+RS_fnn_conventional,Ilsan,TFT,0,0,TRUE,locked fnn conventional test records == evaluation order set
+THR_locked,Ilsan,TFT,4.44089209850063e-07,1,TRUE,locked fnn conventional: parquet threshold == validation order statistic (<= 64 eps) and == test_metrics (<= 1e-9 rel)
+RS_fnn_ratio_augmented,Ilsan,TFT,0,0,TRUE,locked fnn ratio_augmented test records == evaluation order set
+THR_locked,Ilsan,TFT,3.33066907387547e-07,1,TRUE,locked fnn ratio_augmented: parquet threshold == validation order statistic (<= 64 eps) and == test_metrics (<= 1e-9 rel)
+RS_rule_conventional,Ilsan,TFT,0,0,TRUE,locked rule conventional test records == evaluation order set
+THR_locked,Ilsan,TFT,2.18640703026739e-07,1,TRUE,locked rule conventional: parquet threshold == validation order statistic (<= 64 eps) and == test_metrics (<= 1e-9 rel)
+RS_rule_ratio_augmented,Ilsan,TFT,0,0,TRUE,locked rule ratio_augmented test records == evaluation order set
+THR_locked,Ilsan,TFT,2.18640703026739e-07,1,TRUE,locked rule ratio_augmented: parquet threshold == validation order statistic (<= 64 eps) and == test_metrics (<= 1e-9 rel)
+ENV_rule_V0_metrics,Ilsan,TFT,3.5527136788005e-15,1e-09,TRUE,V0 threshold/AUROC/sensitivity/specificity vs locked test_metrics (rule conventional)
+ENV_rule_V1_metrics,Ilsan,TFT,3.5527136788005e-15,1e-09,TRUE,V1 threshold/AUROC/sensitivity/specificity vs locked test_metrics (rule ratio_augmented)
+A8-1c_ratio_linear_map,Ilsan,TFT,2.1094237467878e-15,1e-09,TRUE,each ICC ratio == +-1 combination of the 2 basis ratios (all records); rank 2 of 3
+A8-1b_M2_extended_eq_basis,Ilsan,TFT,1.668551071772e-14,1e-08,TRUE,"M2 distance on raw + all ICC ratios (pseudo-inverse) == basis-fit distance; |a-b|/max(1,|b|)"
+A8-1_M4_eq_M3,Ilsan,TFT,6.49834280036854e-14,1e-08,TRUE,"M4 (M3 extended to ICC ratios, pseudo-inverse) == M3; |a-b|/max(1,|b|), all records"
+A8-2_quadratic_form,Ilsan,TFT,1.07255162615211e-14,1e-10,TRUE,"mahalanobis() vs explicit d'S^-1 d (solve) / eigen pseudo-inverse, 100 test records: M1=5e-16 M3=3.4e-16 M2b=5e-15 M2=1.1e-14 M4=3.1e-15"
+A8-PD_scatter,Ilsan,TFT,0,0,TRUE,"M1 scatter positive definite (min/max eigenvalue 0.556; MCD (MASS::cov.rob, method = mcd, nsamp = 5000))"
+A8-PD_scatter,Ilsan,TFT,0,0,TRUE,"M3 scatter positive definite (min/max eigenvalue 0.557; MCD (MASS::cov.rob, method = mcd, nsamp = 5000))"
+A8-PD_scatter,Ilsan,TFT,0,0,TRUE,"M2b scatter positive definite (min/max eigenvalue 0.00677; MCD (MASS::cov.rob, method = mcd, nsamp = 5000))"
+A8-THR,Ilsan,TFT,0,0,TRUE,"M1 validation threshold 347.583, validation specificity 0.99059"
+A8-THR,Ilsan,TFT,0,0,TRUE,"M2 validation threshold 868.245, validation specificity 0.99059"
+A8-THR,Ilsan,TFT,0,0,TRUE,"M3 validation threshold 131.696, validation specificity 0.99059"
+A8-THR,Ilsan,TFT,0,0,TRUE,"M4 validation threshold 131.696, validation specificity 0.99059"
+A8-THR,Ilsan,TFT,0,0,TRUE,"LR1 validation threshold 3.51228, validation specificity 0.99059"
+A8-THR,Ilsan,TFT,0,0,TRUE,"LR2 validation threshold 3.74697, validation specificity 0.99059"
+G0,Ilsan,LFT,5.55111512312578e-16,1e-12,TRUE,"regenerated per-draw AUROC, locked fnn conventional predictions vs stored (2000 draws)"
+G0_point,Ilsan,LFT,5.55111512312578e-16,1e-12,TRUE,unit-weight AUROC/sensitivity/specificity of locked fnn conventional vs test_metrics
+G0,Ilsan,LFT,5.55111512312578e-16,1e-12,TRUE,"regenerated per-draw AUROC, locked fnn ratio_augmented predictions vs stored (2000 draws)"
+G0_point,Ilsan,LFT,4.44089209850063e-16,1e-12,TRUE,unit-weight AUROC/sensitivity/specificity of locked fnn ratio_augmented vs test_metrics
+G0,Ilsan,LFT,6.66133814775094e-16,1e-12,TRUE,"regenerated per-draw AUROC, locked rule conventional predictions vs stored (2000 draws)"
+G0_point,Ilsan,LFT,5.55111512312578e-16,1e-12,TRUE,unit-weight AUROC/sensitivity/specificity of locked rule conventional vs test_metrics
+ENV_draws,Ilsan,LFT,6.66133814775094e-16,1e-10,TRUE,reproduced rule V0 per-draw AUROC vs stored rule conventional
+G0,Ilsan,LFT,6.66133814775094e-16,1e-12,TRUE,"regenerated per-draw AUROC, locked rule ratio_augmented predictions vs stored (2000 draws)"
+G0_point,Ilsan,LFT,4.44089209850063e-16,1e-12,TRUE,unit-weight AUROC/sensitivity/specificity of locked rule ratio_augmented vs test_metrics
+ENV_draws,Ilsan,LFT,6.66133814775094e-16,1e-10,TRUE,reproduced rule V1 per-draw AUROC vs stored rule ratio_augmented
+G0,Ilsan,TFT,6.66133814775094e-16,1e-12,TRUE,"regenerated per-draw AUROC, locked fnn conventional predictions vs stored (2000 draws)"
+G0_point,Ilsan,TFT,1.11022302462516e-16,1e-12,TRUE,unit-weight AUROC/sensitivity/specificity of locked fnn conventional vs test_metrics
+G0,Ilsan,TFT,6.66133814775094e-16,1e-12,TRUE,"regenerated per-draw AUROC, locked fnn ratio_augmented predictions vs stored (2000 draws)"
+G0_point,Ilsan,TFT,2.22044604925031e-16,1e-12,TRUE,unit-weight AUROC/sensitivity/specificity of locked fnn ratio_augmented vs test_metrics
+G0,Ilsan,TFT,5.55111512312578e-16,1e-12,TRUE,"regenerated per-draw AUROC, locked rule conventional predictions vs stored (2000 draws)"
+G0_point,Ilsan,TFT,3.33066907387547e-16,1e-12,TRUE,unit-weight AUROC/sensitivity/specificity of locked rule conventional vs test_metrics
+ENV_draws,Ilsan,TFT,5.55111512312578e-16,1e-10,TRUE,reproduced rule V0 per-draw AUROC vs stored rule conventional
+G0,Ilsan,TFT,5.55111512312578e-16,1e-12,TRUE,"regenerated per-draw AUROC, locked rule ratio_augmented predictions vs stored (2000 draws)"
+G0_point,Ilsan,TFT,2.22044604925031e-16,1e-12,TRUE,unit-weight AUROC/sensitivity/specificity of locked rule ratio_augmented vs test_metrics
+ENV_draws,Ilsan,TFT,5.55111512312578e-16,1e-10,TRUE,reproduced rule V1 per-draw AUROC vs stored rule ratio_augmented
+G0,Samsung,LFT,5.55111512312578e-16,1e-12,TRUE,"regenerated per-draw AUROC, locked fnn conventional predictions vs stored (2000 draws)"
+G0_point,Samsung,LFT,2.22044604925031e-16,1e-12,TRUE,unit-weight AUROC/sensitivity/specificity of locked fnn conventional vs test_metrics
+G0,Samsung,LFT,5.55111512312578e-16,1e-12,TRUE,"regenerated per-draw AUROC, locked fnn ratio_augmented predictions vs stored (2000 draws)"
+G0_point,Samsung,LFT,4.44089209850063e-16,1e-12,TRUE,unit-weight AUROC/sensitivity/specificity of locked fnn ratio_augmented vs test_metrics
+G0,Samsung,LFT,6.66133814775094e-16,1e-12,TRUE,"regenerated per-draw AUROC, locked rule conventional predictions vs stored (2000 draws)"
+G0_point,Samsung,LFT,3.33066907387547e-16,1e-12,TRUE,unit-weight AUROC/sensitivity/specificity of locked rule conventional vs test_metrics
+ENV_draws,Samsung,LFT,6.66133814775094e-16,1e-10,TRUE,reproduced rule V0 per-draw AUROC vs stored rule conventional
+G0,Samsung,LFT,6.66133814775094e-16,1e-12,TRUE,"regenerated per-draw AUROC, locked rule ratio_augmented predictions vs stored (2000 draws)"
+G0_point,Samsung,LFT,4.44089209850063e-16,1e-12,TRUE,unit-weight AUROC/sensitivity/specificity of locked rule ratio_augmented vs test_metrics
+ENV_draws,Samsung,LFT,6.66133814775094e-16,1e-10,TRUE,reproduced rule V1 per-draw AUROC vs stored rule ratio_augmented
+G0,Samsung,TFT,6.66133814775094e-16,1e-12,TRUE,"regenerated per-draw AUROC, locked fnn conventional predictions vs stored (2000 draws)"
+G0_point,Samsung,TFT,3.33066907387547e-16,1e-12,TRUE,unit-weight AUROC/sensitivity/specificity of locked fnn conventional vs test_metrics
+G0,Samsung,TFT,6.66133814775094e-16,1e-12,TRUE,"regenerated per-draw AUROC, locked fnn ratio_augmented predictions vs stored (2000 draws)"
+G0_point,Samsung,TFT,5.55111512312578e-16,1e-12,TRUE,unit-weight AUROC/sensitivity/specificity of locked fnn ratio_augmented vs test_metrics
+G0,Samsung,TFT,5.55111512312578e-16,1e-12,TRUE,"regenerated per-draw AUROC, locked rule conventional predictions vs stored (2000 draws)"
+G0_point,Samsung,TFT,5.55111512312578e-16,1e-12,TRUE,unit-weight AUROC/sensitivity/specificity of locked rule conventional vs test_metrics
+ENV_draws,Samsung,TFT,5.55111512312578e-16,1e-10,TRUE,reproduced rule V0 per-draw AUROC vs stored rule conventional
+G0,Samsung,TFT,5.55111512312578e-16,1e-12,TRUE,"regenerated per-draw AUROC, locked rule ratio_augmented predictions vs stored (2000 draws)"
+G0_point,Samsung,TFT,5.55111512312578e-16,1e-12,TRUE,unit-weight AUROC/sensitivity/specificity of locked rule ratio_augmented vs test_metrics
+ENV_draws,Samsung,TFT,5.55111512312578e-16,1e-10,TRUE,reproduced rule V1 per-draw AUROC vs stored rule ratio_augmented
+INT_sha256_after,locked,-,0,0,TRUE,258 files of outputs/validation/sha256_manifest.csv re-hashed
+INT_newer_after,locked+band_dose,-,0,0,TRUE,entries modified after 2026-10-21 00:00 (find -newermt equivalent)

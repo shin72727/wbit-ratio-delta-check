@@ -1,0 +1,3 @@
+site,raw_patient_ids,shared_specimens,safe_shared_specimens,unsafe_shared_specimens,sex_conflict_specimens,age_conflict_specimens,department_conflict_specimens,location_conflict_specimens,distinct_edges,identity_components,linked_raw_ids,maximum_component_size,components_larger_than_two,reconciled_patient_count,created_utc
+Ilsan,212871,0,0,0,0,0,0,0,0,0,0,1,0,212871,2026-08-18T00:55:30Z
+Samsung,524756,51780,51780,0,0,0,0,0,19692,19692,39384,2,0,505064,2026-08-18T01:03:34Z

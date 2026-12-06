@@ -1,0 +1,2 @@
+site,panel,source_file,source_rows_read,valid_in_window_long_rows,staged_long_rows,deduplicated_analyte_rows,excluded_conflicting_events,complete_visits,patients,first_collection,last_collection,study_start,study_end,time_semantics,created_utc
+Ilsan,TFT,<data root>/TFT_data_all_clean_w3.fst,363526,363421,363421,363234,0,121008,57462,2019-01-01,2023-12-31,2019-01-01,2023-12-31,stored local clock time tagged UTC; calendar date is used without timezone conversion,2026-08-18T00:22:14Z

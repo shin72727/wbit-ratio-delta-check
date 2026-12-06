@@ -1,0 +1,44 @@
+# Row-level or derived data must never enter this repository
+*.parquet
+*.fst
+*.rds
+*.RData
+*.duckdb
+derived/
+staging/
+predictions/
+logs/
+*.log
+
+# Environments and caches
+r_lib/
+python_lib/
+tf_venv/
+__pycache__/
+*.pyc
+
+# Editor/OS noise
+.Rhistory
+.RData
+Thumbs.db
+.DS_Store
+
+# Analysis workspaces: per-record features, shadow analysis roots, trained models
+features/
+roots/
+roots_seed/
+roots_transport/
+roots_enriched/
+models/
+*.keras
+*.h5
+
+# Intermediate files of the additional analyses
+roots_cbcx/
+imp_draws/
+imp_parts/
+cbcx_parts/
+*.npz
+*.npy
+*.bin
+*.keras

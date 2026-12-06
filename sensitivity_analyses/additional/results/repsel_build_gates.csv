@@ -1,0 +1,164 @@
+gate,site,panel,value,tolerance,passed,detail
+join_rows,Samsung,LFT,0,0,TRUE,reconstructed records 83648 vs locked paired 83648
+A_conv_reconstruction,Samsung,LFT,1.77635683940025e-15,1e-06,TRUE,max|cur-prev-conv__| on simulated rows
+B_icc_ratio_reconstruction,Samsung,LFT,1.77635683940025e-15,1e-06,TRUE,"max|reconstructed - stored ratio_conv__| over 10 ICC ratios, all rows"
+record_order,Samsung,LFT,0,0,TRUE,"feature rows in locked parquet order (split,pair_id,recipient_event_id,label)"
+record_id_unique,Samsung,LFT,0,0,TRUE,record_id unique within site-panel
+conv_identity,Samsung,LFT,0,0,TRUE,feature-matrix conv__ identical to locked
+B2_ranks11_28_vs_band_dose,Samsung,LFT,0,1e-06,TRUE,max|reconstructed - bdi__| where not imputed (18 ratios)
+B2_all_rows_incl_imputed,Samsung,LFT,0,1e-06,TRUE,supplementary: imputed values included (0 imputed cells)
+features_finite,Samsung,LFT,0,0,TRUE,non-finite cells in final feature matrix
+D_rule_V0_vs_locked,Samsung,LFT,0,1e-09,TRUE,per-record |score diff| on 29176 locked conventional rule predictions
+D_rule_V1_vs_locked,Samsung,LFT,0,1e-09,TRUE,per-record |score diff| on 29176 locked ratio_augmented rule predictions
+D2_rule_V7_broad7_vs_band_dose,Samsung,LFT,0,1e-09,TRUE,supplementary: band_dose lftm_rule_scores.rds broad7
+join_rows,Samsung,TFT,0,0,TRUE,reconstructed records 19736 vs locked paired 19736
+A_conv_reconstruction,Samsung,TFT,1.4210854715202e-14,1e-06,TRUE,max|cur-prev-conv__| on simulated rows
+B_icc_ratio_reconstruction,Samsung,TFT,4.03233002543857e-13,1e-06,TRUE,"max|reconstructed - stored ratio_conv__| over 3 ICC ratios, all rows"
+record_order,Samsung,TFT,0,0,TRUE,"feature rows in locked parquet order (split,pair_id,recipient_event_id,label)"
+record_id_unique,Samsung,TFT,0,0,TRUE,record_id unique within site-panel
+conv_identity,Samsung,TFT,0,0,TRUE,feature-matrix conv__ identical to locked
+features_finite,Samsung,TFT,0,0,TRUE,non-finite cells in final feature matrix
+D_rule_V0_vs_locked,Samsung,TFT,0,1e-09,TRUE,per-record |score diff| on 6108 locked conventional rule predictions
+D_rule_V1_vs_locked,Samsung,TFT,0,1e-09,TRUE,per-record |score diff| on 6108 locked ratio_augmented rule predictions
+join_rows,Ilsan,LFT,0,0,TRUE,reconstructed records 30896 vs locked paired 30896
+A_conv_reconstruction,Ilsan,LFT,2.8421709430404e-14,1e-06,TRUE,max|cur-prev-conv__| on simulated rows
+B_icc_ratio_reconstruction,Ilsan,LFT,1.77635683940025e-15,1e-06,TRUE,"max|reconstructed - stored ratio_conv__| over 10 ICC ratios, all rows"
+record_order,Ilsan,LFT,0,0,TRUE,"feature rows in locked parquet order (split,pair_id,recipient_event_id,label)"
+record_id_unique,Ilsan,LFT,0,0,TRUE,record_id unique within site-panel
+conv_identity,Ilsan,LFT,0,0,TRUE,feature-matrix conv__ identical to locked
+B2_ranks11_28_vs_band_dose,Ilsan,LFT,0,1e-06,TRUE,max|reconstructed - bdi__| where not imputed (18 ratios)
+B2_all_rows_incl_imputed,Ilsan,LFT,0,1e-06,TRUE,supplementary: imputed values included (0 imputed cells)
+features_finite,Ilsan,LFT,0,0,TRUE,non-finite cells in final feature matrix
+D_rule_V0_vs_locked,Ilsan,LFT,0,1e-09,TRUE,per-record |score diff| on 10368 locked conventional rule predictions
+D_rule_V1_vs_locked,Ilsan,LFT,0,1e-09,TRUE,per-record |score diff| on 10368 locked ratio_augmented rule predictions
+D2_rule_V7_broad7_vs_band_dose,Ilsan,LFT,0,1e-09,TRUE,supplementary: band_dose lftm_rule_scores.rds broad7
+join_rows,Ilsan,TFT,0,0,TRUE,reconstructed records 18936 vs locked paired 18936
+A_conv_reconstruction,Ilsan,TFT,7.105427357601e-15,1e-06,TRUE,max|cur-prev-conv__| on simulated rows
+B_icc_ratio_reconstruction,Ilsan,TFT,2.00728322852228e-13,1e-06,TRUE,"max|reconstructed - stored ratio_conv__| over 3 ICC ratios, all rows"
+record_order,Ilsan,TFT,0,0,TRUE,"feature rows in locked parquet order (split,pair_id,recipient_event_id,label)"
+record_id_unique,Ilsan,TFT,0,0,TRUE,record_id unique within site-panel
+conv_identity,Ilsan,TFT,0,0,TRUE,feature-matrix conv__ identical to locked
+features_finite,Ilsan,TFT,0,0,TRUE,non-finite cells in final feature matrix
+D_rule_V0_vs_locked,Ilsan,TFT,0,1e-09,TRUE,per-record |score diff| on 6276 locked conventional rule predictions
+D_rule_V1_vs_locked,Ilsan,TFT,0,1e-09,TRUE,per-record |score diff| on 6276 locked ratio_augmented rule predictions
+rule_scales_positive,all,LFT+TFT,0,0,TRUE,features with zero/non-finite rule robust scale on training controls
+nn_scales_positive,all,LFT+TFT,0,0,TRUE,features the locked FNN preprocessor would drop for zero scale
+config_copy,REPSEL_LFT_LOG,-,0,0,TRUE,byte-identical locked config
+C_E_parquet_contract,REPSEL_LFT_LOG Samsung,LFT,0,0,TRUE,83648 rows; conv__=8 ratio_conv__=10
+config_copy,REPSEL_LFT_RAWLOG,-,0,0,TRUE,byte-identical locked config
+C_E_parquet_contract,REPSEL_LFT_RAWLOG Samsung,LFT,0,0,TRUE,83648 rows; conv__=8 ratio_conv__=8
+config_copy,REPSEL_LFT_RAWLOGICC,-,0,0,TRUE,byte-identical locked config
+C_E_parquet_contract,REPSEL_LFT_RAWLOGICC Samsung,LFT,0,0,TRUE,83648 rows; conv__=8 ratio_conv__=18
+config_copy,REPSEL_LFT_RATIOONLY,-,0,0,TRUE,byte-identical locked config
+C_E_parquet_contract,REPSEL_LFT_RATIOONLY Samsung,LFT,0,0,TRUE,83648 rows; conv__=10 ratio_conv__=10
+config_copy,REPSEL_LFT_ALL28,-,0,0,TRUE,byte-identical locked config
+C_E_parquet_contract,REPSEL_LFT_ALL28 Samsung,LFT,0,0,TRUE,83648 rows; conv__=8 ratio_conv__=28
+config_copy,REPSEL_LFT_AUC10,-,0,0,TRUE,byte-identical locked config
+C_E_parquet_contract,REPSEL_LFT_AUC10 Samsung,LFT,0,0,TRUE,83648 rows; conv__=8 ratio_conv__=10
+config_copy,REPSEL_LFT_RAND01,-,0,0,TRUE,byte-identical locked config
+C_E_parquet_contract,REPSEL_LFT_RAND01 Samsung,LFT,0,0,TRUE,83648 rows; conv__=8 ratio_conv__=10
+config_copy,REPSEL_LFT_RAND02,-,0,0,TRUE,byte-identical locked config
+C_E_parquet_contract,REPSEL_LFT_RAND02 Samsung,LFT,0,0,TRUE,83648 rows; conv__=8 ratio_conv__=10
+config_copy,REPSEL_LFT_RAND03,-,0,0,TRUE,byte-identical locked config
+C_E_parquet_contract,REPSEL_LFT_RAND03 Samsung,LFT,0,0,TRUE,83648 rows; conv__=8 ratio_conv__=10
+config_copy,REPSEL_LFT_RAND04,-,0,0,TRUE,byte-identical locked config
+C_E_parquet_contract,REPSEL_LFT_RAND04 Samsung,LFT,0,0,TRUE,83648 rows; conv__=8 ratio_conv__=10
+config_copy,REPSEL_LFT_RAND05,-,0,0,TRUE,byte-identical locked config
+C_E_parquet_contract,REPSEL_LFT_RAND05 Samsung,LFT,0,0,TRUE,83648 rows; conv__=8 ratio_conv__=10
+config_copy,REPSEL_LFT_RAND06,-,0,0,TRUE,byte-identical locked config
+C_E_parquet_contract,REPSEL_LFT_RAND06 Samsung,LFT,0,0,TRUE,83648 rows; conv__=8 ratio_conv__=10
+config_copy,REPSEL_LFT_RAND07,-,0,0,TRUE,byte-identical locked config
+C_E_parquet_contract,REPSEL_LFT_RAND07 Samsung,LFT,0,0,TRUE,83648 rows; conv__=8 ratio_conv__=10
+config_copy,REPSEL_LFT_RAND08,-,0,0,TRUE,byte-identical locked config
+C_E_parquet_contract,REPSEL_LFT_RAND08 Samsung,LFT,0,0,TRUE,83648 rows; conv__=8 ratio_conv__=10
+config_copy,REPSEL_LFT_RAND09,-,0,0,TRUE,byte-identical locked config
+C_E_parquet_contract,REPSEL_LFT_RAND09 Samsung,LFT,0,0,TRUE,83648 rows; conv__=8 ratio_conv__=10
+config_copy,REPSEL_LFT_RAND10,-,0,0,TRUE,byte-identical locked config
+C_E_parquet_contract,REPSEL_LFT_RAND10 Samsung,LFT,0,0,TRUE,83648 rows; conv__=8 ratio_conv__=10
+config_copy,REPSEL_LFT_RAND11,-,0,0,TRUE,byte-identical locked config
+C_E_parquet_contract,REPSEL_LFT_RAND11 Samsung,LFT,0,0,TRUE,83648 rows; conv__=8 ratio_conv__=10
+config_copy,REPSEL_LFT_RAND12,-,0,0,TRUE,byte-identical locked config
+C_E_parquet_contract,REPSEL_LFT_RAND12 Samsung,LFT,0,0,TRUE,83648 rows; conv__=8 ratio_conv__=10
+config_copy,REPSEL_LFT_RAND13,-,0,0,TRUE,byte-identical locked config
+C_E_parquet_contract,REPSEL_LFT_RAND13 Samsung,LFT,0,0,TRUE,83648 rows; conv__=8 ratio_conv__=10
+config_copy,REPSEL_LFT_RAND14,-,0,0,TRUE,byte-identical locked config
+C_E_parquet_contract,REPSEL_LFT_RAND14 Samsung,LFT,0,0,TRUE,83648 rows; conv__=8 ratio_conv__=10
+config_copy,REPSEL_LFT_RAND15,-,0,0,TRUE,byte-identical locked config
+C_E_parquet_contract,REPSEL_LFT_RAND15 Samsung,LFT,0,0,TRUE,83648 rows; conv__=8 ratio_conv__=10
+config_copy,REPSEL_LFT_RAND16,-,0,0,TRUE,byte-identical locked config
+C_E_parquet_contract,REPSEL_LFT_RAND16 Samsung,LFT,0,0,TRUE,83648 rows; conv__=8 ratio_conv__=10
+config_copy,REPSEL_LFT_RAND17,-,0,0,TRUE,byte-identical locked config
+C_E_parquet_contract,REPSEL_LFT_RAND17 Samsung,LFT,0,0,TRUE,83648 rows; conv__=8 ratio_conv__=10
+config_copy,REPSEL_LFT_RAND18,-,0,0,TRUE,byte-identical locked config
+C_E_parquet_contract,REPSEL_LFT_RAND18 Samsung,LFT,0,0,TRUE,83648 rows; conv__=8 ratio_conv__=10
+config_copy,REPSEL_LFT_RAND19,-,0,0,TRUE,byte-identical locked config
+C_E_parquet_contract,REPSEL_LFT_RAND19 Samsung,LFT,0,0,TRUE,83648 rows; conv__=8 ratio_conv__=10
+config_copy,REPSEL_LFT_RAND20,-,0,0,TRUE,byte-identical locked config
+C_E_parquet_contract,REPSEL_LFT_RAND20 Samsung,LFT,0,0,TRUE,83648 rows; conv__=8 ratio_conv__=10
+C_E_parquet_contract,REPSEL_LFT_LOG Ilsan,LFT,0,0,TRUE,30896 rows; conv__=8 ratio_conv__=10
+C_E_parquet_contract,REPSEL_LFT_RAWLOG Ilsan,LFT,0,0,TRUE,30896 rows; conv__=8 ratio_conv__=8
+C_E_parquet_contract,REPSEL_LFT_RAWLOGICC Ilsan,LFT,0,0,TRUE,30896 rows; conv__=8 ratio_conv__=18
+C_E_parquet_contract,REPSEL_LFT_RATIOONLY Ilsan,LFT,0,0,TRUE,30896 rows; conv__=10 ratio_conv__=10
+C_E_parquet_contract,REPSEL_LFT_ALL28 Ilsan,LFT,0,0,TRUE,30896 rows; conv__=8 ratio_conv__=28
+C_E_parquet_contract,REPSEL_LFT_AUC10 Ilsan,LFT,0,0,TRUE,30896 rows; conv__=8 ratio_conv__=10
+C_E_parquet_contract,REPSEL_LFT_RAND01 Ilsan,LFT,0,0,TRUE,30896 rows; conv__=8 ratio_conv__=10
+C_E_parquet_contract,REPSEL_LFT_RAND02 Ilsan,LFT,0,0,TRUE,30896 rows; conv__=8 ratio_conv__=10
+C_E_parquet_contract,REPSEL_LFT_RAND03 Ilsan,LFT,0,0,TRUE,30896 rows; conv__=8 ratio_conv__=10
+C_E_parquet_contract,REPSEL_LFT_RAND04 Ilsan,LFT,0,0,TRUE,30896 rows; conv__=8 ratio_conv__=10
+C_E_parquet_contract,REPSEL_LFT_RAND05 Ilsan,LFT,0,0,TRUE,30896 rows; conv__=8 ratio_conv__=10
+C_E_parquet_contract,REPSEL_LFT_RAND06 Ilsan,LFT,0,0,TRUE,30896 rows; conv__=8 ratio_conv__=10
+C_E_parquet_contract,REPSEL_LFT_RAND07 Ilsan,LFT,0,0,TRUE,30896 rows; conv__=8 ratio_conv__=10
+C_E_parquet_contract,REPSEL_LFT_RAND08 Ilsan,LFT,0,0,TRUE,30896 rows; conv__=8 ratio_conv__=10
+C_E_parquet_contract,REPSEL_LFT_RAND09 Ilsan,LFT,0,0,TRUE,30896 rows; conv__=8 ratio_conv__=10
+C_E_parquet_contract,REPSEL_LFT_RAND10 Ilsan,LFT,0,0,TRUE,30896 rows; conv__=8 ratio_conv__=10
+C_E_parquet_contract,REPSEL_LFT_RAND11 Ilsan,LFT,0,0,TRUE,30896 rows; conv__=8 ratio_conv__=10
+C_E_parquet_contract,REPSEL_LFT_RAND12 Ilsan,LFT,0,0,TRUE,30896 rows; conv__=8 ratio_conv__=10
+C_E_parquet_contract,REPSEL_LFT_RAND13 Ilsan,LFT,0,0,TRUE,30896 rows; conv__=8 ratio_conv__=10
+C_E_parquet_contract,REPSEL_LFT_RAND14 Ilsan,LFT,0,0,TRUE,30896 rows; conv__=8 ratio_conv__=10
+C_E_parquet_contract,REPSEL_LFT_RAND15 Ilsan,LFT,0,0,TRUE,30896 rows; conv__=8 ratio_conv__=10
+C_E_parquet_contract,REPSEL_LFT_RAND16 Ilsan,LFT,0,0,TRUE,30896 rows; conv__=8 ratio_conv__=10
+C_E_parquet_contract,REPSEL_LFT_RAND17 Ilsan,LFT,0,0,TRUE,30896 rows; conv__=8 ratio_conv__=10
+C_E_parquet_contract,REPSEL_LFT_RAND18 Ilsan,LFT,0,0,TRUE,30896 rows; conv__=8 ratio_conv__=10
+C_E_parquet_contract,REPSEL_LFT_RAND19 Ilsan,LFT,0,0,TRUE,30896 rows; conv__=8 ratio_conv__=10
+C_E_parquet_contract,REPSEL_LFT_RAND20 Ilsan,LFT,0,0,TRUE,30896 rows; conv__=8 ratio_conv__=10
+config_copy,REPSEL_TFT_RAWBASE,-,0,0,TRUE,byte-identical locked config
+C_E_parquet_contract,REPSEL_TFT_RAWBASE Samsung,TFT,0,0,TRUE,19736 rows; conv__=3 ratio_conv__=3
+config_copy,REPSEL_TFT_LOG,-,0,0,TRUE,byte-identical locked config
+C_E_parquet_contract,REPSEL_TFT_LOG Samsung,TFT,0,0,TRUE,19736 rows; conv__=3 ratio_conv__=3
+config_copy,REPSEL_TFT_RAWLOG,-,0,0,TRUE,byte-identical locked config
+C_E_parquet_contract,REPSEL_TFT_RAWLOG Samsung,TFT,0,0,TRUE,19736 rows; conv__=3 ratio_conv__=3
+config_copy,REPSEL_TFT_RAWLOGICC,-,0,0,TRUE,byte-identical locked config
+C_E_parquet_contract,REPSEL_TFT_RAWLOGICC Samsung,TFT,0,0,TRUE,19736 rows; conv__=3 ratio_conv__=6
+config_copy,REPSEL_TFT_RATIOONLY,-,0,0,TRUE,byte-identical locked config
+C_E_parquet_contract,REPSEL_TFT_RATIOONLY Samsung,TFT,0,0,TRUE,19736 rows; conv__=3 ratio_conv__=3
+C_E_parquet_contract,REPSEL_TFT_RAWBASE Ilsan,TFT,0,0,TRUE,18936 rows; conv__=3 ratio_conv__=3
+C_E_parquet_contract,REPSEL_TFT_LOG Ilsan,TFT,0,0,TRUE,18936 rows; conv__=3 ratio_conv__=3
+C_E_parquet_contract,REPSEL_TFT_RAWLOG Ilsan,TFT,0,0,TRUE,18936 rows; conv__=3 ratio_conv__=3
+C_E_parquet_contract,REPSEL_TFT_RAWLOGICC Ilsan,TFT,0,0,TRUE,18936 rows; conv__=3 ratio_conv__=6
+C_E_parquet_contract,REPSEL_TFT_RATIOONLY Ilsan,TFT,0,0,TRUE,18936 rows; conv__=3 ratio_conv__=3
+config_seed,REPSEL_LFT_LOG_S1001,-,0,0,TRUE,parsed config equals locked except seeds.fnn=1001
+config_seed,REPSEL_LFT_LOG_S2002,-,0,0,TRUE,parsed config equals locked except seeds.fnn=2002
+config_seed,REPSEL_LFT_LOG_S3003,-,0,0,TRUE,parsed config equals locked except seeds.fnn=3003
+config_seed,REPSEL_LFT_LOG_S4004,-,0,0,TRUE,parsed config equals locked except seeds.fnn=4004
+config_seed,REPSEL_LFT_LOG_S5005,-,0,0,TRUE,parsed config equals locked except seeds.fnn=5005
+config_seed,REPSEL_LFT_RAWLOG_S1001,-,0,0,TRUE,parsed config equals locked except seeds.fnn=1001
+config_seed,REPSEL_LFT_RAWLOG_S2002,-,0,0,TRUE,parsed config equals locked except seeds.fnn=2002
+config_seed,REPSEL_LFT_RAWLOG_S3003,-,0,0,TRUE,parsed config equals locked except seeds.fnn=3003
+config_seed,REPSEL_LFT_RAWLOG_S4004,-,0,0,TRUE,parsed config equals locked except seeds.fnn=4004
+config_seed,REPSEL_LFT_RAWLOG_S5005,-,0,0,TRUE,parsed config equals locked except seeds.fnn=5005
+config_seed,REPSEL_LFT_RAWLOGICC_S1001,-,0,0,TRUE,parsed config equals locked except seeds.fnn=1001
+config_seed,REPSEL_LFT_RAWLOGICC_S2002,-,0,0,TRUE,parsed config equals locked except seeds.fnn=2002
+config_seed,REPSEL_LFT_RAWLOGICC_S3003,-,0,0,TRUE,parsed config equals locked except seeds.fnn=3003
+config_seed,REPSEL_LFT_RAWLOGICC_S4004,-,0,0,TRUE,parsed config equals locked except seeds.fnn=4004
+config_seed,REPSEL_LFT_RAWLOGICC_S5005,-,0,0,TRUE,parsed config equals locked except seeds.fnn=5005
+config_seed,REPSEL_LFT_RATIOONLY_S1001,-,0,0,TRUE,parsed config equals locked except seeds.fnn=1001
+config_seed,REPSEL_LFT_RATIOONLY_S2002,-,0,0,TRUE,parsed config equals locked except seeds.fnn=2002
+config_seed,REPSEL_LFT_RATIOONLY_S3003,-,0,0,TRUE,parsed config equals locked except seeds.fnn=3003
+config_seed,REPSEL_LFT_RATIOONLY_S4004,-,0,0,TRUE,parsed config equals locked except seeds.fnn=4004
+config_seed,REPSEL_LFT_RATIOONLY_S5005,-,0,0,TRUE,parsed config equals locked except seeds.fnn=5005
+config_seed,REPSEL_LFT_AUC10_S1001,-,0,0,TRUE,parsed config equals locked except seeds.fnn=1001
+config_seed,REPSEL_LFT_AUC10_S2002,-,0,0,TRUE,parsed config equals locked except seeds.fnn=2002
+config_seed,REPSEL_LFT_AUC10_S3003,-,0,0,TRUE,parsed config equals locked except seeds.fnn=3003
+config_seed,REPSEL_LFT_AUC10_S4004,-,0,0,TRUE,parsed config equals locked except seeds.fnn=4004
+config_seed,REPSEL_LFT_AUC10_S5005,-,0,0,TRUE,parsed config equals locked except seeds.fnn=5005
+reused_predictions_present,both,LFT,0,0,TRUE,band_dose V0/V1 (seeds 20260822+5) and V7 prediction parquets exist; config seeds match

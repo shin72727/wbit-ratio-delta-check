@@ -1,0 +1,5 @@
+detector,configuration,strata,auroc,auroc_bootstrap_mean,auroc_ci_lower_95,auroc_ci_upper_95,estimand,bootstrap_unit,bootstrap_replicates
+fnn,conventional,6,0.893095371240326,0.893100367102335,0.889552171822743,0.896590564863038,equally weighted six-stratum macro AUROC,within-stratum non-overlapping two-patient pair_id,2000
+fnn,ratio_augmented,6,0.912864525695757,0.912871915137766,0.909421828748656,0.91613471633086,equally weighted six-stratum macro AUROC,within-stratum non-overlapping two-patient pair_id,2000
+rule,conventional,6,0.812290086460502,0.812305214127679,0.808597883402583,0.815949767306191,equally weighted six-stratum macro AUROC,within-stratum non-overlapping two-patient pair_id,2000
+rule,ratio_augmented,6,0.821295090612067,0.821311525609888,0.817704007320092,0.824719696185547,equally weighted six-stratum macro AUROC,within-stratum non-overlapping two-patient pair_id,2000

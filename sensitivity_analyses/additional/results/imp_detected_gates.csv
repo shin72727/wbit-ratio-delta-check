@@ -1,0 +1,9 @@
+gate,stratum,value,tolerance,pass,detail
+G2a,Samsung_LFT,0.0,1e-09,True,largest standardized raw difference equals the stored rule-based conventional score
+G2b,Samsung_LFT,2.7755575615628914e-17,1e-12,True,rule on log changes reproduces the published V2 sensitivity
+G2a,Ilsan_LFT,0.0,1e-09,True,largest standardized raw difference equals the stored rule-based conventional score
+G2b,Ilsan_LFT,3.3306690738754696e-16,1e-12,True,rule on log changes reproduces the published V2 sensitivity
+G2a,Samsung_TFT,0.0,1e-09,True,largest standardized raw difference equals the stored rule-based conventional score
+G2b,Samsung_TFT,2.0816681711721685e-17,1e-12,True,rule on log changes reproduces the published V2 sensitivity
+G2a,Ilsan_TFT,0.0,1e-09,True,largest standardized raw difference equals the stored rule-based conventional score
+G2b,Ilsan_TFT,1.3877787807814457e-17,1e-12,True,rule on log changes reproduces the published V2 sensitivity

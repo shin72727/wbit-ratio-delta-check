@@ -1,0 +1,20 @@
+gate,site,panel,value,tolerance,pass,detail
+A4-verbatim,all,-,0,0,TRUE,deparsed scripts/icc_from_vector.R identical to icc_from_vector in locked 02_split_and_rank.R
+A4-2,Samsung,CBC,0,0,TRUE,training patients 272038 and daily panels 1585948 vs split_counts.csv 272038 / 1585948
+A4-1,Samsung,CBC,5.55111512312578e-16,1e-10,TRUE,ALL vs locked all_icc_rankings.csv ICC (91 ratios)
+A4-1,Samsung,CBC,0,0,TRUE,ALL observations and repeated_patients equal all_icc_rankings.csv
+A4-2,Samsung,LFT,0,0,TRUE,training patients 86941 and daily panels 234163 vs split_counts.csv 86941 / 234163
+A4-1,Samsung,LFT,5.55111512312578e-16,1e-10,TRUE,ALL vs locked all_icc_rankings.csv ICC (28 ratios)
+A4-1,Samsung,LFT,0,0,TRUE,ALL observations and repeated_patients equal all_icc_rankings.csv
+A4-2,Samsung,TFT,0,0,TRUE,training patients 43126 and daily panels 86532 vs split_counts.csv 43126 / 86532
+A4-1,Samsung,TFT,5.55111512312578e-16,1e-10,TRUE,ALL vs locked all_icc_rankings.csv ICC (3 ratios)
+A4-1,Samsung,TFT,0,0,TRUE,ALL observations and repeated_patients equal all_icc_rankings.csv
+A4-2,Ilsan,CBC,0,0,TRUE,training patients 133537 and daily panels 611214 vs split_counts.csv 133537 / 611214
+A4-1,Ilsan,CBC,5.55111512312578e-16,1e-10,TRUE,ALL vs locked all_icc_rankings.csv ICC (91 ratios)
+A4-1,Ilsan,CBC,0,0,TRUE,ALL observations and repeated_patients equal all_icc_rankings.csv
+A4-2,Ilsan,LFT,0,0,TRUE,training patients 33031 and daily panels 102456 vs split_counts.csv 33031 / 102456
+A4-1,Ilsan,LFT,4.44089209850063e-16,1e-10,TRUE,ALL vs locked all_icc_rankings.csv ICC (28 ratios)
+A4-1,Ilsan,LFT,0,0,TRUE,ALL observations and repeated_patients equal all_icc_rankings.csv
+A4-2,Ilsan,TFT,0,0,TRUE,training patients 36781 and daily panels 76716 vs split_counts.csv 36781 / 76716
+A4-1,Ilsan,TFT,1.11022302462516e-16,1e-10,TRUE,ALL vs locked all_icc_rankings.csv ICC (3 ratios)
+A4-1,Ilsan,TFT,0,0,TRUE,ALL observations and repeated_patients equal all_icc_rankings.csv

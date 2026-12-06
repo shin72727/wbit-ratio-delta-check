@@ -1,0 +1,2 @@
+site,panel,source_file,source_rows_read,valid_in_window_long_rows,staged_long_rows,deduplicated_analyte_rows,excluded_conflicting_events,complete_visits,patients,first_collection,last_collection,study_start,study_end,time_semantics,created_utc
+Samsung,TFT,<data root>/samsungdata/TFT_data_all_clean_w3_samsung.fst,405078,405078,405078,404937,0,134979,67883,2021-01-01,2023-12-31,2021-01-01,2023-12-31,result-report calendar date proxy; actual collection time is unavailable,2026-08-18T00:22:17Z

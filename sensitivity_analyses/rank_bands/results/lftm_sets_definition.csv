@@ -1,0 +1,29 @@
+site,set,rk,feature_id,ratio,icc
+Samsung,broad7,1,lr__a04__a07,γ-GT/Cholesterol,0.836308267120071
+Samsung,broad7,2,lr__a03__a06,ALP/Albumin,0.831362564620312
+Samsung,broad7,3,lr__a04__a06,γ-GT/Albumin,0.828997639409062
+Samsung,broad7,5,lr__a04__a05,γ-GT/Protein,0.824343037476791
+Samsung,broad7,8,lr__a01__a04,AST (GOT)/γ-GT,0.785092336594084
+Samsung,broad7,9,lr__a02__a04,ALT (GPT)/γ-GT,0.782977315841916
+Samsung,broad7,10,lr__a04__a08,"γ-GT/Bilirubin, Total",0.76895214172669
+Samsung,narrow7,2,lr__a03__a06,ALP/Albumin,0.831362564620312
+Samsung,narrow7,3,lr__a04__a06,γ-GT/Albumin,0.828997639409062
+Samsung,narrow7,4,lr__a03__a04,ALP/γ-GT,0.824768804892514
+Samsung,narrow7,5,lr__a04__a05,γ-GT/Protein,0.824343037476791
+Samsung,narrow7,6,lr__a03__a07,ALP/Cholesterol,0.82277702430485
+Samsung,narrow7,7,lr__a03__a05,ALP/Protein,0.82135475292383
+Samsung,narrow7,14,lr__a06__a07,Albumin/Cholesterol,0.702636409873126
+Ilsan,broad7,1,lr__a03__a04,ALP/γ-GT,0.829834066679699
+Ilsan,broad7,2,lr__a03__a06,ALP/Albumin,0.820465019835228
+Ilsan,broad7,3,lr__a04__a07,γ-GT/Cholesterol,0.817910806001075
+Ilsan,broad7,5,lr__a05__a06,Protein/Albumin,0.815314800165774
+Ilsan,broad7,9,lr__a01__a04,AST (GOT)/γ-GT,0.773705610776809
+Ilsan,broad7,10,lr__a04__a08,"γ-GT/Bilirubin, Total",0.770786958178658
+Ilsan,broad7,11,lr__a02__a04,ALT (GPT)/γ-GT,0.766394562794182
+Ilsan,narrow7,1,lr__a03__a04,ALP/γ-GT,0.829834066679699
+Ilsan,narrow7,3,lr__a04__a07,γ-GT/Cholesterol,0.817910806001075
+Ilsan,narrow7,4,lr__a04__a06,γ-GT/Albumin,0.817741366721097
+Ilsan,narrow7,6,lr__a04__a05,γ-GT/Protein,0.814428346101724
+Ilsan,narrow7,7,lr__a03__a05,ALP/Protein,0.809111850601289
+Ilsan,narrow7,8,lr__a03__a07,ALP/Cholesterol,0.802533930558191
+Ilsan,narrow7,16,lr__a05__a07,Protein/Cholesterol,0.703851235563755
