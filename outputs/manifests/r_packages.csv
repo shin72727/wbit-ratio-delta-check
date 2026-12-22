@@ -1,0 +1,11 @@
+package,version
+R,4.5.3
+fst,0.9.8
+data.table,1.18.2.1
+DBI,1.3.0
+duckdb,
+jsonlite,2.0.0
+digest,0.6.39
+pROC,1.19.0.1
+psych,2.6.5
+caret,7.0.1

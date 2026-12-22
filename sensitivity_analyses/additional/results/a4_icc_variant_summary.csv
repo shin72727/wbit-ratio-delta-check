@@ -1,0 +1,19 @@
+site,panel,variant,eligible_ratios,selected_n,selected_overlap,spearman_vs_locked,same_order_all_eligible,same_selected_set_and_order,entering_top,leaving_top,observations_min,observations_max,repeated_patients_min,repeated_patients_max,variant_pass,robust_to_capping_and_weighting,interpretation
+Samsung,CBC,LATEST2,63,10,7,0.929771505376344,FALSE,FALSE,lr__a12__a13;lr__a04__a11;lr__a04__a12,lr__a13__a14;lr__a02__a12;lr__a01__a13,337920,338206,168960,169103,FALSE,FALSE,sensitive to how frequently tested patients are weighted
+Samsung,CBC,LATEST5,63,10,7,0.951948924731183,FALSE,FALSE,lr__a12__a13;lr__a04__a11;lr__a04__a12,lr__a13__a14;lr__a02__a12;lr__a01__a13,662915,663412,169048,169103,FALSE,FALSE,sensitive to how frequently tested patients are weighted
+Samsung,CBC,EQUAL,63,10,9,0.967405913978495,FALSE,FALSE,lr__a12__a13,lr__a01__a13,1475766,1483013,169097,169103,TRUE,FALSE,sensitive to how frequently tested patients are weighted
+Samsung,LFT,LATEST2,28,10,10,0.985221674876847,FALSE,FALSE,"","",90208,90208,45104,45104,TRUE,TRUE,robust to capping and patient weighting
+Samsung,LFT,LATEST5,28,10,10,0.995621237000547,FALSE,FALSE,"","",147786,147786,45104,45104,TRUE,TRUE,robust to capping and patient weighting
+Samsung,LFT,EQUAL,28,10,10,0.990147783251231,FALSE,FALSE,"","",192326,192326,45104,45104,TRUE,TRUE,robust to capping and patient weighting
+Samsung,TFT,LATEST2,3,3,3,1,TRUE,TRUE,"","",28362,28362,14181,14181,TRUE,TRUE,robust to capping and patient weighting
+Samsung,TFT,LATEST5,3,3,3,1,TRUE,TRUE,"","",45160,45160,14181,14181,TRUE,TRUE,robust to capping and patient weighting
+Samsung,TFT,EQUAL,3,3,3,1,TRUE,TRUE,"","",57587,57587,14181,14181,TRUE,TRUE,robust to capping and patient weighting
+Ilsan,CBC,LATEST2,66,10,10,0.958876943951571,FALSE,FALSE,"","",144380,144458,72190,72229,TRUE,TRUE,robust to capping and patient weighting
+Ilsan,CBC,LATEST5,66,10,10,0.97511741989354,FALSE,FALSE,"","",273689,273775,72220,72229,TRUE,TRUE,robust to capping and patient weighting
+Ilsan,CBC,EQUAL,66,10,10,0.973572695960756,FALSE,FALSE,"","",549609,549906,72221,72229,TRUE,TRUE,robust to capping and patient weighting
+Ilsan,LFT,LATEST2,28,10,10,0.961138478379858,FALSE,FALSE,"","",32260,32260,16130,16130,TRUE,TRUE,robust to capping and patient weighting
+Ilsan,LFT,LATEST5,28,10,10,0.990695128626163,FALSE,FALSE,"","",57655,57655,16130,16130,TRUE,TRUE,robust to capping and patient weighting
+Ilsan,LFT,EQUAL,28,10,10,0.986863711001642,FALSE,FALSE,"","",85555,85555,16130,16130,TRUE,TRUE,robust to capping and patient weighting
+Ilsan,TFT,LATEST2,3,3,3,1,TRUE,TRUE,"","",25344,25344,12672,12672,TRUE,TRUE,robust to capping and patient weighting
+Ilsan,TFT,LATEST5,3,3,3,1,TRUE,TRUE,"","",40669,40669,12672,12672,TRUE,TRUE,robust to capping and patient weighting
+Ilsan,TFT,EQUAL,3,3,3,1,TRUE,TRUE,"","",52607,52607,12672,12672,TRUE,TRUE,robust to capping and patient weighting

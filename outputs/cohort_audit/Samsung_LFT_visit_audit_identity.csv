@@ -1,0 +1,2 @@
+site,panel,raw_patient_ids,linked_raw_patient_ids,reconciled_patient_ids,excluded_conflicting_events,complete_visits,patients,identity_reconciled_visits,first_collection,last_collection
+Samsung,LFT,137297,5627,136142,2,367075,136140,16990,2021-01-01,2023-12-31

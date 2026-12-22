@@ -1,0 +1,137 @@
+stage,gate,site,panel,value,tolerance,passed,detail
+build,config_identical_to_locked,A8_ENR_LFT,LFT,0,0,TRUE,byte-identical copy; parsed JSON identical (no change for A8c)
+build,ratio_list_equals_locked_selection,Samsung,LFT,0,0,TRUE,"lr__a04__a07,lr__a03__a06,lr__a04__a06,lr__a03__a04,lr__a04__a05,lr__a03__a07,lr__a03__a05,lr__a01__a04,lr__a02__a04,lr__a04__a08"
+build,A8-3_join_rows,Samsung,LFT,0,0,TRUE,83648 records joined to donor and recipient index rows
+build,A8-3_current_minus_previous_equals_conv,Samsung,LFT,0,1e-09,TRUE,max|current (record's specimen) - previous (recipient) - conv__|
+build,A8-3_interval_at_least_1_day,Samsung,LFT,0,0,TRUE,records with interval < 1 day or missing
+build,A8-3_same_collection_date,Samsung,LFT,0,0,TRUE,"record, recipient and donor share the collection date"
+build,A8-3_current_values_finite,Samsung,LFT,0,0,TRUE,non-finite current analyte values
+build,A8-3_interval_shared_by_recipient_records,Samsung,LFT,0,0,TRUE,""
+build,A8-3_row_order_and_count,Samsung,LFT,0,0,TRUE,83648 records in the locked parquet order
+build,A8-3_conv_and_ratio_identical_to_locked,Samsung,LFT,0,0,TRUE,"32 columns identical (core, conv__a*, ratio_conv__)"
+build,current_values_written,Samsung,LFT,0,0,TRUE,""
+build,predictors_finite,Samsung,LFT,0,0,TRUE,""
+build,ratio_list_equals_locked_selection,Ilsan,LFT,0,0,TRUE,"lr__a03__a04,lr__a03__a06,lr__a04__a07,lr__a04__a06,lr__a05__a06,lr__a04__a05,lr__a03__a05,lr__a03__a07,lr__a01__a04,lr__a04__a08"
+build,A8-3_join_rows,Ilsan,LFT,0,0,TRUE,30896 records joined to donor and recipient index rows
+build,A8-3_current_minus_previous_equals_conv,Ilsan,LFT,0,1e-09,TRUE,max|current (record's specimen) - previous (recipient) - conv__|
+build,A8-3_interval_at_least_1_day,Ilsan,LFT,0,0,TRUE,records with interval < 1 day or missing
+build,A8-3_same_collection_date,Ilsan,LFT,0,0,TRUE,"record, recipient and donor share the collection date"
+build,A8-3_current_values_finite,Ilsan,LFT,0,0,TRUE,non-finite current analyte values
+build,A8-3_interval_shared_by_recipient_records,Ilsan,LFT,0,0,TRUE,""
+build,A8-3_row_order_and_count,Ilsan,LFT,0,0,TRUE,30896 records in the locked parquet order
+build,A8-3_conv_and_ratio_identical_to_locked,Ilsan,LFT,0,0,TRUE,"32 columns identical (core, conv__a*, ratio_conv__)"
+build,current_values_written,Ilsan,LFT,0,0,TRUE,""
+build,predictors_finite,Ilsan,LFT,0,0,TRUE,""
+build,enriched_conv_columns,Samsung,LFT,0,0,TRUE,conv__ prefix = 8 raw + 8 current + interval
+build,enriched_conv_columns,Ilsan,LFT,0,0,TRUE,conv__ prefix = 8 raw + 8 current + interval
+build,config_identical_to_locked,A8_ENR_TFT,TFT,0,0,TRUE,byte-identical copy; parsed JSON identical (no change for A8c)
+build,ratio_list_equals_locked_selection,Samsung,TFT,0,0,TRUE,"lr__a01__a02,lr__a01__a03,lr__a02__a03"
+build,A8-3_join_rows,Samsung,TFT,0,0,TRUE,19736 records joined to donor and recipient index rows
+build,A8-3_current_minus_previous_equals_conv,Samsung,TFT,0,1e-09,TRUE,max|current (record's specimen) - previous (recipient) - conv__|
+build,A8-3_interval_at_least_1_day,Samsung,TFT,0,0,TRUE,records with interval < 1 day or missing
+build,A8-3_same_collection_date,Samsung,TFT,0,0,TRUE,"record, recipient and donor share the collection date"
+build,A8-3_current_values_finite,Samsung,TFT,0,0,TRUE,non-finite current analyte values
+build,A8-3_interval_shared_by_recipient_records,Samsung,TFT,0,0,TRUE,""
+build,A8-3_row_order_and_count,Samsung,TFT,0,0,TRUE,19736 records in the locked parquet order
+build,A8-3_conv_and_ratio_identical_to_locked,Samsung,TFT,0,0,TRUE,"20 columns identical (core, conv__a*, ratio_conv__)"
+build,current_values_written,Samsung,TFT,0,0,TRUE,""
+build,predictors_finite,Samsung,TFT,0,0,TRUE,""
+build,ratio_list_equals_locked_selection,Ilsan,TFT,0,0,TRUE,"lr__a01__a02,lr__a01__a03,lr__a02__a03"
+build,A8-3_join_rows,Ilsan,TFT,0,0,TRUE,18936 records joined to donor and recipient index rows
+build,A8-3_current_minus_previous_equals_conv,Ilsan,TFT,0,1e-09,TRUE,max|current (record's specimen) - previous (recipient) - conv__|
+build,A8-3_interval_at_least_1_day,Ilsan,TFT,0,0,TRUE,records with interval < 1 day or missing
+build,A8-3_same_collection_date,Ilsan,TFT,0,0,TRUE,"record, recipient and donor share the collection date"
+build,A8-3_current_values_finite,Ilsan,TFT,0,0,TRUE,non-finite current analyte values
+build,A8-3_interval_shared_by_recipient_records,Ilsan,TFT,0,0,TRUE,""
+build,A8-3_row_order_and_count,Ilsan,TFT,0,0,TRUE,18936 records in the locked parquet order
+build,A8-3_conv_and_ratio_identical_to_locked,Ilsan,TFT,0,0,TRUE,"20 columns identical (core, conv__a*, ratio_conv__)"
+build,current_values_written,Ilsan,TFT,0,0,TRUE,""
+build,predictors_finite,Ilsan,TFT,0,0,TRUE,""
+build,enriched_conv_columns,Samsung,TFT,0,0,TRUE,conv__ prefix = 3 raw + 3 current + interval
+build,enriched_conv_columns,Ilsan,TFT,0,0,TRUE,conv__ prefix = 3 raw + 3 current + interval
+contract_dry_run,A8-3_contract_dry_run,A8_ENR_LFT Ilsan,LFT,0,0,TRUE,conventional: train=20528 val=4456 test=5912; numeric=18 (age;conv__a01;conv__a02;conv__a03;conv__a04;conv__a05;conv__a06;conv__a07;conv__a08;conv__cur__a01;conv__cur__a02;conv__cur__a03;conv__cur__a04;conv__cur__a05;conv__cur__a06;conv__cur__a07;conv__cur__a08;conv__interval_days) NA
+contract_dry_run,A8-3_contract_dry_run,A8_ENR_LFT Samsung,LFT,0,0,TRUE,conventional: train=54472 val=13056 test=16120; numeric=18 (age;conv__a01;conv__a02;conv__a03;conv__a04;conv__a05;conv__a06;conv__a07;conv__a08;conv__cur__a01;conv__cur__a02;conv__cur__a03;conv__cur__a04;conv__cur__a05;conv__cur__a06;conv__cur__a07;conv__cur__a08;conv__interval_days) NA
+contract_dry_run,A8-3_contract_dry_run,A8_ENR_LFT Ilsan,LFT,0,0,TRUE,ratio_augmented: train=20528 val=4456 test=5912; numeric=28 (age;conv__a01;conv__a02;conv__a03;conv__a04;conv__a05;conv__a06;conv__a07;conv__a08;conv__cur__a01;conv__cur__a02;conv__cur__a03;conv__cur__a04;conv__cur__a05;conv__cur__a06;conv__cur__a07;conv__cur__a08;conv__interval_days;ratio_conv__lr__a03__a04;ratio_conv__lr__a03__a06;ratio_conv__lr__a04__a07;ratio_conv__lr__a04__a06;ratio_conv__lr__a05__a06;ratio_conv__lr__a04__a05;ratio_conv__lr__a03__a05;ratio_conv__lr__a03__a07;ratio_conv__lr__a01__a04;ratio_conv__lr__a04__a08) NA
+contract_dry_run,A8-3_contract_dry_run,A8_ENR_LFT Samsung,LFT,0,0,TRUE,ratio_augmented: train=54472 val=13056 test=16120; numeric=28 (age;conv__a01;conv__a02;conv__a03;conv__a04;conv__a05;conv__a06;conv__a07;conv__a08;conv__cur__a01;conv__cur__a02;conv__cur__a03;conv__cur__a04;conv__cur__a05;conv__cur__a06;conv__cur__a07;conv__cur__a08;conv__interval_days;ratio_conv__lr__a03__a04;ratio_conv__lr__a03__a06;ratio_conv__lr__a04__a07;ratio_conv__lr__a04__a06;ratio_conv__lr__a04__a05;ratio_conv__lr__a03__a05;ratio_conv__lr__a03__a07;ratio_conv__lr__a01__a04;ratio_conv__lr__a04__a08;ratio_conv__lr__a02__a04) NA
+contract_dry_run,A8-3_contract_dry_run,A8_ENR_TFT Ilsan,TFT,0,0,TRUE,conventional: train=12660 val=2764 test=3512; numeric=8 (age;conv__a01;conv__a02;conv__a03;conv__cur__a01;conv__cur__a02;conv__cur__a03;conv__interval_days) NA
+contract_dry_run,A8-3_contract_dry_run,A8_ENR_TFT Samsung,TFT,0,0,TRUE,conventional: train=13628 val=2620 test=3488; numeric=8 (age;conv__a01;conv__a02;conv__a03;conv__cur__a01;conv__cur__a02;conv__cur__a03;conv__interval_days) NA
+contract_dry_run,A8-3_contract_dry_run,A8_ENR_TFT Ilsan,TFT,0,0,TRUE,ratio_augmented: train=12660 val=2764 test=3512; numeric=11 (age;conv__a01;conv__a02;conv__a03;conv__cur__a01;conv__cur__a02;conv__cur__a03;conv__interval_days;ratio_conv__lr__a01__a02;ratio_conv__lr__a01__a03;ratio_conv__lr__a02__a03) NA
+contract_dry_run,A8-3_contract_dry_run,A8_ENR_TFT Samsung,TFT,0,0,TRUE,ratio_augmented: train=13628 val=2620 test=3488; numeric=11 (age;conv__a01;conv__a02;conv__a03;conv__cur__a01;conv__cur__a02;conv__cur__a03;conv__interval_days;ratio_conv__lr__a01__a02;ratio_conv__lr__a01__a03;ratio_conv__lr__a02__a03) NA
+contract_dry_run,A8-3_contract_dry_run,A8_ENR_LFT_R2 Ilsan,LFT,0,0,TRUE,conventional: train=20528 val=4456 test=5912; numeric=18 (age;conv__a01;conv__a02;conv__a03;conv__a04;conv__a05;conv__a06;conv__a07;conv__a08;conv__cur__a01;conv__cur__a02;conv__cur__a03;conv__cur__a04;conv__cur__a05;conv__cur__a06;conv__cur__a07;conv__cur__a08;conv__interval_days) NA
+contract_dry_run,A8-3_contract_dry_run,A8_ENR_LFT_R2 Samsung,LFT,0,0,TRUE,conventional: train=54472 val=13056 test=16120; numeric=18 (age;conv__a01;conv__a02;conv__a03;conv__a04;conv__a05;conv__a06;conv__a07;conv__a08;conv__cur__a01;conv__cur__a02;conv__cur__a03;conv__cur__a04;conv__cur__a05;conv__cur__a06;conv__cur__a07;conv__cur__a08;conv__interval_days) NA
+contract_dry_run,A8-3_contract_dry_run,A8_ENR_LFT_R2 Ilsan,LFT,0,0,TRUE,ratio_augmented: train=20528 val=4456 test=5912; numeric=28 (age;conv__a01;conv__a02;conv__a03;conv__a04;conv__a05;conv__a06;conv__a07;conv__a08;conv__cur__a01;conv__cur__a02;conv__cur__a03;conv__cur__a04;conv__cur__a05;conv__cur__a06;conv__cur__a07;conv__cur__a08;conv__interval_days;ratio_conv__lr__a03__a04;ratio_conv__lr__a03__a06;ratio_conv__lr__a04__a07;ratio_conv__lr__a04__a06;ratio_conv__lr__a05__a06;ratio_conv__lr__a04__a05;ratio_conv__lr__a03__a05;ratio_conv__lr__a03__a07;ratio_conv__lr__a01__a04;ratio_conv__lr__a04__a08) NA
+contract_dry_run,A8-3_contract_dry_run,A8_ENR_LFT_R2 Samsung,LFT,0,0,TRUE,ratio_augmented: train=54472 val=13056 test=16120; numeric=28 (age;conv__a01;conv__a02;conv__a03;conv__a04;conv__a05;conv__a06;conv__a07;conv__a08;conv__cur__a01;conv__cur__a02;conv__cur__a03;conv__cur__a04;conv__cur__a05;conv__cur__a06;conv__cur__a07;conv__cur__a08;conv__interval_days;ratio_conv__lr__a03__a04;ratio_conv__lr__a03__a06;ratio_conv__lr__a04__a07;ratio_conv__lr__a04__a06;ratio_conv__lr__a04__a05;ratio_conv__lr__a03__a05;ratio_conv__lr__a03__a07;ratio_conv__lr__a01__a04;ratio_conv__lr__a04__a08;ratio_conv__lr__a02__a04) NA
+contract_dry_run,A8-3_contract_dry_run,A8_ENR_TFT_R2 Ilsan,TFT,0,0,TRUE,conventional: train=12660 val=2764 test=3512; numeric=8 (age;conv__a01;conv__a02;conv__a03;conv__cur__a01;conv__cur__a02;conv__cur__a03;conv__interval_days) NA
+contract_dry_run,A8-3_contract_dry_run,A8_ENR_TFT_R2 Samsung,TFT,0,0,TRUE,conventional: train=13628 val=2620 test=3488; numeric=8 (age;conv__a01;conv__a02;conv__a03;conv__cur__a01;conv__cur__a02;conv__cur__a03;conv__interval_days) NA
+contract_dry_run,A8-3_contract_dry_run,A8_ENR_TFT_R2 Ilsan,TFT,0,0,TRUE,ratio_augmented: train=12660 val=2764 test=3512; numeric=11 (age;conv__a01;conv__a02;conv__a03;conv__cur__a01;conv__cur__a02;conv__cur__a03;conv__interval_days;ratio_conv__lr__a01__a02;ratio_conv__lr__a01__a03;ratio_conv__lr__a02__a03) NA
+contract_dry_run,A8-3_contract_dry_run,A8_ENR_TFT_R2 Samsung,TFT,0,0,TRUE,ratio_augmented: train=13628 val=2620 test=3488; numeric=11 (age;conv__a01;conv__a02;conv__a03;conv__cur__a01;conv__cur__a02;conv__cur__a03;conv__interval_days;ratio_conv__lr__a01__a02;ratio_conv__lr__a01__a03;ratio_conv__lr__a02__a03) NA
+evaluation,A8-3_retained_predictor_count,A8_ENR_LFT Ilsan,LFT,0,0,TRUE,conventional: age + 8 raw + 8 current + interval = 18
+evaluation,A8-3_retained_predictor_count,A8_ENR_LFT Samsung,LFT,0,0,TRUE,conventional: age + 8 raw + 8 current + interval = 18
+evaluation,A8-3_retained_predictor_count,A8_ENR_LFT Ilsan,LFT,0,0,TRUE,ratio_augmented: age + 8 raw + 8 current + interval + 10 ratios = 28
+evaluation,A8-3_retained_predictor_count,A8_ENR_LFT Samsung,LFT,0,0,TRUE,ratio_augmented: age + 8 raw + 8 current + interval + 10 ratios = 28
+evaluation,A8-3_retained_predictor_count,A8_ENR_TFT Ilsan,TFT,0,0,TRUE,conventional: age + 3 raw + 3 current + interval = 8
+evaluation,A8-3_retained_predictor_count,A8_ENR_TFT Samsung,TFT,0,0,TRUE,conventional: age + 3 raw + 3 current + interval = 8
+evaluation,A8-3_retained_predictor_count,A8_ENR_TFT Ilsan,TFT,0,0,TRUE,ratio_augmented: age + 3 raw + 3 current + interval + 3 ratios = 11
+evaluation,A8-3_retained_predictor_count,A8_ENR_TFT Samsung,TFT,0,0,TRUE,ratio_augmented: age + 3 raw + 3 current + interval + 3 ratios = 11
+evaluation,A8-3_retained_predictor_count,A8_ENR_LFT_R2 Ilsan,LFT,0,0,TRUE,conventional: age + 8 raw + 8 current + interval = 18
+evaluation,A8-3_retained_predictor_count,A8_ENR_LFT_R2 Samsung,LFT,0,0,TRUE,conventional: age + 8 raw + 8 current + interval = 18
+evaluation,A8-3_retained_predictor_count,A8_ENR_LFT_R2 Ilsan,LFT,0,0,TRUE,ratio_augmented: age + 8 raw + 8 current + interval + 10 ratios = 28
+evaluation,A8-3_retained_predictor_count,A8_ENR_LFT_R2 Samsung,LFT,0,0,TRUE,ratio_augmented: age + 8 raw + 8 current + interval + 10 ratios = 28
+evaluation,A8-3_retained_predictor_count,A8_ENR_TFT_R2 Ilsan,TFT,0,0,TRUE,conventional: age + 3 raw + 3 current + interval = 8
+evaluation,A8-3_retained_predictor_count,A8_ENR_TFT_R2 Samsung,TFT,0,0,TRUE,conventional: age + 3 raw + 3 current + interval = 8
+evaluation,A8-3_retained_predictor_count,A8_ENR_TFT_R2 Ilsan,TFT,0,0,TRUE,ratio_augmented: age + 3 raw + 3 current + interval + 3 ratios = 11
+evaluation,A8-3_retained_predictor_count,A8_ENR_TFT_R2 Samsung,TFT,0,0,TRUE,ratio_augmented: age + 3 raw + 3 current + interval + 3 ratios = 11
+training,training_completed_ENR,both,LFT+TFT,0,0,TRUE,A8_ENR_LFT attempts=1; A8_ENR_TFT attempts=1
+training,training_completed_ENR_R2,both,LFT+TFT,0,0,TRUE,A8_ENR_LFT_R2 attempts=1; A8_ENR_TFT_R2 attempts=2
+evaluation,evaluator_blocks,Samsung,LFT,0,0,TRUE,""
+evaluation,G0,Samsung,LFT,5.55111512312578e-16,1e-12,TRUE,fnn conventional
+evaluation,G0_unit_weight_metrics,Samsung,LFT,3.33066907387547e-16,1e-12,TRUE,fnn conventional
+evaluation,G0,Samsung,LFT,5.55111512312578e-16,1e-12,TRUE,fnn ratio_augmented
+evaluation,G0_unit_weight_metrics,Samsung,LFT,4.44089209850063e-16,1e-12,TRUE,fnn ratio_augmented
+evaluation,G0,Samsung,LFT,6.66133814775094e-16,1e-12,TRUE,rule conventional
+evaluation,G0_unit_weight_metrics,Samsung,LFT,2.1316282072803e-14,1e-12,TRUE,rule conventional
+evaluation,G0,Samsung,LFT,6.66133814775094e-16,1e-12,TRUE,rule ratio_augmented
+evaluation,G0_unit_weight_metrics,Samsung,LFT,2.1316282072803e-14,1e-12,TRUE,rule ratio_augmented
+evaluation,A8c_model_contract,Samsung,LFT,0,0,TRUE,"A8_ENR_LFT conventional: seed 20260822, configuration, site, one threshold, test record set = locked"
+evaluation,A8c_threshold_validation_order_statistic,Samsung,LFT,0,0,TRUE,"A8_ENR_LFT conventional: threshold 0.91652 from 6528 validation controls, validation specificity 0.9900"
+evaluation,A8c_model_contract,Samsung,LFT,0,0,TRUE,"A8_ENR_LFT ratio_augmented: seed 20260822, configuration, site, one threshold, test record set = locked"
+evaluation,A8c_threshold_validation_order_statistic,Samsung,LFT,0,0,TRUE,"A8_ENR_LFT ratio_augmented: threshold 0.927341 from 6528 validation controls, validation specificity 0.9900"
+evaluation,evaluator_blocks,Ilsan,LFT,0,0,TRUE,""
+evaluation,G0,Ilsan,LFT,5.55111512312578e-16,1e-12,TRUE,fnn conventional
+evaluation,G0_unit_weight_metrics,Ilsan,LFT,5.55111512312578e-16,1e-12,TRUE,fnn conventional
+evaluation,G0,Ilsan,LFT,5.55111512312578e-16,1e-12,TRUE,fnn ratio_augmented
+evaluation,G0_unit_weight_metrics,Ilsan,LFT,4.44089209850063e-16,1e-12,TRUE,fnn ratio_augmented
+evaluation,G0,Ilsan,LFT,6.66133814775094e-16,1e-12,TRUE,rule conventional
+evaluation,G0_unit_weight_metrics,Ilsan,LFT,1.4210854715202e-14,1e-12,TRUE,rule conventional
+evaluation,G0,Ilsan,LFT,6.66133814775094e-16,1e-12,TRUE,rule ratio_augmented
+evaluation,G0_unit_weight_metrics,Ilsan,LFT,1.4210854715202e-14,1e-12,TRUE,rule ratio_augmented
+evaluation,A8c_model_contract,Ilsan,LFT,0,0,TRUE,"A8_ENR_LFT conventional: seed 20260822, configuration, site, one threshold, test record set = locked"
+evaluation,A8c_threshold_validation_order_statistic,Ilsan,LFT,0,0,TRUE,"A8_ENR_LFT conventional: threshold 0.933323 from 2228 validation controls, validation specificity 0.9901"
+evaluation,A8c_model_contract,Ilsan,LFT,0,0,TRUE,"A8_ENR_LFT ratio_augmented: seed 20260822, configuration, site, one threshold, test record set = locked"
+evaluation,A8c_threshold_validation_order_statistic,Ilsan,LFT,0,0,TRUE,"A8_ENR_LFT ratio_augmented: threshold 0.946361 from 2228 validation controls, validation specificity 0.9901"
+evaluation,evaluator_blocks,Samsung,TFT,0,0,TRUE,""
+evaluation,G0,Samsung,TFT,6.66133814775094e-16,1e-12,TRUE,fnn conventional
+evaluation,G0_unit_weight_metrics,Samsung,TFT,4.44089209850063e-16,1e-12,TRUE,fnn conventional
+evaluation,G0,Samsung,TFT,6.66133814775094e-16,1e-12,TRUE,fnn ratio_augmented
+evaluation,G0_unit_weight_metrics,Samsung,TFT,5.55111512312578e-16,1e-12,TRUE,fnn ratio_augmented
+evaluation,G0,Samsung,TFT,5.55111512312578e-16,1e-12,TRUE,rule conventional
+evaluation,G0_unit_weight_metrics,Samsung,TFT,7.105427357601e-15,1e-12,TRUE,rule conventional
+evaluation,G0,Samsung,TFT,5.55111512312578e-16,1e-12,TRUE,rule ratio_augmented
+evaluation,G0_unit_weight_metrics,Samsung,TFT,7.105427357601e-15,1e-12,TRUE,rule ratio_augmented
+evaluation,A8c_model_contract,Samsung,TFT,0,0,TRUE,"A8_ENR_TFT conventional: seed 20260822, configuration, site, one threshold, test record set = locked"
+evaluation,A8c_threshold_validation_order_statistic,Samsung,TFT,0,0,TRUE,"A8_ENR_TFT conventional: threshold 0.898191 from 1310 validation controls, validation specificity 0.9901"
+evaluation,A8c_model_contract,Samsung,TFT,0,0,TRUE,"A8_ENR_TFT ratio_augmented: seed 20260822, configuration, site, one threshold, test record set = locked"
+evaluation,A8c_threshold_validation_order_statistic,Samsung,TFT,0,0,TRUE,"A8_ENR_TFT ratio_augmented: threshold 0.902887 from 1310 validation controls, validation specificity 0.9901"
+evaluation,evaluator_blocks,Ilsan,TFT,0,0,TRUE,""
+evaluation,G0,Ilsan,TFT,6.66133814775094e-16,1e-12,TRUE,fnn conventional
+evaluation,G0_unit_weight_metrics,Ilsan,TFT,4.44089209850063e-16,1e-12,TRUE,fnn conventional
+evaluation,G0,Ilsan,TFT,6.66133814775094e-16,1e-12,TRUE,fnn ratio_augmented
+evaluation,G0_unit_weight_metrics,Ilsan,TFT,3.33066907387547e-16,1e-12,TRUE,fnn ratio_augmented
+evaluation,G0,Ilsan,TFT,5.55111512312578e-16,1e-12,TRUE,rule conventional
+evaluation,G0_unit_weight_metrics,Ilsan,TFT,3.5527136788005e-15,1e-12,TRUE,rule conventional
+evaluation,G0,Ilsan,TFT,5.55111512312578e-16,1e-12,TRUE,rule ratio_augmented
+evaluation,G0_unit_weight_metrics,Ilsan,TFT,3.5527136788005e-15,1e-12,TRUE,rule ratio_augmented
+evaluation,A8c_model_contract,Ilsan,TFT,0,0,TRUE,"A8_ENR_TFT conventional: seed 20260822, configuration, site, one threshold, test record set = locked"
+evaluation,A8c_threshold_validation_order_statistic,Ilsan,TFT,0,0,TRUE,"A8_ENR_TFT conventional: threshold 0.879205 from 1382 validation controls, validation specificity 0.9906"
+evaluation,A8c_model_contract,Ilsan,TFT,0,0,TRUE,"A8_ENR_TFT ratio_augmented: seed 20260822, configuration, site, one threshold, test record set = locked"
+evaluation,A8c_threshold_validation_order_statistic,Ilsan,TFT,0,0,TRUE,"A8_ENR_TFT ratio_augmented: threshold 0.911924 from 1382 validation controls, validation specificity 0.9906"

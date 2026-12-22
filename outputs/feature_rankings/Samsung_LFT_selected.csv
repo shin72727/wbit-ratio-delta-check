@@ -1,0 +1,11 @@
+site,panel,feature_id,numerator_id,denominator_id,numerator,denominator,positive_fraction,icc,observations,repeated_patients,total_patients_with_valid_values,eligible,rank_all,rank_eligible,selected_order
+Samsung,LFT,lr__a04__a07,a04,a07,γ-GT,Cholesterol,1,0.836308267120071,192326,45104,86941,TRUE,1,1,1
+Samsung,LFT,lr__a03__a06,a03,a06,ALP,Albumin,1,0.831362564620312,192326,45104,86941,TRUE,2,2,2
+Samsung,LFT,lr__a04__a06,a04,a06,γ-GT,Albumin,1,0.828997639409062,192326,45104,86941,TRUE,3,3,3
+Samsung,LFT,lr__a03__a04,a03,a04,ALP,γ-GT,1,0.824768804892514,192326,45104,86941,TRUE,4,4,4
+Samsung,LFT,lr__a04__a05,a04,a05,γ-GT,Protein,1,0.824343037476791,192326,45104,86941,TRUE,5,5,5
+Samsung,LFT,lr__a03__a07,a03,a07,ALP,Cholesterol,1,0.82277702430485,192326,45104,86941,TRUE,6,6,6
+Samsung,LFT,lr__a03__a05,a03,a05,ALP,Protein,1,0.82135475292383,192326,45104,86941,TRUE,7,7,7
+Samsung,LFT,lr__a01__a04,a01,a04,AST (GOT),γ-GT,1,0.785092336594084,192326,45104,86941,TRUE,8,8,8
+Samsung,LFT,lr__a02__a04,a02,a04,ALT (GPT),γ-GT,1,0.782977315841916,192326,45104,86941,TRUE,9,9,9
+Samsung,LFT,lr__a04__a08,a04,a08,γ-GT,"Bilirubin, Total",1,0.76895214172669,192326,45104,86941,TRUE,10,10,10

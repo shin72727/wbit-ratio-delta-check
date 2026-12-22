@@ -1,0 +1,18 @@
+gate,site,panel,value,tolerance,passed,detail
+verbatim_functions,all,-,0,0,TRUE,sourced rule/AUROC functions identical to band_dose/02_rule_dose.R and auc_functions.R
+rand_sets_regen,both,LFT,0,0,TRUE,"set.seed(20261021); 200 x sample(28,10) Samsung then Ilsan == repsel_lft_random_sets.csv"
+A_V9_V3,Samsung,LFT,2.1316282072803e-14,1e-12,TRUE,V0 AUROC/threshold/sensitivity/specificity vs repsel_rule_auroc.csv
+A_V9_V3,Samsung,LFT,3.5527136788005e-15,1e-12,TRUE,V9 AUROC/threshold/sensitivity/specificity vs repsel_rule_auroc.csv
+A_V9_V3,Samsung,LFT,2.66453525910038e-15,1e-12,TRUE,V3 AUROC/threshold/sensitivity/specificity vs repsel_rule_auroc.csv
+A_V9_V3,Ilsan,LFT,1.4210854715202e-14,1e-12,TRUE,V0 AUROC/threshold/sensitivity/specificity vs repsel_rule_auroc.csv
+A_V9_V3,Ilsan,LFT,8.88178419700125e-16,1e-12,TRUE,V9 AUROC/threshold/sensitivity/specificity vs repsel_rule_auroc.csv
+A_V9_V3,Ilsan,LFT,2.66453525910038e-15,1e-12,TRUE,V3 AUROC/threshold/sensitivity/specificity vs repsel_rule_auroc.csv
+mean_icc,both,LFT,9.72555369571637e-14,1e-10,TRUE,sum |recorded mean_icc - mean(training ICC of the 10 ratios)| over 400 random sets
+span_consistency,both,LFT,0,0,TRUE,"rank of the +1/-1 contrast matrix == n_analytes - connected components, every set"
+inputs_consistency,both,LFT,0,1e-10,TRUE,repsel_nn_random_sets.csv (20/site) and repsel_rule_random_sets.csv (200/site) vs set definitions and repsel_nn_auroc.csv
+B_E2_V0,Ilsan,LFT,6.66133814775094e-16,1e-10,TRUE,regenerated per-draw AUROC V0 vs stored locked rule conventional (2000 draws)
+C_draws_V9_V3,Ilsan,LFT,0,1e-10,TRUE,regenerated per-draw AUROC V9 and V3 vs results/repsel_rule_bootstrap_draws.rds
+D_weighted_sens,Ilsan,LFT,0,1e-12,TRUE,"sum(flag*y)/sum(y) with unit pair-block weights == point sensitivity, every input set"
+B_E2_V0,Samsung,LFT,6.66133814775094e-16,1e-10,TRUE,regenerated per-draw AUROC V0 vs stored locked rule conventional (2000 draws)
+C_draws_V9_V3,Samsung,LFT,0,1e-10,TRUE,regenerated per-draw AUROC V9 and V3 vs results/repsel_rule_bootstrap_draws.rds
+D_weighted_sens,Samsung,LFT,0,1e-12,TRUE,"sum(flag*y)/sum(y) with unit pair-block weights == point sensitivity, every input set"

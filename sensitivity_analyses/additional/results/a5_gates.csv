@@ -1,0 +1,67 @@
+gate,site,panel,value,tolerance,pass,detail
+A5-1,Ilsan,CBC,0,0,TRUE,every test record's recipient is found in ipb.index_ilsan_cbc (test split) (29764 records)
+A5-2,Ilsan,CBC,0,0,TRUE,all intervals >= 1 day
+A5-3,Ilsan,CBC,0,0,TRUE,both records of every recipient fall in the same stratum
+A5-1,Ilsan,LFT,0,0,TRUE,every test record's recipient is found in ipb.index_ilsan_lft (test split) (5912 records)
+A5-2,Ilsan,LFT,0,0,TRUE,all intervals >= 1 day
+A5-3,Ilsan,LFT,0,0,TRUE,both records of every recipient fall in the same stratum
+A5-1,Ilsan,TFT,0,0,TRUE,every test record's recipient is found in ipb.index_ilsan_tft (test split) (3512 records)
+A5-2,Ilsan,TFT,0,0,TRUE,all intervals >= 1 day
+A5-3,Ilsan,TFT,0,0,TRUE,both records of every recipient fall in the same stratum
+A5-1,Samsung,CBC,0,0,TRUE,every test record's recipient is found in ipb.index_samsung_cbc (test split) (80176 records)
+A5-2,Samsung,CBC,0,0,TRUE,all intervals >= 1 day
+A5-3,Samsung,CBC,0,0,TRUE,both records of every recipient fall in the same stratum
+A5-1,Samsung,LFT,0,0,TRUE,every test record's recipient is found in ipb.index_samsung_lft (test split) (16120 records)
+A5-2,Samsung,LFT,0,0,TRUE,all intervals >= 1 day
+A5-3,Samsung,LFT,0,0,TRUE,both records of every recipient fall in the same stratum
+A5-1,Samsung,TFT,0,0,TRUE,every test record's recipient is found in ipb.index_samsung_tft (test split) (3488 records)
+A5-2,Samsung,TFT,0,0,TRUE,all intervals >= 1 day
+A5-3,Samsung,TFT,0,0,TRUE,both records of every recipient fall in the same stratum
+G0,Ilsan,CBC,5.55111512312578e-16,1e-12,TRUE,per-draw AUROC fnn__conventional vs stored locked bootstrap (2000 draws)
+G0,Ilsan,CBC,5.55111512312578e-16,1e-12,TRUE,per-draw AUROC fnn__ratio_augmented vs stored locked bootstrap (2000 draws)
+G0,Ilsan,CBC,6.66133814775094e-16,1e-12,TRUE,per-draw AUROC rule__conventional vs stored locked bootstrap (2000 draws)
+G0,Ilsan,CBC,6.66133814775094e-16,1e-12,TRUE,per-draw AUROC rule__ratio_augmented vs stored locked bootstrap (2000 draws)
+A5-4,Ilsan,CBC,5.55111512312578e-16,1e-12,TRUE,fnn__conventional: pooled strata vs stored per-draw AUROC
+A5-4,Ilsan,CBC,5.55111512312578e-16,1e-12,TRUE,fnn__ratio_augmented: pooled strata vs stored per-draw AUROC
+A5-4,Ilsan,CBC,6.66133814775094e-16,1e-12,TRUE,rule__conventional: pooled strata vs stored per-draw AUROC
+A5-4,Ilsan,CBC,6.66133814775094e-16,1e-12,TRUE,rule__ratio_augmented: pooled strata vs stored per-draw AUROC
+G0,Ilsan,LFT,5.55111512312578e-16,1e-12,TRUE,per-draw AUROC fnn__conventional vs stored locked bootstrap (2000 draws)
+G0,Ilsan,LFT,5.55111512312578e-16,1e-12,TRUE,per-draw AUROC fnn__ratio_augmented vs stored locked bootstrap (2000 draws)
+G0,Ilsan,LFT,6.66133814775094e-16,1e-12,TRUE,per-draw AUROC rule__conventional vs stored locked bootstrap (2000 draws)
+G0,Ilsan,LFT,6.66133814775094e-16,1e-12,TRUE,per-draw AUROC rule__ratio_augmented vs stored locked bootstrap (2000 draws)
+A5-4,Ilsan,LFT,5.55111512312578e-16,1e-12,TRUE,fnn__conventional: pooled strata vs stored per-draw AUROC
+A5-4,Ilsan,LFT,5.55111512312578e-16,1e-12,TRUE,fnn__ratio_augmented: pooled strata vs stored per-draw AUROC
+A5-4,Ilsan,LFT,6.66133814775094e-16,1e-12,TRUE,rule__conventional: pooled strata vs stored per-draw AUROC
+A5-4,Ilsan,LFT,6.66133814775094e-16,1e-12,TRUE,rule__ratio_augmented: pooled strata vs stored per-draw AUROC
+G0,Ilsan,TFT,6.66133814775094e-16,1e-12,TRUE,per-draw AUROC fnn__conventional vs stored locked bootstrap (2000 draws)
+G0,Ilsan,TFT,6.66133814775094e-16,1e-12,TRUE,per-draw AUROC fnn__ratio_augmented vs stored locked bootstrap (2000 draws)
+G0,Ilsan,TFT,5.55111512312578e-16,1e-12,TRUE,per-draw AUROC rule__conventional vs stored locked bootstrap (2000 draws)
+G0,Ilsan,TFT,5.55111512312578e-16,1e-12,TRUE,per-draw AUROC rule__ratio_augmented vs stored locked bootstrap (2000 draws)
+A5-4,Ilsan,TFT,6.66133814775094e-16,1e-12,TRUE,fnn__conventional: pooled strata vs stored per-draw AUROC
+A5-4,Ilsan,TFT,6.66133814775094e-16,1e-12,TRUE,fnn__ratio_augmented: pooled strata vs stored per-draw AUROC
+A5-4,Ilsan,TFT,5.55111512312578e-16,1e-12,TRUE,rule__conventional: pooled strata vs stored per-draw AUROC
+A5-4,Ilsan,TFT,5.55111512312578e-16,1e-12,TRUE,rule__ratio_augmented: pooled strata vs stored per-draw AUROC
+G0,Samsung,CBC,5.55111512312578e-16,1e-12,TRUE,per-draw AUROC fnn__conventional vs stored locked bootstrap (2000 draws)
+G0,Samsung,CBC,5.55111512312578e-16,1e-12,TRUE,per-draw AUROC fnn__ratio_augmented vs stored locked bootstrap (2000 draws)
+G0,Samsung,CBC,6.66133814775094e-16,1e-12,TRUE,per-draw AUROC rule__conventional vs stored locked bootstrap (2000 draws)
+G0,Samsung,CBC,6.66133814775094e-16,1e-12,TRUE,per-draw AUROC rule__ratio_augmented vs stored locked bootstrap (2000 draws)
+A5-4,Samsung,CBC,5.55111512312578e-16,1e-12,TRUE,fnn__conventional: pooled strata vs stored per-draw AUROC
+A5-4,Samsung,CBC,5.55111512312578e-16,1e-12,TRUE,fnn__ratio_augmented: pooled strata vs stored per-draw AUROC
+A5-4,Samsung,CBC,6.66133814775094e-16,1e-12,TRUE,rule__conventional: pooled strata vs stored per-draw AUROC
+A5-4,Samsung,CBC,6.66133814775094e-16,1e-12,TRUE,rule__ratio_augmented: pooled strata vs stored per-draw AUROC
+G0,Samsung,LFT,5.55111512312578e-16,1e-12,TRUE,per-draw AUROC fnn__conventional vs stored locked bootstrap (2000 draws)
+G0,Samsung,LFT,5.55111512312578e-16,1e-12,TRUE,per-draw AUROC fnn__ratio_augmented vs stored locked bootstrap (2000 draws)
+G0,Samsung,LFT,6.66133814775094e-16,1e-12,TRUE,per-draw AUROC rule__conventional vs stored locked bootstrap (2000 draws)
+G0,Samsung,LFT,6.66133814775094e-16,1e-12,TRUE,per-draw AUROC rule__ratio_augmented vs stored locked bootstrap (2000 draws)
+A5-4,Samsung,LFT,5.55111512312578e-16,1e-12,TRUE,fnn__conventional: pooled strata vs stored per-draw AUROC
+A5-4,Samsung,LFT,5.55111512312578e-16,1e-12,TRUE,fnn__ratio_augmented: pooled strata vs stored per-draw AUROC
+A5-4,Samsung,LFT,6.66133814775094e-16,1e-12,TRUE,rule__conventional: pooled strata vs stored per-draw AUROC
+A5-4,Samsung,LFT,6.66133814775094e-16,1e-12,TRUE,rule__ratio_augmented: pooled strata vs stored per-draw AUROC
+G0,Samsung,TFT,6.66133814775094e-16,1e-12,TRUE,per-draw AUROC fnn__conventional vs stored locked bootstrap (2000 draws)
+G0,Samsung,TFT,6.66133814775094e-16,1e-12,TRUE,per-draw AUROC fnn__ratio_augmented vs stored locked bootstrap (2000 draws)
+G0,Samsung,TFT,5.55111512312578e-16,1e-12,TRUE,per-draw AUROC rule__conventional vs stored locked bootstrap (2000 draws)
+G0,Samsung,TFT,5.55111512312578e-16,1e-12,TRUE,per-draw AUROC rule__ratio_augmented vs stored locked bootstrap (2000 draws)
+A5-4,Samsung,TFT,6.66133814775094e-16,1e-12,TRUE,fnn__conventional: pooled strata vs stored per-draw AUROC
+A5-4,Samsung,TFT,6.66133814775094e-16,1e-12,TRUE,fnn__ratio_augmented: pooled strata vs stored per-draw AUROC
+A5-4,Samsung,TFT,5.55111512312578e-16,1e-12,TRUE,rule__conventional: pooled strata vs stored per-draw AUROC
+A5-4,Samsung,TFT,5.55111512312578e-16,1e-12,TRUE,rule__ratio_augmented: pooled strata vs stored per-draw AUROC

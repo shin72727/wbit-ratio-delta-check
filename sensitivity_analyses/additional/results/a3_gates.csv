@@ -1,0 +1,56 @@
+gate,site,panel,value,tolerance,pass,detail
+A3-impl-split,both,-,0,0,TRUE,hash(salt||'|'||patient_key) % 100 reproduces split and split_bucket for all 717934 patient_splits rows
+A3-1,Samsung,CBC,0,0,TRUE,every daily complete panel has a patient split
+A3-1,Samsung,CBC,0,0,TRUE,L1 patients and daily complete panels per split equal split_counts.csv
+A3-impl-prior,Samsung,CBC,0,0,TRUE,"recomputed prior_panel_count, latest_history_date, patient_key and split equal ipb.index_samsung_cbc for all 207765 index rows"
+A3-2,Samsung,CBC,0,0,TRUE,L3 (index table rows) equals the index manifest row count per split; one index per patient
+A3-impl-l4,Samsung,CBC,0,0,TRUE,every paired recipient is found in the index table
+A3-2,Samsung,CBC,0,0,TRUE,L4 recipients (203264) equal all_split_paired_recipient_rows (203264); one record per patient
+A3-4,Samsung,CBC,0,0,TRUE,L0b distinct patient_key 425418 (raw IDs 445108) equals visit_audit_identity reconciled_patient_ids 425418 (raw 445108)
+A3-3,Samsung,CBC,0,0.005,TRUE,share of L1 patients found in L0b = 1.000000 (>= 0.995 required)
+A3-3-L0,Samsung,CBC,0,0.005,TRUE,"share of L1 patients found in L0 = 1.000000 (>= 0.995 required; otherwise L0 fractions withheld, not a stop)"
+A3-1,Samsung,LFT,0,0,TRUE,every daily complete panel has a patient split
+A3-1,Samsung,LFT,0,0,TRUE,L1 patients and daily complete panels per split equal split_counts.csv
+A3-impl-prior,Samsung,LFT,0,0,TRUE,"recomputed prior_panel_count, latest_history_date, patient_key and split equal ipb.index_samsung_lft for all 44335 index rows"
+A3-2,Samsung,LFT,0,0,TRUE,L3 (index table rows) equals the index manifest row count per split; one index per patient
+A3-impl-l4,Samsung,LFT,0,0,TRUE,every paired recipient is found in the index table
+A3-2,Samsung,LFT,0,0,TRUE,L4 recipients (41824) equal all_split_paired_recipient_rows (41824); one record per patient
+A3-4,Samsung,LFT,0,0,TRUE,L0b distinct patient_key 136142 (raw IDs 137297) equals visit_audit_identity reconciled_patient_ids 136142 (raw 137297)
+A3-3,Samsung,LFT,0,0.005,TRUE,share of L1 patients found in L0b = 1.000000 (>= 0.995 required)
+A3-3-L0,Samsung,LFT,0,0.005,TRUE,"share of L1 patients found in L0 = 1.000000 (>= 0.995 required; otherwise L0 fractions withheld, not a stop)"
+A3-1,Samsung,TFT,0,0,TRUE,every daily complete panel has a patient split
+A3-1,Samsung,TFT,0,0,TRUE,L1 patients and daily complete panels per split equal split_counts.csv
+A3-impl-prior,Samsung,TFT,0,0,TRUE,"recomputed prior_panel_count, latest_history_date, patient_key and split equal ipb.index_samsung_tft for all 12052 index rows"
+A3-2,Samsung,TFT,0,0,TRUE,L3 (index table rows) equals the index manifest row count per split; one index per patient
+A3-impl-l4,Samsung,TFT,0,0,TRUE,every paired recipient is found in the index table
+A3-2,Samsung,TFT,0,0,TRUE,L4 recipients (9868) equal all_split_paired_recipient_rows (9868); one record per patient
+A3-4,Samsung,TFT,0,0,TRUE,L0b distinct patient_key 67453 (raw IDs 67883) equals visit_audit_identity reconciled_patient_ids 67453 (raw 67883)
+A3-3,Samsung,TFT,0,0.005,TRUE,share of L1 patients found in L0b = 1.000000 (>= 0.995 required)
+A3-3-L0,Samsung,TFT,0,0.005,TRUE,"share of L1 patients found in L0 = 1.000000 (>= 0.995 required; otherwise L0 fractions withheld, not a stop)"
+A3-1,Ilsan,CBC,0,0,TRUE,every daily complete panel has a patient split
+A3-1,Ilsan,CBC,0,0,TRUE,L1 patients and daily complete panels per split equal split_counts.csv
+A3-impl-prior,Ilsan,CBC,0,0,TRUE,"recomputed prior_panel_count, latest_history_date, patient_key and split equal ipb.index_ilsan_cbc for all 82342 index rows"
+A3-2,Ilsan,CBC,0,0,TRUE,L3 (index table rows) equals the index manifest row count per split; one index per patient
+A3-impl-l4,Ilsan,CBC,0,0,TRUE,every paired recipient is found in the index table
+A3-2,Ilsan,CBC,0,0,TRUE,L4 recipients (77266) equal all_split_paired_recipient_rows (77266); one record per patient
+A3-4,Ilsan,CBC,0,0,TRUE,L0b distinct patient_key 209348 (raw IDs 209348) equals visit_audit_identity reconciled_patient_ids 209348 (raw 209348)
+A3-3,Ilsan,CBC,0,0.005,TRUE,share of L1 patients found in L0b = 1.000000 (>= 0.995 required)
+A3-3-L0,Ilsan,CBC,0,0.005,TRUE,"share of L1 patients found in L0 = 1.000000 (>= 0.995 required; otherwise L0 fractions withheld, not a stop)"
+A3-1,Ilsan,LFT,0,0,TRUE,every daily complete panel has a patient split
+A3-1,Ilsan,LFT,0,0,TRUE,L1 patients and daily complete panels per split equal split_counts.csv
+A3-impl-prior,Ilsan,LFT,0,0,TRUE,"recomputed prior_panel_count, latest_history_date, patient_key and split equal ipb.index_ilsan_lft for all 17325 index rows"
+A3-2,Ilsan,LFT,0,0,TRUE,L3 (index table rows) equals the index manifest row count per split; one index per patient
+A3-impl-l4,Ilsan,LFT,0,0,TRUE,every paired recipient is found in the index table
+A3-2,Ilsan,LFT,0,0,TRUE,L4 recipients (15448) equal all_split_paired_recipient_rows (15448); one record per patient
+A3-4,Ilsan,LFT,0,0,TRUE,L0b distinct patient_key 51730 (raw IDs 51730) equals visit_audit_identity reconciled_patient_ids 51730 (raw 51730)
+A3-3,Ilsan,LFT,0,0.005,TRUE,share of L1 patients found in L0b = 1.000000 (>= 0.995 required)
+A3-3-L0,Ilsan,LFT,0,0.005,TRUE,"share of L1 patients found in L0 = 1.000000 (>= 0.995 required; otherwise L0 fractions withheld, not a stop)"
+A3-1,Ilsan,TFT,0,0,TRUE,every daily complete panel has a patient split
+A3-1,Ilsan,TFT,0,0,TRUE,L1 patients and daily complete panels per split equal split_counts.csv
+A3-impl-prior,Ilsan,TFT,0,0,TRUE,"recomputed prior_panel_count, latest_history_date, patient_key and split equal ipb.index_ilsan_tft for all 11579 index rows"
+A3-2,Ilsan,TFT,0,0,TRUE,L3 (index table rows) equals the index manifest row count per split; one index per patient
+A3-impl-l4,Ilsan,TFT,0,0,TRUE,every paired recipient is found in the index table
+A3-2,Ilsan,TFT,0,0,TRUE,L4 recipients (9468) equal all_split_paired_recipient_rows (9468); one record per patient
+A3-4,Ilsan,TFT,0,0,TRUE,L0b distinct patient_key 57474 (raw IDs 57474) equals visit_audit_identity reconciled_patient_ids 57474 (raw 57474)
+A3-3,Ilsan,TFT,0,0.005,TRUE,share of L1 patients found in L0b = 1.000000 (>= 0.995 required)
+A3-3-L0,Ilsan,TFT,0,0.005,TRUE,"share of L1 patients found in L0 = 1.000000 (>= 0.995 required; otherwise L0 fractions withheld, not a stop)"

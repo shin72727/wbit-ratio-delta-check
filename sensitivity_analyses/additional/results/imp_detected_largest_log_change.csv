@@ -1,0 +1,133 @@
+site,panel,class,analyte,records_with_largest_log_change,share
+Samsung,LFT,simulated: flagged by both networks,a01,28,0.014351614556637622
+Samsung,LFT,simulated: flagged by both networks,a02,48,0.02460276781137878
+Samsung,LFT,simulated: flagged by both networks,a03,589,0.3018964633521271
+Samsung,LFT,simulated: flagged by both networks,a04,677,0.3470015376729882
+Samsung,LFT,simulated: flagged by both networks,a05,64,0.032803690415171706
+Samsung,LFT,simulated: flagged by both networks,a06,130,0.06663249615581752
+Samsung,LFT,simulated: flagged by both networks,a07,341,0.17478216299333674
+Samsung,LFT,simulated: flagged by both networks,a08,74,0.037929267042542285
+Samsung,LFT,simulated: flagged with ratio changes only,a01,45,0.02028854824165915
+Samsung,LFT,simulated: flagged with ratio changes only,a02,61,0.02750225428313796
+Samsung,LFT,simulated: flagged with ratio changes only,a03,685,0.30883678990081154
+Samsung,LFT,simulated: flagged with ratio changes only,a04,1198,0.5401262398557258
+Samsung,LFT,simulated: flagged with ratio changes only,a05,14,0.0063119927862939585
+Samsung,LFT,simulated: flagged with ratio changes only,a06,12,0.005410279531109108
+Samsung,LFT,simulated: flagged with ratio changes only,a07,106,0.047790802524797116
+Samsung,LFT,simulated: flagged with ratio changes only,a08,97,0.043733092876465283
+Samsung,LFT,simulated: flagged with conventional inputs only,a01,19,0.057750759878419454
+Samsung,LFT,simulated: flagged with conventional inputs only,a02,22,0.0668693009118541
+Samsung,LFT,simulated: flagged with conventional inputs only,a03,72,0.2188449848024316
+Samsung,LFT,simulated: flagged with conventional inputs only,a04,34,0.1033434650455927
+Samsung,LFT,simulated: flagged with conventional inputs only,a05,30,0.0911854103343465
+Samsung,LFT,simulated: flagged with conventional inputs only,a06,24,0.0729483282674772
+Samsung,LFT,simulated: flagged with conventional inputs only,a07,114,0.3465045592705167
+Samsung,LFT,simulated: flagged with conventional inputs only,a08,14,0.0425531914893617
+Samsung,LFT,simulated: flagged by neither network,a01,318,0.0892756878158338
+Samsung,LFT,simulated: flagged by neither network,a02,380,0.10668163952835485
+Samsung,LFT,simulated: flagged by neither network,a03,759,0.21308253790005616
+Samsung,LFT,simulated: flagged by neither network,a04,854,0.23975294778214487
+Samsung,LFT,simulated: flagged by neither network,a05,168,0.047164514317798986
+Samsung,LFT,simulated: flagged by neither network,a06,120,0.033688938798427846
+Samsung,LFT,simulated: flagged by neither network,a07,612,0.17181358787198203
+Samsung,LFT,simulated: flagged by neither network,a08,351,0.09854014598540146
+Samsung,LFT,simulated: all,a01,410,0.05086848635235732
+Samsung,LFT,simulated: all,a02,511,0.06339950372208436
+Samsung,LFT,simulated: all,a03,2105,0.26116625310173697
+Samsung,LFT,simulated: all,a04,2763,0.34280397022332504
+Samsung,LFT,simulated: all,a05,276,0.03424317617866005
+Samsung,LFT,simulated: all,a06,286,0.035483870967741936
+Samsung,LFT,simulated: all,a07,1173,0.1455334987593052
+Samsung,LFT,simulated: all,a08,536,0.06650124069478908
+Samsung,LFT,non-swapped: all,a01,1073,0.13312655086848635
+Samsung,LFT,non-swapped: all,a02,820,0.10173697270471464
+Samsung,LFT,non-swapped: all,a03,1117,0.13858560794044664
+Samsung,LFT,non-swapped: all,a04,1192,0.14789081885856079
+Samsung,LFT,non-swapped: all,a05,798,0.09900744416873448
+Samsung,LFT,non-swapped: all,a06,754,0.0935483870967742
+Samsung,LFT,non-swapped: all,a07,1196,0.14838709677419354
+Samsung,LFT,non-swapped: all,a08,1110,0.13771712158808933
+Ilsan,LFT,simulated: flagged by both networks,a01,14,0.021875
+Ilsan,LFT,simulated: flagged by both networks,a02,12,0.01875
+Ilsan,LFT,simulated: flagged by both networks,a03,183,0.2859375
+Ilsan,LFT,simulated: flagged by both networks,a04,190,0.296875
+Ilsan,LFT,simulated: flagged by both networks,a05,21,0.0328125
+Ilsan,LFT,simulated: flagged by both networks,a06,77,0.1203125
+Ilsan,LFT,simulated: flagged by both networks,a07,122,0.190625
+Ilsan,LFT,simulated: flagged by both networks,a08,21,0.0328125
+Ilsan,LFT,simulated: flagged with ratio changes only,a01,15,0.022388059701492536
+Ilsan,LFT,simulated: flagged with ratio changes only,a02,8,0.011940298507462687
+Ilsan,LFT,simulated: flagged with ratio changes only,a03,194,0.28955223880597014
+Ilsan,LFT,simulated: flagged with ratio changes only,a04,413,0.6164179104477612
+Ilsan,LFT,simulated: flagged with ratio changes only,a05,6,0.008955223880597015
+Ilsan,LFT,simulated: flagged with ratio changes only,a06,1,0.0014925373134328358
+Ilsan,LFT,simulated: flagged with ratio changes only,a07,18,0.026865671641791045
+Ilsan,LFT,simulated: flagged with ratio changes only,a08,15,0.022388059701492536
+Ilsan,LFT,simulated: flagged with conventional inputs only,a01,7,0.03783783783783784
+Ilsan,LFT,simulated: flagged with conventional inputs only,a02,16,0.08648648648648649
+Ilsan,LFT,simulated: flagged with conventional inputs only,a03,19,0.10270270270270271
+Ilsan,LFT,simulated: flagged with conventional inputs only,a04,13,0.07027027027027027
+Ilsan,LFT,simulated: flagged with conventional inputs only,a05,12,0.06486486486486487
+Ilsan,LFT,simulated: flagged with conventional inputs only,a06,26,0.14054054054054055
+Ilsan,LFT,simulated: flagged with conventional inputs only,a07,81,0.43783783783783786
+Ilsan,LFT,simulated: flagged with conventional inputs only,a08,11,0.05945945945945946
+Ilsan,LFT,simulated: flagged by neither network,a01,142,0.0971937029431896
+Ilsan,LFT,simulated: flagged by neither network,a02,155,0.10609171800136892
+Ilsan,LFT,simulated: flagged by neither network,a03,274,0.18754277891854895
+Ilsan,LFT,simulated: flagged by neither network,a04,338,0.23134839151266257
+Ilsan,LFT,simulated: flagged by neither network,a05,65,0.044490075290896644
+Ilsan,LFT,simulated: flagged by neither network,a06,76,0.05201916495550993
+Ilsan,LFT,simulated: flagged by neither network,a07,231,0.15811088295687886
+Ilsan,LFT,simulated: flagged by neither network,a08,180,0.12320328542094455
+Ilsan,LFT,simulated: all,a01,178,0.060216508795669824
+Ilsan,LFT,simulated: all,a02,191,0.06461434370771313
+Ilsan,LFT,simulated: all,a03,670,0.22665764546684708
+Ilsan,LFT,simulated: all,a04,954,0.3227334235453315
+Ilsan,LFT,simulated: all,a05,104,0.035182679296346414
+Ilsan,LFT,simulated: all,a06,180,0.06089309878213803
+Ilsan,LFT,simulated: all,a07,452,0.15290933694181327
+Ilsan,LFT,simulated: all,a08,227,0.07679296346414073
+Ilsan,LFT,non-swapped: all,a01,385,0.13024357239512854
+Ilsan,LFT,non-swapped: all,a02,287,0.09709066305818674
+Ilsan,LFT,non-swapped: all,a03,385,0.13024357239512854
+Ilsan,LFT,non-swapped: all,a04,411,0.13903924221921515
+Ilsan,LFT,non-swapped: all,a05,331,0.11197564276048715
+Ilsan,LFT,non-swapped: all,a06,341,0.11535859269282815
+Ilsan,LFT,non-swapped: all,a07,406,0.13734776725304465
+Ilsan,LFT,non-swapped: all,a08,410,0.13870094722598106
+Samsung,TFT,simulated: flagged by both networks,a01,136,0.7083333333333334
+Samsung,TFT,simulated: flagged by both networks,a02,25,0.13020833333333334
+Samsung,TFT,simulated: flagged by both networks,a03,31,0.16145833333333334
+Samsung,TFT,simulated: flagged with ratio changes only,a01,28,0.3684210526315789
+Samsung,TFT,simulated: flagged with ratio changes only,a02,6,0.07894736842105263
+Samsung,TFT,simulated: flagged with ratio changes only,a03,42,0.5526315789473685
+Samsung,TFT,simulated: flagged with conventional inputs only,a01,9,0.47368421052631576
+Samsung,TFT,simulated: flagged with conventional inputs only,a02,7,0.3684210526315789
+Samsung,TFT,simulated: flagged with conventional inputs only,a03,3,0.15789473684210525
+Samsung,TFT,simulated: flagged by neither network,a01,458,0.3143445435827042
+Samsung,TFT,simulated: flagged by neither network,a02,378,0.2594371997254633
+Samsung,TFT,simulated: flagged by neither network,a03,621,0.42621825669183255
+Samsung,TFT,simulated: all,a01,631,0.3618119266055046
+Samsung,TFT,simulated: all,a02,416,0.23853211009174313
+Samsung,TFT,simulated: all,a03,697,0.39965596330275227
+Samsung,TFT,non-swapped: all,a01,578,0.33142201834862384
+Samsung,TFT,non-swapped: all,a02,533,0.30561926605504586
+Samsung,TFT,non-swapped: all,a03,633,0.36295871559633025
+Ilsan,TFT,simulated: flagged by both networks,a01,88,0.5
+Ilsan,TFT,simulated: flagged by both networks,a02,27,0.1534090909090909
+Ilsan,TFT,simulated: flagged by both networks,a03,61,0.3465909090909091
+Ilsan,TFT,simulated: flagged with ratio changes only,a01,2,0.1
+Ilsan,TFT,simulated: flagged with ratio changes only,a02,1,0.05
+Ilsan,TFT,simulated: flagged with ratio changes only,a03,17,0.85
+Ilsan,TFT,simulated: flagged with conventional inputs only,a01,48,0.46601941747572817
+Ilsan,TFT,simulated: flagged with conventional inputs only,a02,28,0.27184466019417475
+Ilsan,TFT,simulated: flagged with conventional inputs only,a03,27,0.2621359223300971
+Ilsan,TFT,simulated: flagged by neither network,a01,438,0.30061770761839396
+Ilsan,TFT,simulated: flagged by neither network,a02,374,0.25669183253260125
+Ilsan,TFT,simulated: flagged by neither network,a03,645,0.4426904598490048
+Ilsan,TFT,simulated: all,a01,576,0.32801822323462415
+Ilsan,TFT,simulated: all,a02,430,0.244874715261959
+Ilsan,TFT,simulated: all,a03,750,0.4271070615034169
+Ilsan,TFT,non-swapped: all,a01,545,0.3103644646924829
+Ilsan,TFT,non-swapped: all,a02,523,0.2978359908883827
+Ilsan,TFT,non-swapped: all,a03,688,0.3917995444191344

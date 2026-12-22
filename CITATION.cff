@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "Please cite the article below."
+title: "Analyte ratios for delta-check detection of simulated wrong-blood-in-tube errors: analysis code and aggregate outputs"
+type: software
+license: MIT
+doi: "10.5281/zenodo.25515954"
+repository-code: "https://github.com/shin72727/wbit-ratio-delta-check"
+authors:
+  - {family-names: "Shin", given-names: "S"}
+  - {family-names: "Chang", given-names: "J"}
+  - {family-names: "Whang", given-names: "DH"}
+  - {family-names: "Um", given-names: "T-H"}
+  - {family-names: "Oh", given-names: "H"}
+  - {family-names: "Kim", given-names: "H-Y"}
+  - {family-names: "Park", given-names: "H-D"}
+  - {family-names: "Kim", given-names: "H-J"}
+  - {family-names: "Lee", given-names: "S-Y"}
+  - {family-names: "Kim", given-names: "J-W"}
+preferred-citation:
+  type: article
+  title: "Analyte ratios for delta-check detection of simulated wrong-blood-in-tube errors"
+  journal: "Clinical Chemistry"
+  status: in-press
+  authors:
+    - {family-names: "Shin", given-names: "S"}
+    - {family-names: "Chang", given-names: "J"}
+    - {family-names: "Whang", given-names: "DH"}
+    - {family-names: "Um", given-names: "T-H"}
+    - {family-names: "Oh", given-names: "H"}
+    - {family-names: "Kim", given-names: "H-Y"}
+    - {family-names: "Park", given-names: "H-D"}
+    - {family-names: "Kim", given-names: "H-J"}
+    - {family-names: "Lee", given-names: "S-Y"}
+    - {family-names: "Kim", given-names: "J-W"}

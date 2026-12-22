@@ -1,0 +1,11 @@
+site,panel,feature_id,numerator_id,denominator_id,numerator,denominator,positive_fraction,icc,observations,repeated_patients,total_patients_with_valid_values,eligible,rank_all,rank_eligible,selected_order
+Ilsan,LFT,lr__a03__a04,a03,a04,ALP,γ-GT,1,0.829834066679699,85555,16130,33031,TRUE,1,1,1
+Ilsan,LFT,lr__a03__a06,a03,a06,ALP,Albumin,1,0.820465019835228,85555,16130,33031,TRUE,2,2,2
+Ilsan,LFT,lr__a04__a07,a04,a07,γ-GT,Cholesterol,1,0.817910806001075,85555,16130,33031,TRUE,3,3,3
+Ilsan,LFT,lr__a04__a06,a04,a06,γ-GT,Albumin,1,0.817741366721097,85555,16130,33031,TRUE,4,4,4
+Ilsan,LFT,lr__a05__a06,a05,a06,Protein,Albumin,1,0.815314800165774,85555,16130,33031,TRUE,5,5,5
+Ilsan,LFT,lr__a04__a05,a04,a05,γ-GT,Protein,1,0.814428346101724,85555,16130,33031,TRUE,6,6,6
+Ilsan,LFT,lr__a03__a05,a03,a05,ALP,Protein,1,0.809111850601289,85555,16130,33031,TRUE,7,7,7
+Ilsan,LFT,lr__a03__a07,a03,a07,ALP,Cholesterol,1,0.802533930558191,85555,16130,33031,TRUE,8,8,8
+Ilsan,LFT,lr__a01__a04,a01,a04,AST (GOT),γ-GT,1,0.773705610776809,85555,16130,33031,TRUE,9,9,9
+Ilsan,LFT,lr__a04__a08,a04,a08,γ-GT,"Bilirubin, Total",1,0.770786958178658,85555,16130,33031,TRUE,10,10,10

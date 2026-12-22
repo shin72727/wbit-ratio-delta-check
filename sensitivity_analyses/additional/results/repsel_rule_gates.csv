@@ -1,0 +1,29 @@
+gate,site,panel,value,tolerance,passed,detail
+verbatim_functions,all,-,0,0,TRUE,deparsed rule/AUROC functions identical to band_dose/02_rule_dose.R and auc_functions.R
+rand_sets_regen,both,LFT,0,0,TRUE,"set.seed(20261021); 200 x sample(28,10) Samsung then Ilsan == repsel_lft_random_sets.csv"
+D2,Samsung,LFT,0,1e-09,TRUE,"V0 vs locked rule conventional scores, per record (29176 validation+test rows)"
+D2_metrics,Samsung,LFT,2.1316282072803e-14,1e-09,TRUE,V0 threshold/AUROC/sensitivity/specificity vs locked test_metrics (conventional)
+D2,Samsung,LFT,0,1e-09,TRUE,"V1 vs locked rule ratio_augmented scores, per record (29176 validation+test rows)"
+D2_metrics,Samsung,LFT,2.1316282072803e-14,1e-09,TRUE,V1 threshold/AUROC/sensitivity/specificity vs locked test_metrics (ratio_augmented)
+D3_V7_broad7,Samsung,LFT,0,1e-09,TRUE,V7 vs band_dose rule/lftm_rule_scores.rds broad7 (29176 rows)
+D2,Samsung,TFT,0,1e-09,TRUE,"V0 vs locked rule conventional scores, per record (6108 validation+test rows)"
+D2_metrics,Samsung,TFT,7.105427357601e-15,1e-09,TRUE,V0 threshold/AUROC/sensitivity/specificity vs locked test_metrics (conventional)
+D2,Samsung,TFT,0,1e-09,TRUE,"V1 vs locked rule ratio_augmented scores, per record (6108 validation+test rows)"
+D2_metrics,Samsung,TFT,7.105427357601e-15,1e-09,TRUE,V1 threshold/AUROC/sensitivity/specificity vs locked test_metrics (ratio_augmented)
+D2,Ilsan,LFT,0,1e-09,TRUE,"V0 vs locked rule conventional scores, per record (10368 validation+test rows)"
+D2_metrics,Ilsan,LFT,1.4210854715202e-14,1e-09,TRUE,V0 threshold/AUROC/sensitivity/specificity vs locked test_metrics (conventional)
+D2,Ilsan,LFT,0,1e-09,TRUE,"V1 vs locked rule ratio_augmented scores, per record (10368 validation+test rows)"
+D2_metrics,Ilsan,LFT,1.4210854715202e-14,1e-09,TRUE,V1 threshold/AUROC/sensitivity/specificity vs locked test_metrics (ratio_augmented)
+D3_V7_broad7,Ilsan,LFT,0,1e-09,TRUE,V7 vs band_dose rule/lftm_rule_scores.rds broad7 (10368 rows)
+D2,Ilsan,TFT,0,1e-09,TRUE,"V0 vs locked rule conventional scores, per record (6276 validation+test rows)"
+D2_metrics,Ilsan,TFT,3.5527136788005e-15,1e-09,TRUE,V0 threshold/AUROC/sensitivity/specificity vs locked test_metrics (conventional)
+D2,Ilsan,TFT,0,1e-09,TRUE,"V1 vs locked rule ratio_augmented scores, per record (6276 validation+test rows)"
+D2_metrics,Ilsan,TFT,3.5527136788005e-15,1e-09,TRUE,V1 threshold/AUROC/sensitivity/specificity vs locked test_metrics (ratio_augmented)
+E2,Ilsan,LFT,6.66133814775094e-16,1e-10,TRUE,regenerated per-draw AUROC V0 vs stored locked rule conventional (2000 draws)
+E2,Ilsan,LFT,6.66133814775094e-16,1e-10,TRUE,regenerated per-draw AUROC V1 vs stored locked rule ratio_augmented (2000 draws)
+E2,Ilsan,TFT,5.55111512312578e-16,1e-10,TRUE,regenerated per-draw AUROC V0 vs stored locked rule conventional (2000 draws)
+E2,Ilsan,TFT,5.55111512312578e-16,1e-10,TRUE,regenerated per-draw AUROC V1 vs stored locked rule ratio_augmented (2000 draws)
+E2,Samsung,LFT,6.66133814775094e-16,1e-10,TRUE,regenerated per-draw AUROC V0 vs stored locked rule conventional (2000 draws)
+E2,Samsung,LFT,6.66133814775094e-16,1e-10,TRUE,regenerated per-draw AUROC V1 vs stored locked rule ratio_augmented (2000 draws)
+E2,Samsung,TFT,5.55111512312578e-16,1e-10,TRUE,regenerated per-draw AUROC V0 vs stored locked rule conventional (2000 draws)
+E2,Samsung,TFT,5.55111512312578e-16,1e-10,TRUE,regenerated per-draw AUROC V1 vs stored locked rule ratio_augmented (2000 draws)

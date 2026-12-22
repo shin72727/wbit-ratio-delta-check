@@ -1,0 +1,4 @@
+site,panel,feature_id,numerator_id,denominator_id,numerator,denominator,positive_fraction,icc,observations,repeated_patients,total_patients_with_valid_values,eligible,rank_all,rank_eligible,selected_order
+Samsung,TFT,lr__a01__a02,a01,a02,T3,"T4, Free",1,0.610849168348865,57587,14181,43126,TRUE,1,1,1
+Samsung,TFT,lr__a01__a03,a01,a03,T3,TSH,1,0.514773743496591,57587,14181,43126,TRUE,2,2,2
+Samsung,TFT,lr__a02__a03,a02,a03,"T4, Free",TSH,1,0.490776604393721,57587,14181,43126,TRUE,3,3,3

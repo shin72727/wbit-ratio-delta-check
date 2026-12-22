@@ -1,0 +1,9 @@
+site,panel,configuration,env_source,max_abs_score_diff
+Samsung,LFT,conventional,<rank-band folder>/roots/VALIDATE_top10,0
+Samsung,LFT,ratio_augmented,<rank-band folder>/roots/VALIDATE_top10,0
+Samsung,TFT,conventional,<additional-analysis folder>/roots/REPSEL_TFT_RAWBASE,0
+Samsung,TFT,ratio_augmented,<additional-analysis folder>/roots/REPSEL_TFT_RAWBASE,0
+Ilsan,LFT,conventional,<rank-band folder>/roots/VALIDATE_top10,0
+Ilsan,LFT,ratio_augmented,<rank-band folder>/roots/VALIDATE_top10,0
+Ilsan,TFT,conventional,<additional-analysis folder>/roots/REPSEL_TFT_RAWBASE,0
+Ilsan,TFT,ratio_augmented,<additional-analysis folder>/roots/REPSEL_TFT_RAWBASE,0

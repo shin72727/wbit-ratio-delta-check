@@ -1,0 +1,6 @@
+comparison,ratios,spearman
+"importance (AUROC), Samsung vs Ilsan, ratios selected at both hospitals",9,0.38333333333333336
+"Samsung: importance vs training-set ICC, selected ratios",10,0.09090909090909091
+"Samsung: importance vs single-input test AUROC, selected ratios",10,0.15151515151515152
+"Ilsan: importance vs training-set ICC, selected ratios",10,0.3939393939393939
+"Ilsan: importance vs single-input test AUROC, selected ratios",10,0.4909090909090909

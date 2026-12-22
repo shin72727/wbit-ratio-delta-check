@@ -1,0 +1,13 @@
+site,panel,split,pair_blocks,records,controls,wbit,recipient_events,exact_class_fraction
+Ilsan,CBC,test,7441,29764,14882,14882,14882,0.5
+Ilsan,CBC,validation,5774,23096,11548,11548,11548,0.5
+Ilsan,LFT,test,1478,5912,2956,2956,2956,0.5
+Ilsan,LFT,validation,1114,4456,2228,2228,2228,0.5
+Ilsan,TFT,test,878,3512,1756,1756,1756,0.5
+Ilsan,TFT,validation,691,2764,1382,1382,1382,0.5
+Samsung,CBC,test,20044,80176,40088,40088,40088,0.5
+Samsung,CBC,validation,16029,64116,32058,32058,32058,0.5
+Samsung,LFT,test,4030,16120,8060,8060,8060,0.5
+Samsung,LFT,validation,3264,13056,6528,6528,6528,0.5
+Samsung,TFT,test,872,3488,1744,1744,1744,0.5
+Samsung,TFT,validation,655,2620,1310,1310,1310,0.5

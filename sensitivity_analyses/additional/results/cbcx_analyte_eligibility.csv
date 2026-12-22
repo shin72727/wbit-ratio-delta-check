@@ -1,0 +1,23 @@
+site,analyte_id,analyte,positive_fraction_training_visits,training_visits,log_change_eligible
+Samsung,a01,HB,1.0,1585948,True
+Samsung,a02,HCT,1.0,1585948,True
+Samsung,a03,WBC,1.0,1585948,True
+Samsung,a04,PLT,1.0,1585948,True
+Samsung,a05,Neutrophil,0.9975503610458855,1585948,True
+Samsung,a06,Lymphocyte,0.9990668042079563,1585948,True
+Samsung,a07,Monocyte,0.9954286016943809,1585948,True
+Samsung,a08,Eosinophil,0.8966044283923559,1585948,False
+Samsung,a09,Basophil,0.9312077066839518,1585948,False
+Samsung,a10,Neutrophil(절대치),0.9974110122147762,1585948,True
+Samsung,a14,RBC Count,1.0,1585948,True
+Ilsan,a01,HB,1.0,611214,True
+Ilsan,a02,HCT,1.0,611214,True
+Ilsan,a03,WBC,1.0,611214,True
+Ilsan,a04,PLT,1.0,611214,True
+Ilsan,a05,Neutrophil,0.9999574617073562,611214,True
+Ilsan,a06,Lymphocyte,0.9999034707974621,611214,True
+Ilsan,a07,Monocyte,0.9995844336026335,611214,True
+Ilsan,a08,Eosinophil,0.9455706184740533,611214,False
+Ilsan,a09,Basophil,0.9617171727087404,611214,False
+Ilsan,a10,Neutrophil(절대치),0.999962369971892,611214,True
+Ilsan,a14,RBC Count,1.0,611214,True
